@@ -19,7 +19,7 @@ scripts/               intake, build, validation, release packaging
 
 Raw snapshots are immutable once reviewed. A new intake writes a new timestamped snapshot directory; it never replaces the pinned one. Generated outputs are deterministic except for source retrieval times, recorded separately from content hashes. The game artifact uses schema v2/indexer v5: typed domain tables, source provenance, and a compact FTS5 projection. User-owned records belong in the separate writable schema in [`schemas/user-data-v1.sql`](schemas/user-data-v1.sql).
 
-The first v2 release is published privately as `v0.2.0` from the reviewed `current` snapshot. Its database and manifest hashes are recorded in [`data.lock.json`](data.lock.json). Polaria reads the v2 typed artifact read-only, while user-owned records are stored in a separate writable database. The app-side artifact pin and packaging download step are still pending; do not treat a mutable branch artifact as a shipped release.
+The first v2 release is published privately as `v0.2.0` from the reviewed `current` snapshot. Its database and manifest hashes are recorded in [`data.lock.json`](data.lock.json). Polaria pins and verifies this release, reads the v2 artifact read-only, and bundles it for Tauri builds; user-owned records stay in a separate writable database. Do not treat a mutable branch artifact as a shipped release.
 
 ## Local use
 
@@ -37,7 +37,7 @@ The engine owns normalization and compatibility indexing. `scripts/build.py` run
 
 ## CI intake and release
 
-The scheduled/manual workflow runs on `development`, runs the candidate intake, builds locally, validates counts/references/special cases and uploads a review artifact. CI opens a pull request against `development` with a new immutable snapshot and generated outputs. A reviewer checks the snapshot diff and provenance before merging. A reviewed snapshot is promoted by running the Release workflow on `main` against its snapshot ID; it packages the SQLite DB and manifest and creates a versioned GitHub Release. The repository is private; only run that workflow after review, and keep public release publishing disabled pending licensing review and completion of revision-pinned Wiki intake.
+The scheduled/manual workflow runs on `development`, runs the candidate intake, builds locally, validates counts/references/special cases and uploads a review artifact. CI opens a pull request against `development` with a new immutable snapshot and generated outputs. A reviewer checks the snapshot diff and provenance before merging. A reviewed snapshot is promoted by running the Release workflow on `main` against its snapshot ID; it packages the SQLite DB and manifest and creates a versioned GitHub Release. Since both repositories are private, configure a `POLARIA_READ_TOKEN` Actions secret in this repository using a fine-grained token with read-only Contents access to Polaria; both workflows require it for the cross-repo checkout. The repository is private; only run the Release workflow after review, and keep public release publishing disabled pending licensing review and completion of revision-pinned Wiki intake.
 
 Never fast-forward `development` snapshots directly into a release without review. Promotion is reversible: select the prior snapshot/release ID, rebuild it, and create a rollback release with a new version while retaining old immutable tags.
 

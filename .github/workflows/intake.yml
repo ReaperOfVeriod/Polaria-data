@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: '17 6 * * 1'
 permissions:
-  contents: read
+  contents: write
   pull-requests: write
 jobs:
   intake:
@@ -13,11 +13,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { ref: development }
+      - name: Require private Polaria read token
+        env:
+          POLARIA_READ_TOKEN: ${{ secrets.POLARIA_READ_TOKEN }}
+        run: test -n "$POLARIA_READ_TOKEN" || (echo 'Configure the POLARIA_READ_TOKEN repository secret with read-only access to Polaria.' && exit 1)
       - uses: actions/checkout@v4
         with:
           repository: ReaperOfVeriod/Polaria
           path: polaria
           ref: main
+          token: ${{ secrets.POLARIA_READ_TOKEN }}
       - uses: dtolnay/rust-toolchain@stable
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
