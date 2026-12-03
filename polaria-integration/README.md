@@ -1,6 +1,6 @@
 # Polaria app integration
 
-This repository owns the source snapshots and reproducible game-data artifact. Polaria's Rust reader now supports the v2 typed schema while retaining v1 compatibility. The desktop opens game data read-only and keeps saved builds and other user records in `polaria-user.sqlite3`. The current `data.lock.json` remains on the old v1 baseline because an immutable v2 release has not been selected and pinned.
+This repository owns the source snapshots and reproducible game-data artifact. Polaria's Rust reader now supports the v2 typed schema while retaining v1 compatibility. The desktop opens game data read-only and keeps saved builds and other user records in `polaria-user.sqlite3`. The v2 data release `v0.2.0` is published privately and pinned in this repository's `data.lock.json`; the Polaria app's download/install pin is still pending.
 
 ## Local development
 
