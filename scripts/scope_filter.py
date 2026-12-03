@@ -3,7 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 
-RULE_ID = "exclude-necramech-compatible-content-v1"
+RULE_ID = "polaria-content-scope-v2"
 
 def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
@@ -73,4 +73,12 @@ def filter_index_inputs(data_root: Path) -> dict:
             counts[key] = len(entries) - len(kept)
             value[key] = kept
         path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
+    relic_path = public / "ExportRelicArcane_en.json"
+    if relic_path.exists():
+        value = json.loads(relic_path.read_text())
+        records = value.get("ExportRelicArcane", [])
+        kept = [entry for entry in records if isinstance(entry.get("levelStats"), list)]
+        counts["relics"] = len(records) - len(kept)
+        value["ExportRelicArcane"] = kept
+        relic_path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
     return counts

@@ -21,7 +21,8 @@ with tempfile.TemporaryDirectory(prefix='polaria-data-build-') as td:
     print(f"scope filter excluded {removed} Necramech-compatible mods")
     shutil.rmtree(root/'data/normalized')
     shutil.copytree(temp/'normalized', root/'data/normalized')
-    print(f"scope filter excluded indexed export records: {filter_index_inputs(root/'data')}")
+    excluded=filter_index_inputs(root/'data')
+    print(f"scope filter excluded indexed export records: {excluded}")
     db=temp/'polaria-data.sqlite3'
     engine(['db-index',str(db)],engine_root)
     # Checkpoint WAL and close the handle before copying; Tauri ships one file.
@@ -33,6 +34,6 @@ with tempfile.TemporaryDirectory(prefix='polaria-data-build-') as td:
     input_files=[]
     for path in sorted(snapshot.rglob('*')):
         if path.is_file(): input_files.append({'path':str(path.relative_to(snapshot)),'bytes':path.stat().st_size,'sha256':sha256(path)})
-    manifest={'artifactVersion':'0.1.0','snapshotId':snapshot.name,'inputFiles':input_files,'database':{'file':'polaria-data.sqlite3','bytes':(out/'polaria-data.sqlite3').stat().st_size,'sha256':sha256(out/'polaria-data.sqlite3')},'normalizedManifestSha256':sha256(out/'normalized/manifest.json'),'engineSource':'Polaria rust-engine/src/database.rs','engineSchemaVersion':1,'indexerVersion':'4'}
+    manifest={'artifactVersion':'0.1.0','snapshotId':snapshot.name,'inputFiles':input_files,'scopeFilters':{'rule':'polaria-content-scope-v2','excludedFromIndex':excluded},'database':{'file':'polaria-data.sqlite3','bytes':(out/'polaria-data.sqlite3').stat().st_size,'sha256':sha256(out/'polaria-data.sqlite3')},'normalizedManifestSha256':sha256(out/'normalized/manifest.json'),'engineSource':'Polaria rust-engine/src/database.rs','engineSchemaVersion':1,'indexerVersion':'4'}
     write_json(out/'manifest.json',manifest)
 print(out)

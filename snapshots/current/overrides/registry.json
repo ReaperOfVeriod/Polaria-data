@@ -4,9 +4,9 @@
   "necramechEnemiesInScope": true,
   "scopeExclusions": [
     {
-      "rule": "exclude-necramech-compatible-content-v1",
+      "rule": "polaria-content-scope-v2",
       "appliesTo": "generated player-equipment catalogs and searchable SQLite index",
-      "match": "exclude Necramech-compatible mods and player-side export records or abilities identifying Necramechs (case-insensitive); keep enemy records for simulation targets",
+      "match": "exclude unused relic records; exclude Necramech-compatible mods and player-side export records or abilities identifying Necramechs (case-insensitive); keep enemy records and Arcanes",
       "rawSourcesRetained": true,
       "reason": "Necramechs are excluded as player equipment; Necramech enemy units remain as simulation targets. Raw upstream snapshots remain available for provenance and reproducible filtering."
     }

@@ -17,6 +17,8 @@ assert {'venari','venari prime'} <= names, 'Venari entries missing'
 assert not any('necramech' in n for n in (r[0].lower() for r in conn.execute("select name from entities where category='warframe'"))), 'Necramech leaked into Warframe registry'
 assert conn.execute("select count(*) from entities where category='mod' and (lower(name) like '%necramech%' or lower(payload_json) like '%necramech%')").fetchone()[0] == 0, 'Necramech-compatible mods leaked into indexed scope'
 assert conn.execute("select count(*) from entities where category='weapon' and lower(name) in ('arquebex','ironbride')").fetchone()[0] == 0, 'Necramech weapons leaked into indexed scope'
+assert conn.execute("select count(*) from entities where category='relic'").fetchone()[0] == 0, 'relics leaked into indexed scope'
+assert conn.execute("select count(*) from entities where category='arcane'").fetchone()[0] > 0, 'Arcane records were removed with relics'
 enemy_names={r[0].lower() for r in conn.execute("select name from entities where category='enemy'")}
 assert 'rogue voidrig' in enemy_names, 'Necramech enemy target was incorrectly removed'
 assert int(conn.execute('pragma user_version').fetchone()[0])==1
