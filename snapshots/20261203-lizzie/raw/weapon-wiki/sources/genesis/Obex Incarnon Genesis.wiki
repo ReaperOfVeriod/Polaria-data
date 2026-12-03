@@ -1,0 +1,144 @@
+{{ResourceInfobox}}
+'''Obex Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Obex}} or {{Weapon|Prisma Obex}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Obex Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Obex with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the {{PAGENAME}} requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 100 {{Resource|Nacreous Pebble|Nacreous Pebble}}, and 80 {{Resource|Lamentus|Lamentus}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants '''5,000''' [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by building [[Melee Combo]] to 6x, then using a [[Heavy Attack]], a [[Slam Attack]] or a [[Heavy slam|Heavy Slam Attack.]] Once activated, the Incarnon form lasts for '''90''' seconds.
+** Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[Disarm|disarmed]]. However, Incarnon Form is removed upon [[death]].
+** Despite the in-game description only listing Heavy Attacks (and consequently Heavy Slams) as able to activate Incarnon Form, non-Heavy Slams may be used as well and may be preferred as they do not reduce your Melee Combo. This behavior is shared by all melee Incarnon weapons released since [[Thalys]], which also includes [[Destreza Incarnon Genesis|Destreza]].
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Obex}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Prisma Obex}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:VoidScytheTier0(xWhite).png|64px|center]]
+|
+*Reach 6'''x''' Combo and then [[Melee#Heavy Attack|Heavy Attack]] to activate Incarnon Form.
+*Perform a large radial attack for each Finisher strike.
+** '''+100%''' Melee Damage
+** '''+20%''' [[Sprint Speed]]
+** '''+20%''' [[Maneuvers#Parkour Velocity|Parkour Velocity]]
+| colspan="2" style="text-align:center" | -
+|
+* Finishers in Incarnon form will deal their damage in a '''12''' meter radius, with no falloff.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | '''Complete a solo mission with this weapon equipped.'''
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Balanced Stagger''' [[File:NeutralComboChanceToStunAndFinishers(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+X'''
+* '''20%''' chance to stun enemies hit by a Neutral [[Combo]], opening them to [[finishers]].
+| style="text-align:center" | X = 50
+| style="text-align:center" | X = 10
+| style="text-align:left" | 
+* Bonus base damage does not function.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Armored Finisher''' [[File:ArmorOver700FinisherDamage(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+X'''  
+* With [[Armor]] over '''450''': '''+80%'''  [[Finisher]] Damage.
+| style="text-align:center" | x = 50
+| style="text-align:center" | X = 10
+|
+* Bonus base damage does not function.
+* Finisher Damage bonus is additive to other sources of Finisher Damage such as {{M|Finishing Touch}}.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | '''Activate this weapon's Incarnon Form 6 times in a mission.'''
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Rapid Conclusion''' [[File:OnFinisherIncreaseParkourVelocity(xWhite).png|64px|center]]
+|
+* On Finisher Kill: '''+2.5%''' [[Maneuvers#Parkour Velocity|Parkour Velocity]]. Stacks up to '''16x'''.
+| colspan="2" style="text-align:center" | -
+|
+* Bonus lasts until death.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Orokin Reach''' [[File:MoreRange(xWhite).png|64px|center]]
+|
+* '''+1.2''' [[Melee#Range|Range]]
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Standoff''' [[File:ComboCounterPausedWhenHolstered(xWhite).png|64px|center]]
+|
+* [[Combo]] Timer pauses when weapon is holstered.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Reach 10x [[Combo Multiplier]] 10 times.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Subtle Force''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+* Increase Base [[Critical Chance]] by '''+10%'''
+* Increase Base [[Status Chance]] by '''+X'''
+| style="text-align:center" | X = 18%
+| style="text-align:center" | X = 12%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Absolute Dominion''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+* Increase Base [[Status Chance]] by '''+X'''
+| style="text-align:center" | X = 28%
+| style="text-align:center" | X = 20%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Critical Coefficient''' [[File:CritDamage(xWhite).png|64px|center]]
+|
+* Increase Base [[Critical Damage Multiplier|Critical Damage]] [[Critical Damage Multiplier|Multiplier]] by '''+0.6x'''. Effect doubles in Incarnon Form.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+==Notes==
+*Radial attack triggers from Mercy kills.
+**This includes {{Weapon|Coda Bassocyst}}’s special ranged Mercy kill.
+**This does not appear to include {{WF|Oraxia}}’s [[Mercy's Kiss]].
+*Kills from radial attack triggers {{Arcane|Melee Crescendo}} initial combo stacks.
+*Appears to benefit from stealthed damage bonus.
+**This is easy to trigger on any Warframe by using the Naramon Sling Stun ability.
+*Ground finishers trigger multiple radial attacks, one for each strike.
+**This combos well with Obex’s Syndicate augment {{M|Entropy Detonation}}.
+**{{M|Grim Fury}} neutral attack has a guaranteed knockdown that combos well with both this augment and performing ground finishers.
+*Radial attacks trigger {{Arcane|Arcane Trickery}}.
+
+==Tips==
+
+==Known Bugs==
+
+• Radial attack triggers from Mercy kills only when wielder is the host.
+==Patch History==
+{{Scrollbox/Article|
+{{ver|43.0.7}}
+*Fixed the Obex's Incarnon dioramas being too zoomed in.
+
+{{ver|43.0.6}}
+*Fixed the Obex Incarnon "Rapid Conclusion" Evolution treating Mercy and Finisher kills separately, causing stacks to reset from eligible kills.
+
+{{ver|43.0.4}}
+*Fixed the Obex Incarnon Evolution I giving 8000% Finisher damage instead of the intended 80%.
+*Fixed Obex's Incarnon Evolution II and III challenges earning progress off of kills with any weapon.
+
+{{ver|43}}
+*Introduced.
+}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]

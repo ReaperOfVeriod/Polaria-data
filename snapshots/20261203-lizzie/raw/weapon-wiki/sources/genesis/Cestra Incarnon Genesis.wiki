@@ -1,0 +1,128 @@
+{{ResourceInfobox}}
+'''Cestra Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Cestra}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Cestra Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Cestra with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Cestra Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 150 {{Resource|Saggen Pearl}}, and 80 {{Resource|Kovnik}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+====Overview====
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Incarnon Form is activated by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''15''' weakpoints will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Instead of drawing ammunition from its reserves, the Cestra's Incarnon Form uses a separate "magazine" with each charge producing '''10''' rounds to a maximum of '''150'''. Once all ammunition is expended, the Cestra reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+{{Clr}}
+
+=== Evolutions ===
+{| class="wikitable sortable"
+! colspan="3" |Evolution
+!{{Weapon|Cestra}}
+!Notes
+|-
+!EVO1
+| style="white-space: nowrap; text-align:center;" |'''Incarnon Form'''[[File:OnEquipCritChanceDamageOnFirstAttack(xWhite).png|center|width=64x64]]
+|
+* Critical Chance increases with uninterrupted shots fired.
+| colspan="1" style="text-align:center;" | -
+|
+* Shots gain an increasing [[Critical Chance]] bonus while the trigger is held, up to '''+200%'''. [[Damage]], [[Critical Chance]], [[Critical Multiplier]], and [[Status Chance]] are increased, but [[Fire Rate]] is lowered.
+**Critical chance bonus is additive to {{M|Pistol Gambit}} and similar bonuses.
+|-
+! colspan="3" |Evolution Challenge
+! colspan="2" |Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" |EVO2
+| style="white-space: nowrap; text-align:center;" |'''Steadfast Grit'''[[File:OnShieldOverGuardbreakCritdamage(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+10.'''
+*On [[Shield]]/[[Overguard]] break: '''x3''' [[Critical Damage]] for '''6s.'''
+| colspan="1" style="text-align:center;" | -
+|
+* This is on '''personal''' shield break, not breaking enemy shields.
+|-
+| style="white-space: nowrap; text-align:center;" |'''Fortress Salvo'''[[File:ArmorAboveXMultishot(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+10.'''
+*With [[Armor]] Over 450: '''+80%''' [[Multishot]].
+| colspan="1" style="text-align:center;" | -
+|
+|-
+! colspan="3" |Evolution Challenge
+! colspan="2" |Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" |EVO3
+| style="white-space: nowrap; text-align:center;" |'''Rapid Reinforcement'''[[File:IncarnonReloadSpeed(xWhite).png|center|width=64x64]]
+|
+* '''+50%''' [[Reload Speed]]'''.'''
+| colspan="1" style="text-align:center;" | -
+|-
+| style="white-space: nowrap; text-align:center;" |'''Slayer's Nerve'''[[File:LessRecoilMoreAccuracy(xWhite).png|center|width=64x64]]
+|
+* On Hit: '''+6%''' [[Accuracy]] and '''-6%''' Weapon [[Recoil]] for 6s. Stacks up to '''10x'''.
+| colspan="1" style="text-align:center;" | -
+|-
+| style="white-space: nowrap; text-align:center;" |'''Swift Deliverance'''[[File:IncarnonProjectileSpeed(xWhite).png|center|width=64x64]]
+|
+* '''+50%''' [[Projectile Speed]].
+| colspan="1" style="text-align:center;" | -
+|-
+! colspan="3" |Evolution Challenge
+! colspan="2" |Kill '''30''' enemies without reloading
+|-
+! rowspan="3" |EVO4
+| style="white-space: nowrap; text-align:center;" |'''Survivor's Edge'''[[File:XCritChanceYStatChance(xWhite).png|center|width=64x64]]
+|
+* Increase Base [[Critical Chance]] by '''+18%.'''
+| colspan="1" style="text-align:center;" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" |'''Deathtrap Trigger'''[[File:CritDamage(xWhite).png|center|width=64x64]]
+|
+* Increase Base [[Critical Damage]] Multiplier by '''+2x.'''
+| colspan="1" style="text-align:center;" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" |'''Wiseman's Regard'''[[File:GainStatusChanceOfCritChance(xWhite).png|center|width=64x64]]
+|
+* Increase Base [[Status Chance]] by '''30%''' of current [[Critical Chance]], up to '''40%.'''
+| colspan="1" style="text-align:center;" | -
+|
+|}
+
+==Notes==
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39.1}}
+*Fixed the Incarnon forms for the Cestra not functioning as intended.
+
+{{ver|38.5.3}}
+*Fixed Cestra Incarnon Evolution 4 challenge not resetting on reload.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+*Fixed swapping Perks in the Incarnon Evolution UI for the Cestra not updating correctly in the stats UI. 
+
+{{ver|37}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Incarnon Pistols]]

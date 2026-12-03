@@ -45,7 +45,11 @@ def build_v3(source_db: Path, output_db: Path, snapshot: Path) -> dict:
         for row in src.execute("SELECT entity_id,name,source_id,payload_json FROM entities WHERE category='warframe' ORDER BY entity_id"):
             frame_id = row['entity_id']; frame = json.loads(row['payload_json'])
             for slot, ability in enumerate(frame.get('abilities', [])):
-                aid = ability.get('abilityUniqueName') or f"{frame_id}:ability:{slot}"
+                # Keep the canonical ability key consistent with both the
+                # frame relationship and searchable Public Export rows. Some
+                # newly exported abilities omit abilityUniqueName; for those,
+                # the indexer keys the search row as ability:<frame>:<slot>.
+                aid = ability.get('abilityUniqueName') or f"{frame['name'].lower()}:{slot}"
                 canonical_id = f"ability:{aid}"
                 ability_json = json.dumps(ability, separators=(',', ':'), ensure_ascii=False)
                 out.execute('INSERT OR IGNORE INTO abilities VALUES(?,?,?,?,?)', (
@@ -250,6 +254,8 @@ def insert_domain_row(db, category, table, entity_id, name, lookup, source_id, p
         db.execute('INSERT INTO riven_stats VALUES(?,?,?,?,?)',base)
 
 def add_search_document(db, category, entity_id, name, old_summary, source_id, payload):
+    if category=='ability' and payload.get('abilityUniqueName'):
+        entity_id=f"ability:{payload['abilityUniqueName']}"
     aliases=[]
     for key in ('lookupName','uniqueName','family','slot','weaponClass','compatibility','weaponName','category'):
         value=payload.get(key)
@@ -257,5 +263,5 @@ def add_search_document(db, category, entity_id, name, old_summary, source_id, p
     description=payload.get('description')
     if isinstance(description,str): aliases.append(description)
     elif isinstance(description,list): aliases.extend(str(x) for x in description if isinstance(x,str))
-    db.execute('INSERT INTO search_documents(entity_type,entity_id,display_name,aliases,summary,source_id) VALUES(?,?,?,?,?,?)',
+    db.execute('INSERT OR IGNORE INTO search_documents(entity_type,entity_id,display_name,aliases,summary,source_id) VALUES(?,?,?,?,?,?)',
                (category,entity_id,name,' '.join(dict.fromkeys(aliases)),old_summary,source_id))

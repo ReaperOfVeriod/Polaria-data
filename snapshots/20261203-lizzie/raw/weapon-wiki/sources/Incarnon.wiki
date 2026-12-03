@@ -1,0 +1,1375 @@
+{{Infobox
+| Box title=Incarnon
+| image=IncarnonWeaponUpgrade.jpg
+| caption=Incarnon weapon upgrade screen
+}}
+{{Quote|These used to be museum fodder, ceremonial and all that golden piss talk. But now, real weapons. Void-touched, not fashion accessories, not conversation pieces. They are for killing. We good?|[[Cavalero]]}}
+'''Incarnons''' are a weapon [[upgrade]] progression system that touches them to the [[Void]]. It increases their lethality through evolutionary upgrades and grants them an [[Alternate Fire]] that triggers Incarnon Form, a mode that further augments their power.
+
+Some weapons are "natural" Incarnons, such as the weapons from the [[Zariman]] and from [[Sanctum Anatomica]], which were originally ceremonial paraphernalia altered by the Void accident, and the experiments of one [[Albrecht Entrati]] respectively. Others require the installation of an [[Incarnon Genesis]], which can be obtained through playing [[The Circuit]] in [[The Steel Path]] or purchased from [[Cavalero]] for platinum.
+
+All weapon sub-types such as [[Prime]], [[Wraith]], and [[Vandal]] are eligible to install the Genesis for their respective weapon. However, Akimbo and Dual weapons are not considered the same weapon under the Incarnon system, and are not eligible for Incarnon Genesis installation.
+
+Zariman Incarnon weapons are accessible by completing [[Angels of the Zariman]]. Sanctum Anatomica Incarnon weapons are accessible by completing [[Whispers in the Walls]] and [[The Deadlock Protocol]]. Incarnon Genesis items are obtainable by completing [[The Duviri Paradox]] and unlocking [[The Steel Path]].
+
+{{clr}}
+
+==Incarnon Weapons==
+===Zariman===
+<gallery captionposition="below" captionalign="center" hideaddbutton="true" spacing="small" navigation="false" column="3" position="center" bordersize="none" bordercolor="#FFFFFF">
+Felarx.png|link=Felarx|{{Weapon|Felarx}}|alt=Felarx
+Innodem.png|link=Innodem|{{Weapon|Innodem}}|alt=Innodem
+Laetum.png|link=Laetum|{{Weapon|Laetum}}|alt=Laetum
+Phenmor.png|link=Phenmor|{{Weapon|Phenmor}}|alt=Phenmor
+Praedos.png|link=Praedos|{{Weapon|Praedos}}|alt=Praedos
+</gallery>
+
+===Sanctum Anatomica===
+<gallery captionposition="below" captionalign="center" hideaddbutton="true" spacing="small" navigation="false" column="3" position="center" bordersize="none" bordercolor="#FFFFFF">
+Onos.png|link=Onos|{{Weapon|Onos}}|alt=Onos
+Ruvox.png|link=Ruvox|{{Weapon|Ruvox}}|alt=Ruvox
+</gallery>
+
+===Isleweaver===
+<gallery captionposition="below" captionalign="center" hideaddbutton="true" spacing="small" navigation="false" column="3" position="center" bordersize="none" bordercolor="#FFFFFF">
+Thalys.png|link=Thalys|{{Weapon|Thalys}}|alt=Thalys
+</gallery>
+
+===Incarnon Genesis Primary===
+<gallery captionposition="below" captionalign="center" hideaddbutton="true" spacing="small" navigation="false" column="3" position="center" bordersize="none" bordercolor="#FFFFFF">
+BoarIncarnonGenesis.png|link=Boar Incarnon Genesis|{{Resource|Boar Incarnon Genesis}}<br/>({{Weapon|Boar}}/{{Weapon|Boar Prime|Prime}})|alt=Boar Incarnon Genesis( Boar/ Prime)
+BoltorIncarnonGenesis.png|link=Boltor Incarnon Genesis|{{Resource|Boltor Incarnon Genesis}}<br/>({{Weapon|Boltor}}/{{Weapon|Telos Boltor|Telos}}/{{Weapon|Boltor Prime|Prime}})|alt=Boltor Incarnon Genesis( Boltor/ Telos/ Prime)
+BratonIncarnonGenesis.png|link=Braton Incarnon Genesis|{{Resource|Braton Incarnon Genesis}}<br/>({{Weapon|Braton}}/{{Weapon|Mk1-Braton|Mk1}}/{{Weapon|Braton Prime|Prime}}/{{Weapon|Braton Vandal|Vandal}})|alt=Braton Incarnon Genesis( Braton/ Mk1/ Prime/ Vandal)
+BurstonIncarnonGenesis.png|link=Burston Incarnon Genesis|{{Resource|Burston Incarnon Genesis}}<br/>({{Weapon|Burston}}/{{Weapon|Burston Prime|Prime}})|alt=Burston Incarnon Genesis( Burston/ Prime)
+DeraIncarnonGenesis.png|link=Dera Incarnon Genesis|{{Resource|Dera Incarnon Genesis}}<br/>({{Weapon|Dera}}/{{Weapon|Dera Vandal|Vandal}})|alt=Dera Incarnon Genesis( Dera/ Vandal)
+DreadIncarnonGenesis.png|link=Dread Incarnon Genesis|{{Resource|Dread Incarnon Genesis}}<br/>({{Weapon|Dread}})|alt=Dread Incarnon Genesis( Dread)
+GorgonIncarnonGenesis.png|link=Gorgon Incarnon Genesis|{{Resource|Gorgon Incarnon Genesis}}<br/>({{Weapon|Gorgon}}/{{Weapon|Gorgon Wraith|Wraith}}/{{Weapon|Prisma Gorgon|Prisma}})|alt=Gorgon Incarnon Genesis( Gorgon/ Wraith/ Prisma)
+LatronIncarnonGenesis.png|link=Latron Incarnon Genesis|{{Resource|Latron Incarnon Genesis}}<br/>({{Weapon|Latron}}/{{Weapon|Latron Prime|Prime}}/{{Weapon|Latron Wraith|Wraith}})|alt=Latron Incarnon Genesis( Latron/ Prime/ Wraith)
+MiterIncarnonGenesis.png|link=Miter Incarnon Genesis|{{Resource|Miter Incarnon Genesis}}<br/>({{Weapon|Miter}})|alt=Miter Incarnon Genesis( Miter)
+ParisIncarnonGenesis.png|link=Paris Incarnon Genesis|{{Resource|Paris Incarnon Genesis}}<br/>({{Weapon|Paris}}/{{Weapon|Mk1-Paris|Mk1}}/{{Weapon|Paris Prime|Prime}})|alt=Paris Incarnon Genesis( Paris/ Mk1/ Prime)
+SomaIncarnonGenesis.png|link=Soma Incarnon Genesis|{{Resource|Soma Incarnon Genesis}}<br/>({{Weapon|Soma}}/{{Weapon|Soma Prime|Prime}})|alt=Soma Incarnon Genesis( Soma/ Prime)
+StrunIncarnonGenesis.png|link=Strun Incarnon Genesis|{{Resource|Strun Incarnon Genesis}}<br/>({{Weapon|Strun}}/{{Weapon|Mk1-Strun|Mk1}}/{{Weapon|Strun Prime|Prime}}/{{Weapon|Strun Wraith|Wraith}})|alt=Strun Incarnon Genesis( Strun/ Mk1/ Prime/ Wraith)
+SybarisIncarnonGenesis.png|link=Sybaris Incarnon Genesis|{{Resource|Sybaris Incarnon Genesis}}<br/>({{Weapon|Sybaris}}/{{Weapon|Dex Sybaris|Dex}}/{{Weapon|Sybaris Prime|Prime}})|alt=Sybaris Incarnon Genesis( Sybaris/ Dex/ Prime)
+ToridIncarnonGenesis.png|link=Torid Incarnon Genesis|{{Resource|Torid Incarnon Genesis}}<br/>({{Weapon|Torid}})|alt=Torid Incarnon Genesis( Torid)
+VectisIncarnonGenesis.png|link=Vectis Incarnon Genesis|{{Resource|Vectis Incarnon Genesis}}<br/>({{Weapon|Vectis}}/{{Weapon|Vectis Prime|Prime}})|alt=Vectis Incarnon Genesis( Vectis / Prime)
+</gallery>
+
+===Incarnon Genesis Secondary===
+<gallery captionposition="below" captionalign="center" hideaddbutton="true" spacing="small" navigation="false" column="3" position="center" bordersize="none" bordercolor="#FFFFFF">
+AngstrumIncarnonGenesis.png|link=Angstrum Incarnon Genesis|{{Resource|Angstrum Incarnon Genesis}}<br/>({{Weapon|Angstrum}}/{{Weapon|Prisma Angstrum|Prisma}})|alt=Angstrum Incarnon Genesis( Angstrum/ Prisma)
+AtomosIncarnonGenesis.png|link=Atomos Incarnon Genesis|{{Resource|Atomos Incarnon Genesis}}<br/>({{Weapon|Atomos}})|alt=Atomos Incarnon Genesis( Atomos)
+BallisticaIncarnonGenesis.png|link=Ballistica Incarnon Genesis|{{Resource|Ballistica Incarnon Genesis}}<br/>({{Weapon|Ballistica}}/{{Weapon|Ballistica Prime|Prime}}/{{Weapon|Rakta Ballistica|Rakta}})|alt=Ballistica Incarnon Genesis( Ballistica/ Prime /Rakta)
+BroncoIncarnonGenesis.png|link=Bronco Incarnon Genesis|{{Resource|Bronco Incarnon Genesis}}<br/>({{Weapon|Bronco}}/{{Weapon|Bronco Prime|Prime}})|alt=Bronco Incarnon Genesis( Bronco/ Prime)
+CestraIncarnonGenesis.png|link=Cestra Incarnon Genesis|{{Resource|Cestra Incarnon Genesis}}<br/>({{Weapon|Cestra}})|alt=Cestra Incarnon Genesis( Cestra)
+DespairIncarnonGenesis.png|link=Despair Incarnon Genesis|{{Resource|Despair Incarnon Genesis}}<br/>({{Weapon|Despair}})|alt=Despair Incarnon Genesis( Despair)
+DualToxocystIncarnonGenesis.png|link=Dual Toxocyst Incarnon Genesis|{{Resource|Dual Toxocyst Incarnon Genesis}}<br/>({{Weapon|Dual Toxocyst}})|alt=Dual Toxocyst Incarnon Genesis( Dual Toxocyst)
+FurisIncarnonGenesis.png|link=Furis Incarnon Genesis|{{Resource|Furis Incarnon Genesis}}<br/>({{Weapon|Furis}}/{{Weapon|Mk1-Furis|Mk1}})|alt=Furis Incarnon Genesis( Furis/ Mk1)
+GammacorIncarnonGenesis.png|link=Gammacor Incarnon Genesis|{{Resource|Gammacor Incarnon Genesis}}<br/>({{Weapon|Gammacor}}/{{Weapon|Synoid Gammacor|Synoid}})|alt=Gammacor Incarnon Genesis( Gammacor/ Synoid)
+KunaiIncarnonGenesis.png|link=Kunai Incarnon Genesis|{{Resource|Kunai Incarnon Genesis}}<br/>({{Weapon|Kunai}}/{{Weapon|Mk1-Kunai|Mk1}})|alt=Kunai Incarnon Genesis( Kunai/ Mk1)
+LatoIncarnonGenesis.png|link=Lato Incarnon Genesis|{{Resource|Lato Incarnon Genesis}}<br/>({{Weapon|Lato}}/{{Weapon|Lato Prime|Prime}}/{{Weapon|Lato Vandal|Vandal}})|alt=Lato Incarnon Genesis( Lato/ Prime/ Vandal)
+LexIncarnonGenesis.png|link=Lex Incarnon Genesis|{{Resource|Lex Incarnon Genesis}}<br/>({{Weapon|Lex}}/{{Weapon|Lex Prime|Prime}})|alt=Lex Incarnon Genesis( Lex/ Prime)
+SicarusIncarnonGenesis.png|link=Sicarus Incarnon Genesis|{{Resource|Sicarus Incarnon Genesis}}<br/>({{Weapon|Sicarus}}/{{Weapon|Sicarus Prime|Prime}})|alt=Sicarus Incarnon Genesis( Sicarus/ Prime)
+StugIncarnonGenesis.png|link=Stug Incarnon Genesis|{{Resource|Stug Incarnon Genesis}}<br/>({{Weapon|Stug}})|alt=Stug Incarnon Genesis( Stug)
+VastoIncarnonGenesis.png|link=Vasto Incarnon Genesis|{{Resource|Vasto Incarnon Genesis}}<br/>({{Weapon|Vasto}}/{{Weapon|Vasto Prime|Prime}})|alt=Vasto Incarnon Genesis( Vasto/ Prime)
+ZylokIncarnonGenesis.png|link=Zylok Incarnon Genesis|{{Resource|Zylok Incarnon Genesis}}<br/>({{Weapon|Zylok}}/{{Weapon|Zylok Prime|Prime}})|alt=Zylok Incarnon Genesis( Zylok/ Prime)
+</gallery>
+
+===Incarnon Genesis Melee===
+<gallery captionposition="below" captionalign="center" hideaddbutton="true" spacing="small" navigation="false" column="3" position="center" bordersize="none" bordercolor="#FFFFFF">
+Ack&BruntIncarnonGenesis.png|link=Ack & Brunt Incarnon Genesis|{{Resource|Ack & Brunt Incarnon Genesis}}<br/>({{Weapon|Ack & Brunt}})|alt=Ack & Brunt Incarnon Genesis( Ack & Brunt)
+AnkuIncarnonGenesis.png|link=Anku Incarnon Genesis|{{Resource|Anku Incarnon Genesis}}<br/>({{Weapon|Anku}})|alt=Anku Incarnon Genesis( Anku)
+BoIncarnonGenesis.png|link=Bo Incarnon Genesis|{{Resource|Bo Incarnon Genesis}}<br/>({{Weapon|Bo}}/{{Weapon|Mk1-Bo|Mk1}}/{{Weapon|Bo Prime|Prime}})|alt=Bo Incarnon Genesis( Bo/ Mk1/ Prime)
+CeramicDaggerIncarnonGenesis.png|link=Ceramic Dagger Incarnon Genesis|{{Resource|Ceramic Dagger Incarnon Genesis}}<br/>({{Weapon|Ceramic Dagger}})|alt=Ceramic Dagger Incarnon Genesis( Ceramic Dagger)
+DestrezaIncarnonGenesis.png|link=Destreza Incarnon Genesis|{{Resource|Destreza Incarnon Genesis}}<br/>({{Weapon|Destreza}}/{{Weapon|Destreza Prime|Prime}})|alt=Destreza Incarnon Genesis( Destreza/ Prime)
+DualIchorIncarnonGenesis.png|link=Dual Ichor Incarnon Genesis|{{Resource|Dual Ichor Incarnon Genesis}}<br/>({{Weapon|Dual Ichor}})|alt=Dual Ichor Incarnon Genesis( Dual Ichor)
+FuraxIncarnonGenesis.png|link=Furax Incarnon Genesis|{{Resource|Furax Incarnon Genesis}}<br/>({{Weapon|Furax}}/{{Weapon|Mk1-Furax|Mk1}}/{{Weapon|Furax Wraith|Wraith}})|alt=Furax Incarnon Genesis( Furax/ Mk1/ Wraith)
+HateIncarnonGenesis.png|link=Hate Incarnon Genesis|{{Resource|Hate Incarnon Genesis}}<br/>({{Weapon|Hate}})|alt=Hate Incarnon Genesis( Hate)
+MagistarIncarnonGenesis.png|link=Magistar Incarnon Genesis|{{Resource|Magistar Incarnon Genesis}}<br/>({{Weapon|Magistar}}/{{Weapon|Sancti Magistar|Sancti}})|alt=Magistar Incarnon Genesis( Magistar/ Sancti)
+NamiSoloIncarnonGenesis.png|link=Nami Solo Incarnon Genesis|{{Resource|Nami Solo Incarnon Genesis}}<br/>({{Weapon|Nami Solo}})|alt=Nami Solo Incarnon Genesis( Nami Solo)
+ObexIncarnonGenesis.png|link=Obex Incarnon Genesis|{{Resource|Obex Incarnon Genesis}}<br/>({{Weapon|Obex}}/{{Weapon|Prisma Obex|Prisma}})|alt=Obex Incarnon Genesis( Obex/ Prisma)
+OkinaIncarnonGenesis.png|link=Okina Incarnon Genesis|{{Resource|Okina Incarnon Genesis}}<br/>({{Weapon|Okina}}/{{Weapon|Okina Prime|Prime}})|alt=Okina Incarnon Genesis( Okina/ Prime)
+SibearIncarnonGenesis.png|link=Sibear Incarnon Genesis|{{Resource|Sibear Incarnon Genesis}}<br/>({{Weapon|Sibear}})|alt=Sibear Incarnon Genesis( Sibear)
+SkanaIncarnonGenesis.png|link=Skana Incarnon Genesis|{{Resource|Skana Incarnon Genesis}}<br/>({{Weapon|Skana}}/{{Weapon|Skana Prime|Prime}}/{{Weapon|Prisma Skana|Prisma}})|alt=Skana Incarnon Genesis( Skana/ Prime/ Prisma)
+</gallery>
+
+==Incarnon Checklist==
+===Incarnon Weapons Obtained===
+<div class="lighttable checklist">
+*{{Weapon|Felarx}}
+*{{Weapon|Innodem}}
+*{{Weapon|Laetum}}
+*{{Weapon|Onos}}
+*{{Weapon|Phenmor}}
+*{{Weapon|Praedos}}
+*{{Weapon|Ruvox}}
+*{{Weapon|Thalys}}
+</div>
+
+===Incarnon Genesis Primary Obtained===
+<div class="lighttable checklist">
+*{{Resource|Boar Incarnon Genesis}}
+*{{Resource|Boltor Incarnon Genesis}}
+*{{Resource|Braton Incarnon Genesis}}
+*{{Resource|Burston Incarnon Genesis}}
+*{{Resource|Dera Incarnon Genesis}}
+*{{Resource|Dread Incarnon Genesis}}
+*{{Resource|Gorgon Incarnon Genesis}}
+*{{Resource|Latron Incarnon Genesis}}
+*{{Resource|Miter Incarnon Genesis}}
+*{{Resource|Paris Incarnon Genesis}}
+*{{Resource|Soma Incarnon Genesis}}
+*{{Resource|Strun Incarnon Genesis}}
+*{{Resource|Sybaris Incarnon Genesis}}
+*{{Resource|Torid Incarnon Genesis}}
+*{{Resource|Vectis Incarnon Genesis}}
+</div>
+===Incarnon Genesis Secondary Obtained===
+<div class="lighttable checklist">
+*{{Resource|Angstrum Incarnon Genesis}}
+*{{Resource|Atomos Incarnon Genesis}}
+*{{Resource|Ballistica Incarnon Genesis}}
+*{{Resource|Bronco Incarnon Genesis}}
+*{{Resource|Cestra Incarnon Genesis}}
+*{{Resource|Despair Incarnon Genesis}}
+*{{Resource|Dual Toxocyst Incarnon Genesis}}
+*{{Resource|Furis Incarnon Genesis}}
+*{{Resource|Gammacor Incarnon Genesis}}
+*{{Resource|Kunai Incarnon Genesis}}
+*{{Resource|Lato Incarnon Genesis}}
+*{{Resource|Lex Incarnon Genesis}}
+*{{Resource|Sicarus Incarnon Genesis}}
+*{{Resource|Stug Incarnon Genesis}}
+*{{Resource|Vasto Incarnon Genesis}}
+*{{Resource|Zylok Incarnon Genesis}}
+</div>
+===Incarnon Genesis Melee Obtained===
+<div class="lighttable checklist">
+*{{Resource|Ack & Brunt Incarnon Genesis}}
+*{{Resource|Anku Incarnon Genesis}}
+*{{Resource|Bo Incarnon Genesis}}
+*{{Resource|Ceramic Dagger Incarnon Genesis}}
+*{{Resource|Destreza Incarnon Genesis}}
+*{{Resource|Dual Ichor Incarnon Genesis}}
+*{{Resource|Furax Incarnon Genesis}}
+*{{Resource|Hate Incarnon Genesis}}
+*{{Resource|Magistar Incarnon Genesis}}
+*{{Resource|Nami Solo Incarnon Genesis}}
+*{{Resource|Obex Incarnon Genesis}}
+*{{Resource|Okina Incarnon Genesis}}
+*{{Resource|Sibear Incarnon Genesis}}
+*{{Resource|Skana Incarnon Genesis}}
+</div>
+
+==Acquisition==
+Incarnon Weapons can be acquired by:
+*Completing [[Angels of the Zariman]], and then purchasing the weapon blueprints with [[The Holdfasts]] standing from [[Cavalero]] in [[Chrysalith]]. Additionally, these blueprints require the player to be at least [[Mastery Rank|Mastery Rank 14]], and are [[Trading|tradeable]].
+*Completing [[Whispers in the Walls]] and [[The Deadlock Protocol]], and then running [[Armatus]], [[Deimos]] for a chance of the weapon blueprint and parts as part of a [[Rotation]] reward. Alternatively, collecting enough {{Resource|Vessel Capillaries}} from Armatus will allow the player to buy the blueprints and parts from [[Loid (Original)|Loid]] in [[Sanctum Anatomica]].
+*Completing [[The Hex (Quest)|The Hex]], and then running [[Isleweaver]] on [[Duviri]] to collect enough {{Resource|Scuttler Husk}} to purchase the {{Weapon|Thalys}} weapon blueprint from [[Acrithis]] or [[Dominus Thrax]] in the [[Dormizone]].
+
+Incarnon Geneses can be acquired by:
+*Completing [[The Duviri Paradox]] and unlocking [[The Steel Path]], and then running [[The Circuit]] with the Steel Path modifier enabled to obtain up to two [[Incarnon Genesis|Incarnon Genes]]es every week. The rotation of Incarnon Geneses available changes with each week and can be seen in the table below. Genesis items can be installed on weapons by talking to [[Cavalero]] with the [[Duviri]] [[resources]] required.
+*Alternatively, the player may purchase the current week's available Genesis Adapters '''once''' from Cavalero's "Incarnon market" for {{pc|120}}. This purchase also provides the resources used to install it.
+
+Cavalero can also remove the Incarnon upgrade to return the Genesis Adapter, but the Duviri resources used for the installation are '''not''' refunded.
+
+====Reward Rotation====
+{{Transclude|The Circuit#The Steel Path Circuit}}
+
+==Mechanics==
+[[File:IncarnonWeaponIndicator.png|thumb|x150px|right|UI indicator for Incarnon Transmutation]]
+By completing a number of challenges based on the weapon, Incarnon weapons can be evolved. Like other challenges (Riven mods, Nightwave, etc.), progress is tracked independently from mission progress. Each weapon has a total of '''4 or''' '''5''' evolutions.
+
+The first evolution unlocks the weapon's Incarnon Form, granting them an [[Alternate Fire]] mode or increasing their stats, while also changing their appearances. Activating the Incarnon Form requires certain conditions be met in missions, the method of which differs depending on the weapon.
+
+For primary and secondary weapons (e.g. {{Weapon|Laetum}}, {{Weapon|Phenmor}}, {{Weapon|Felarx}}), the Incarnon Transmutation gauge that appears under the reticle must be charged by landing [[Enemy Body Parts|weakpoint hits]]. {{Resource|Angstrum Incarnon Genesis}} and {{Resource|Torid Incarnon Genesis}} are instead charged through direct hits. While active, the Incarnon Form uses its own separate ammunition, represented by the Transmutation gauge. Activating the Incarnon Form can be done at any level of charge, but the amount of Incarnon ammunition available will depend on how full the gauge was at the time the weapon transformed. Manually deactivating Incarnon Form by hitting Alt Fire again will deplete the entire gauge. When Incarnon Form ends, the weapon's magazine will be refilled with ammunition from the weapon's reserves as if it were reloaded. Ammo packs gathered while in Incarnon Form will refill the base form up to its [[Ammo#Ammo Maximum|Ammo Maximum]].
+
+For melees (e.g. {{Weapon|Praedos}}, {{Weapon|Innodem}}), the Incarnon Form is activated by reaching a 6x [[Melee Combo]] (5x for Innodem) and then executing a [[Heavy Attack]]. Melee Incarnon Forms last for 180 seconds (90 seconds for Innodem, {{Weapon|Ruvox}} and {{Resource|Obex Incarnon Genesis}}) and cannot be refreshed or canceled while active. This does not require consuming Melee Combo, so options such as [[Tennokai]] can be used to maintain the multiplier into Incarnon Form. 
+
+The remaining Evolutions provide '''2 or 3''' different selectable perks that further enhance the weapon's stats. Only one perk can be selected per Evolution, which can be changed freely with Cavalero or in the [[Arsenal]].
+
+===Challenges===
+Below are the challenges required to unlock the Evolutions of each natural Incarnon weapon currently available (Incarnon Genesis challenges appear in the next section). The first, fourth, and fifth challenges are identical between these Incarnon weapons, but the second and third Evolutions differ between weapons.
+
+Progress for all challenges is maintained between runs, so the player does not have to complete them in a single mission.
+
+*Evolution I: Kill 100 enemies with the weapon
+*Evolution II:
+**Laetum/Phenmor/Felarx/Onos/Ruvox: Kill 8 [[Eximus]] with the weapon's Incarnon Form
+**Praedos/Innodem: Activate Incarnon Form 6 times in a mission
+*Evolution III:
+**Laetum/Phenmor/Felarx: Land 8/20/20 weakpoint hits on [[Void Angel]]s with Primary fire without reloading
+**Praedos/Innodem: Complete 3 Heavy Attacks on [[Thrax Centurion]]s or [[Thrax Legatus|Legates]]
+**Onos: Get '''5''' weakpoint hits on [[Scathing Whisper|Scathing]] and [[Mocking Whisper]]s in Albrecht's Laboratories with Primary fire without reloading.
+**Ruvox: Inflict 3 Heavy Attacks on Scathing and Mocking Whispers in Albrecht's Laboratories
+*Evolution IV:
+**Zariman Ten Zero: Close 12 Ruptures in [[Void Flood]]
+***Player ''must'' have contributed to closing the rupture via depositing Vitoplast.
+**Albrecht's Laboratories: Open 20 Conduits in [[Disruption]] on [[Armatus]], [[Deimos]].
+*Evolution V: Complete a Solo mission with an Incarnon Weapon equipped in every slot
+**''Any'' mission will suffice for this challenge.
+**Incarnon Genesis weapons are valid for the purposes of this challenge.
+
+===Incarnon Genesis===
+{{Quote|<big>Incarnon Genesis</big>
+
+Hey.
+
+Heard you been grubbing around in the [[Zariman]]'s backyard. That little tinpot '[[Duviri|kingdom]].'
+
+Well, in my extensive downtime, I've been having thoughts about weapons. How I could upgrade 'em. Give 'em a sprinkle of Void magic. And guess what? The Void does what the Void does. [[Conceptual Embodiment|Took my ideas and made them real.]] How about that.
+
+So if you've picked up a... let's call it an Incarnon Genesis, why not? An Incarnon Genesis, bring it to me and I'll get it installed for ya.
+
+Slaughter awaits.<br/>
+[[Cavalero]]
+
+PS. [[Yonta]] says I need to say this very clearly: I cannot adapt a weapon you do not own. I will need both the Incarnon Genesis AND the weapon it applies to. Understood? I am not running a charity here.}}
+
+Similarly to the Zariman weapons, the Genesis weapons have their own challenges, but only have '''4''' Evolutions in total. Installing the Genesis Adapter is considered the first challenge. Challenges only need to be cleared once per weapon type. For example, clearing {{Weapon|Braton}}'s challenges will automatically unlock perks for {{Weapon|Mk1-Braton}}, {{Weapon|Braton Prime}}, and {{Weapon|Braton Vandal}} when acquiring their Incarnon forms. The remaining challenges are as follows:
+
+*Evolution II: Complete a solo mission with the weapon
+*Evolution III:
+**Primary/Secondary: Kill 100 enemies with the weapon's Incarnon Form
+**Melee: Activate Incarnon Form 6 times in a mission
+*Evolution IV: Varies by weapon
+
+===Movement Bonuses===
+Every Incarnon Genesis melee weapon offers a bonus to certain [[maneuver]] stats - usually sprint speed and parkour velocity - upon transforming into Incarnon Mode, with some such bonuses active at all times. All non-Genesis melee weapons, as well as a few Genesis weapons and the {{Weapon|Laetum}}, also offer similar bonuses for selection as an evolution perk upgrade:
+
+{| class="sortable mw-collapsible article-table"
+|+Incarnon Weapon Movement Bonuses
+!Weapon!!Evolution Perk !! Activation Condition!!Type!! Amount
+|-
+|{{Weapon|Ack & Brunt}}
+|1: Default
+|Incarnon mode 
+|Parkour velocity
+| +20%
+|-
+|{{Weapon|Ack & Brunt}}
+|1: Default
+|Incarnon mode
+|Sprint speed
+| +20%
+|-
+|{{Weapon|Anku}}
+|1: Default
+|Incarnon mode
+| Parkour velocity
+| +20%
+|-
+|{{Weapon|Anku}}
+|1: Default
+|Incarnon mode
+| Sprint speed
+| +20%
+|-
+|{{Weapon|Anku}} 
+|3: Swordsman's Celerity
+|Always active
+|Movement speed
+| +20%
+|-
+|{{Weapon|Bo}}
+|1: Default
+|Incarnon mode
+|Parkour velocity
+| +20%
+|-
+|{{Weapon|Bo}}
+|1: Default
+|Incarnon mode
+| Sprint speed
+| +20%
+|-
+|{{Weapon|Bo}}
+|3: Swordsman's Celerity
+|Always active
+|Movement speed
+| +20%
+|-
+|{{Weapon|Ceramic Dagger}}
+|1: Default
+|Incarnon mode 
+|Parkour velocity
+| +25%
+|-
+|{{Weapon|Ceramic Dagger}}
+|1: Default
+|Incarnon mode
+|Sprint speed 
+| +25%
+|-
+|{{Weapon|Destreza}}
+|1: Default
+|Incarnon mode
+|Sprint speed
+| +20%
+|-
+|{{Weapon|Destreza}}
+|1: Default
+|Incarnon mode
+|Parkour velocity
+| +20%
+|-
+|{{Weapon|Dual Ichor}} 
+|1: Default
+|Incarnon mode
+| Parkour velocity
+| +20%
+|-
+|{{Weapon|Dual Ichor}}
+|1: Default
+|Incarnon mode
+|Sprint speed
+| +20%
+|-
+| {{Weapon|Furax}} 
+|1: Default
+| Incarnon mode
+|Parkour velocity
+| +25%
+|-
+|{{Weapon|Furax}}
+|1: Default
+| Incarnon mode
+|Sprint speed
+| +25%
+|-
+|{{Weapon|Hate}}
+|1: Default
+|Incarnon mode
+|Parkour velocity
+| +20%
+|-
+|{{Weapon|Hate}}
+|1: Default
+|Incarnon mode
+|Sprint speed 
+| +20%
+|-
+|{{Weapon|Innodem}}
+|2: Striking Swiftness 
+|Always active
+|Sprint speed
+| +30%
+|-
+|{{Weapon|Laetum}}
+|2: Raptor's Chase
+|Aim down sights
+|Movement speed
+| +50%
+|-
+| {{Weapon|Magistar}}
+|1: Default 
+| Incarnon mode
+|Parkour velocity 
+| +10%
+|-
+|{{Weapon|Magistar}}
+| 1: Default
+|Incarnon mode
+|Sprint speed
+| +10%
+|-
+|{{Weapon|Nami Solo}}
+|1: Default
+|Incarnon mode
+| Parkour velocity
+| +20%
+|-
+|{{Weapon|Nami Solo}}
+|1: Default
+|Incarnon mode
+|Sprint speed
+| +20%
+|-
+|{{Weapon|Obex}}
+|1: Default
+|Incarnon mode
+|Sprint speed
+| +20%
+|-
+|{{Weapon|Obex}}
+|1: Default
+|Incarnon mode
+|Parkour velocity
+| +20%
+|-
+|{{Weapon|Obex}}
+|3: Rapid conclusion
+|Finisher kill: Up to 16x
+|Parkour velocity
+| +2.5% per stack
+|-
+|{{Weapon|Okina}}
+|1: Default
+|Incarnon Mode
+|Sprint speed
+| +20%
+|-
+|{{Weapon|Okina}}
+|1: Default
+|Incarnon Mode
+|Parkour velocity
+| +20%
+|-
+|{{Weapon|Okina}}
+|3: Swordsman's Celerity
+|Always active
+|Movement speed
+| +30%
+|-
+|{{Weapon|Praedos}}
+| 2: Drifting Grace
+|Always active
+|Sprint speed 
+| +20%
+|-
+|{{Weapon|Praedos}}
+| 2: Drifting Grace
+| Always active
+|Slide
+| +20%
+|-
+|{{Weapon|Praedos}}
+|4: Evolved Ascension
+|Always active
+| Parkour velocity
+| +30%
+|-
+|{{Weapon|Praedos}}
+|4: Vaulting Leap
+|Always active
+|Midair jump height
+| +100%
+|-
+|{{Weapon|Ruvox}}
+|2: Gathering Momentum
+|Melee combo: 2x or more
+|Movement speed 
+| +5% {{Mul}} (combo - 1)
+|-
+|{{Weapon|Ruvox}}
+|4: Ternary Vault
+| Always active
+|Midair jump count
+| +1
+|-
+|{{Weapon|Sibear}}
+| 1: Default
+|Incarnon mode 
+| Parkour velocity
+| +10%
+|-
+|{{Weapon|Sibear}} 
+|1: Default
+| Incarnon mode 
+|Sprint speed
+| +10%
+|-
+|{{Weapon|Skana}}
+|1: Default 
+|Incarnon mode
+|Parkour velocity
+| +20%
+|-
+|{{Weapon|Skana}}
+| 1: Default
+|Incarnon mode
+|Sprint speed
+| +20%
+|-
+|{{Weapon|Thalys}}
+|2: Raging Drift
+|Always active
+|Slide
+| +20%
+|-
+|{{Weapon|Thalys}}
+|4: Vaulting Leap
+|Always active
+|Jump height
+| +100%
+|}
+
+==Trivia== 
+*''Incarnon'' is based on the word ''incarnate'', which means to embody something, like a deity or spirit, in the flesh.
+*[[Quincy]] describes the Incarnon fueling process as "guns that eat people."
+
+==Gallery==
+<gallery>
+File:Joel-wood-voidsemi1.jpg|Incarnon Phenmor
+File:Kaz-adams-Felarx-voidgun2.jpeg|Incarnon Felarx
+File:Incarnon leatum.png|Incarnon Laetum
+File:Incarnon inodem.png|Incarnon Innodem
+File:Preados incarnon.png|Incarnon Praedos
+File:Incarnon weapons.png|Preview of Incarnon Genesis for Echoes of Duviri
+File:Joel-wood-adapter.jpg|Incarnon Genesis Void attachments
+</gallery>
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|44.1.4}}
+*Fixed an Incarnon's reticle turning blue before its transformation into an Incarnon is complete, sometimes leading players to interrupt transformation prematurely.
+*Fixed the Vasto Incarnon's "Reaper's Plenty" evolution missing its hud buff icon when triggered.
+
+{{ver|44}}
+*Fixed the Stug Incarnon stacking Secondary Enervate by switching weapons before detonation.
+*Fixed the Burston Incarnon Evolution III Challenge being completed by the use of secondary weapons.
+*Fixed Lato appearing twice when in the Lato Incarnon Genesis UI for The Circuit.
+*Fixed Chat Link not displaying stats on Incarnon weapons with Mods equipped.
+
+{{ver|43.5.3}}
+*Fixed the Vectis (Prime) not having a fully reloaded magazine after exiting Incarnon Form.
+
+{{ver|43.5}}
+*Fixed the Vectis Incarnon Form benefitting from Primed Chamber on every shot. 
+*Fixed Incarnon Challenge progress being reset upon swapping to a channeled Exalted Weapon.
+
+{{ver|43.0.7}}
+*Fixed the Base Damage added from the Destreza Incarnon's Evolution I and II not being reflected in the Arsenal stats. (This was a UI-only issue).
+*Fixed the Obex and Destreza's Incarnon dioramas being too zoomed in.
+
+{{ver|43.0.5}}
+*Fixed multishot affecting the number of ghosts spawned by kills from Ballistica Prime's Incarnon Form, resulting in one enemy being able to spawn multiple ghosts.
+*Fixed explosion kills from the Stug and Vectis' Incarnon Forms not counting towards the "Kill 100 Enemies" challenge.
+*Fixed the Thalys missing a swing trail when in Incarnon Form.
+*Fixed script error caused by Incarnon Evolutions UI.
+
+{{ver|43.0.4}}
+*Improved performance issues caused by Ballistica Prime's ghosts.
+**'''Known Issue:''' Ballistica Prime’s ghost mechanic is being affected by multishot while in Incarnon Form, resulting in players spawning more than one ghost per enemy, often rivalling the King of the Dead’s army. While fun, these Ghosts are often useless and can block player vision, so we are looking to fix this issue in a future hotfix.
+*Increased the Vectis Incarnon "Lone Enforcer" Evolution's stats as follows:
+**Increased Base Damage from +50 to +75 (+100 to +150 for Vectis Prime).
+**Increased Multishot from 20% to 25%.
+*Increased the Vectis Incarnon form's projectile speed from 200 to 300.
+*Fixed the Destreza Incarnon Evolution III challenge tracking progress off of any Incarnon (instead of just the Destreza).
+*Fixed the Obex Incarnon Evolution I giving 8000% Finisher damage instead of the intended 80%.
+*Fixed Obex's Incarnon Evolution II and III challenges earning progress off of kills with any weapon.
+*Fixed the Stug's Incarnon form being able to hit enemies through Limbo's Rift.
+*Fixed cases of Incarnons not displaying full information when previewed at Cavalero.
+*Fixed the Dread and Paris Prime missing weapon stats in the Arsenal if installed with an Incarnon Genesis.
+
+{{ver|43}}
+;NEW INCARNON GENESIS 
+
+Cavalero has expanded his wares, Tenno!
+
+The highly anticipated Stug Incarnon Genesis is here! Joining the Stug are the Vectis, Ballistica, Destreza, and Obex Incarnon Geneses. These Incarnon Geneses are available to earn in The Circuit Steel Path reward track - once acquired, head over to Cavalero in the Chrysalith on the Zariman, where he can help install them on their matching weapons. 
+
+<u>'''NOTE: These weapons will become available in the Steel Path Circuit reward track with the upcoming weekly reset on Monday, June 22nd @ 0:00 UTC.'''</u>
+
+''They will also become available to purchase from Cavalero’s Incarnon Market (Chrysalith, Zariman) when they are offered in The Circuit on June 22nd @ 0:00 UTC.''
+
+'''Vectis Incarnon (Base, Prime)'''
+
+Awaken this weapon's ability to fire slowing projectiles that explode upon headshots in Incarnon Form. Transforms on Alt Fire while unscoped.
+
+'''Stug Incarnon (Base)'''
+
+Awaken this weapon's ability to unleash a chaotic maelstrom of bouncing corrosive blobs in Incarnon Form.
+
+'''Ballistica Incarnon (Base, Prime, Rakta)'''
+
+Awaken this weapon's ability to fire cross-shaped projectiles high in Slash Damage in Incarnon Form.
+
+'''Destreza Incarnon (Base, Prime)'''
+
+Awaken this weapon's ability to summon ghostly rapiers that fly forth upon Heavy Attacks, while Heavy Attack kills grant Puncture Damage in Incarnon Form.
+
+'''Obex Incarnon (Base, Prisma)'''
+
+Awaken this weapon's ability to perform a large radial attack for each Finisher strike in Incarnon Form.
+
+Here is the updated Offering Rotation Schedule for the Steel Path Circuit with these new additions:
+
+*Week 1: Braton, Lato, Skana, Paris, Kunai
+*Week 2: Boar, Gammacor, Angstrum, Gorgon, and Anku 
+*Week 3: Bo, Latron, Furis, Furax, Strun 
+*Week 4: Lex, Magistar, Boltor, Bronco, Ceramic Dagger 
+*Week 5: Torid, Dual Toxocyst, Dual Ichor, Miter, Atomos
+*Week 6: Ack & Brunt, Soma, Vasto, Nami Solo, Burston 
+*Week 7: Zylok, Sibear, Dread, Despair, Hate 
+*Week 8: Dera, Sybaris, Cestra, Sicarus, Okina (this week’s offerings)
+*'''(NEW) Week 9: Vectis, Stug, Ballistica, Destreza, Obex (Monday, June 22nd @ 0:00 UTC)'''
+
+{{ver|42}}
+*Volt Prime’s shield weak points now charge Incarnon weapons in The Perita Rebellion Vanguard fight.
+*Fixed incorrect stats in UI when swapping to an Incarnon weapon.
+
+{{ver|41.1}}
+*Fixed Kullervo’s Wrathful Advance not triggering Thalys’ Incarnon form.
+*Fixed alternative Holster Styles for the following Incarnons missing offsets: 
+**Hate Incarnon
+**Nami Solo Incarnon
+**Anku Incarnon 
+**Innodem 
+**Praedos
+**Known Issue: Holster issues with Thalys’ Incarnon Mode.
+
+{{ver|40}}
+*Fixed the following upgrades with “on ability cast” conditions triggering from Transference:  
+**Dual Toxocyst’s Fevered Frenzy Incarnon Perk
+*Fixed cases of the Thalys’ “Incarnon Ready” SFX playing too loud in the Orbiter.
+*Fixed Thalys' Incarnon Form shards not fading away properly.
+*Fixed the Innodem missing the custom Melee Incarnon Reticle. 
+*Fixed Archwing’s Blink reticle indicator being hidden by the Incarnon’s reticle.
+
+{{ver|39.1}}
+*Fixed the Incarnon forms for the Dera Vandal, Cestra, and Sicarus Prime not functioning as intended.
+*Fixed the spectral daggers spawned by the Okina's Incarnon Form not using player colors.
+
+{{ver|39.0.7}}
+*Fixed the Braton Incarnon Bundle showing 60x Silphsea instead of the intended 60x Tasoma Extract in the UI. 
+**We hotdropped a fix on Monday to correct Silphsea being given instead of Tasona Extract, but the UI required a Hotfix to solve. For those who had purchased the bundle before the Hotdrop on Monday, we have run a script to give those affected the missing 60x Tasoma Extract. If you purchased the bundle after the Hotdrop, you received the Tasoma Extract despite the UI saying otherwise.
+*Fixed Oraxia’s Toxin Damage from Silken Strike applying to Incarnon Mode if you have two equipped (ex: Felarx and Laetum).
+
+{{ver|39.0.6}}
+*Fixed cases of the first Incarnon Evolution appearing locked on certain Incarnon Genesis weapons.
+**This was only a visual bug, players were still able to use their Incarnon Form in-mission.
+
+{{ver|39.0.5}}
+*Fixed the Zylok Incarnon Bundle giving the incorrect resources to install the Incarnon Adapter.
+**Tenno who purchased the bundle prior to this hotfix will receive the correct resources via a script.
+*Fixed cases of Incarnon Challenges not progressing for Clients. 
+**This only affected weapons with innate Incarnons, not Incarnon Genesis.
+
+{{ver|39}}
+;New Incarnon Heavy Scythe&#58; Thalys
+
+The Thalys played a ceremonial role in the Zariman harvest festival, and was intended to reap the first fruits of Tau. Now twisted from this purpose, it plants Void shards in enemy flesh instead. Each new seed planted causes existing shards to inflict damage on their hosts.
+
+'''Incarnon Evolutions'''
+
+'''Evolution I Perk:''' Incarnon Form
+
+'''Evolution II Perks:'''
+
+*'''Dreadful Reach:''' On Weapon Status Effect: +0.1 Range for 8 seconds. Stacks 20x 
+*'''Whirling Flurry:''' +20% Attack Speed 
+*'''Raging Drift:''' +80% Attack Speed while sliding. +20% Slide
+
+'''Evolution III Perks:'''
+
+*'''Nimble Scythe:''' For each enemy hit by Slide Attack, gain +5 Combo Count
+*'''Echoes of Rage:''' +1 Combo Count on Shard Damage
+*'''Adept Reflexes:''' +20 Initial Combo
+
+'''Evolution IV Perks:'''
+
+*'''Swift Transmute:''' Reach 3x Combo and Heavy Attack to activate Incarnon Form
+*'''Vaulting Leap:''' +100% Jump and Double Jump Height 
+*'''Devastating Mercy:''' Ground Finishers knock enemies down in 6m radius
+
+'''Evolution V Perks:'''
+
+*'''Explosive Growth:''' Shards grow when a new shard is created, up to 3 times.<br>Fully grown shards erupt out of the embedded enemy, dealing x2 damage and impaling them on the spot
+*'''Chain Shatter:''' Heavy attacks detonate shards. Shards caught within the blast radius will also detonate 
+*'''Void Splinters:''' Shard duration is increased to 30s. Shards become weak spots that have +100% Critical Chance when damaged. Shard damage is reduced by -50% 
+ 
+'''How to Acquire Thalys'''
+
+*Trade '''Scuttler Husks''' (earned from The Fragmented at the end of the Isleweaver spiral) for Thalys’ Blueprint at Dominus Thrax or Acrithis in the Dormizone in their “Exchange Scuttler Husks” store.
+**Dominus Thrax will leave your Dormizone when Operation: Eight Claw ends, at which point Acrithis will remain as the permanent Scuttler Husks vendor.
+
+;Misc. QOL Changes
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it. 
+
+;FIXES
+
+'''Top Fixes'''
+*Fixed Sybaris Incarnon’s “Ready Retaliation” perk not increasing Reload Speed. 
+
+'''UI Fixes'''
+*Fixed overlapping UI elements in the Incarnon Installation screen at Cavalero.
+
+'''Misc. Fixes'''
+*Fixed a rare case of Cyte-09’s Resupply applying to Incarnon weapons.
+
+{{ver|38.6}}
+*Fixed rare cases of Incarnons being able to skip multiple Evolutions at once.  
+*Fixed the Lex Incarnon Evolution Hoplite Virtue not increasing the Lex’s base damage.
+*Fixed the bottom of the Cavalero’s Evolve Incarnon window being cut off.
+
+{{ver|38.5.10}}
+*Fixed loss of function when evolving an Incarnon Weapon at Cavalero after viewing the same weapon in your Arsenal first while in the Chyrsalith.
+*Fixed the Strun Wraith missing its recoil stat for its Incarnon Form (when it has an Incarnon Adapter installed).
+**Also fixed it using the default Strun Wraith icon if it had an Incarnon Adapter installed.
+
+{{ver|38.5.6}}
+*Fixed equipped Incarnon weapons not holstering correctly when swapping between other weapons in the Arsenal.
+
+{{ver|38.5.4}}
+*Fixed a crash when attempting to remove an Incarnon Genesis at Cavalero.
+
+{{ver|38.5.3}}
+*Fixed Cestra Incarnon Evolution 4 challenge not resetting on reload.
+*Fixed Burston Incarnon's Ready Retaliation evolution not functioning consistently.
+*Fixed "Remove Incarnon" button missing when talking to Cavalero. 
+**NOTE: We discovered a crash when attempting to use this option, so please do not remove your Incarnons until we address this in a future hotfix.
+
+{{ver|38.5.2}}
+*Fixed Incarnons with 5 Evolutions causing lingering Evolution UI when swapping to an Incarnon with 4 Evolutions in the Arsenal.
+
+{{ver|38.5}}
+*Fixed Gammacor Incarnon not using the “Fire Manual Trigger Weapons Continuously” toggle.
+*Fixed Clients being unable to trigger Incarnon Mode after Host migration in The Circuit.
+*Fixed Paris Incarnon’s Ardent Trigger Evolution (on punch through hit: + 40% Fire Rate for 6s) not applying while in Incarnon Form.
+*Fixed inconsistent UI tracking for the Onos Incarnon Evolution 4 challenge.
+*Fixed Incarnon UI elements overlapping with Weapon Descriptions in the Arsenal if Legacy Menu Scale is used.
+*Fixed Solo-only Challenge pop-ups (for Incarnons) appearing in Multiplayer missions.
+
+{{ver|38.0.8}}
+*Fixed the Lone Gun Incarnon Perk not applying to the Vasto if you do not have a Primary weapon equipped. 
+*Fixed the Ready Retaliation perk not working on Lex Incarnon.
+*Fixed Dera Incarnon's "Crimson Overture" Evolution applying to your equipped Secondary weapon as well.
+*Fixed Incarnon Reticle persisting in Free Camera View in Captura.
+
+{{ver|38}}
+*Fixed the special Incarnon reticle not being visible (unless aiming down sight) while dual wielding a Glaive with a Secondary Incarnon weapon.
+*Fixed being unable to gain progress for Incarnon Challenges while in the Undercroft. 
+*Fixed rare instances where Incarnon Challenges would not progress on certain accounts while playing as a Client.
+*Fixed the Elemental Dominance Sybaris Incarnon evolution displaying the wrong stats in the Arsenal.
+*Fixed rare bug where weapons with Damage that convert to another type (due to Incarnon Form or Mods) would not apply the changed Damage Type to the “Status” tooltip in the Arsenal UI.
+*Fixed the Incarnon Strun "Blazing Barrel" Evolution causing reloading to be less effective.
+
+{{ver|37.0.9}}
+*Fixed the “Ready Retaliation” Incarnon Evolution (on reload from empty: +100% reload speed) applying its buff on Burston and Miter anytime you reload, instead of only when reloading from empty.
+
+{{ver|37.0.8}}
+*Fixed typo in Skana’s Incarnon Evolution I description.
+
+{{ver|37.0.7}}
+*Fixed Okina’s Incarnon Form duration being 90 seconds instead of 180 seconds.
+*Fixed Dera Vandal’s Incarnon Evolution III perks using the wrong names for their buff descriptions (switched “Swift Deliverance” and “Extended Volley”). 
+*Fixed the Incarnon Evolution progress icon persisting in the Arsenal UI when swapping between Incarnon Weapons. 
+*Fixed an incorrect HUD buff icon popping up when using the Sicarus Prime Incarnon. 
+
+{{ver|37.0.6}}
+*Fixed the Okina Evolution 3 Incarnon Challenge not progressing.
+
+{{ver|37.0.4}}
+*Made the following Evolution Perk changes to the Sybaris (Dex & Prime) Incarnon: 
+**Elemental Dominance
+***Dex Sybaris: Increased base Status Chance from +10% to +15% (still doubles in Incarnon Form as intended).  
+***Sybaris Prime: Increased base Status Chance from +5% to +8% (still doubles in Incarnon Form as intended).  
+**Survivor’s Edge
+***Dex Sybaris: Increased base Status Chance from +8% to +10%. 
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+*Tweaked Okina Prime’s Incarnon dagger projectile VFX. 
+*Adjusted the Dera Incarnon’s end point VFX to be a bit smaller so that it doesn’t get mistaken as an AOE.
+*Fixed Sicarus Prime’s Incarnon form Damage Multiplier being unintentionally high. 
+**The multiplier was stacking based on the amount of charges left in the gauge, which on an unmodded Sicarus Prime could reach up to 90x the damage it should be dealing. So we’ve fixed this unintended interaction. 
+**We still want the Sicarus Incarnon to feel impactful so we’ve made made the following buffs in light of the above fix: 
+***Base Sicarus Incarnon:
+****Increased Feigned Retreat and King’s Gambit base Damage from +35 to +50. 
+****Increased Commodore's Fortune’s base Critical Chance from +14% to +18%. 
+****Increased Survivor's Edge Base Critical Chance and Status Chance from +9% to +12%.
+***Sicarus Prime Incarnon:
+****Increased Feigned Retreat and King’s Gambit Base Damage from +35 to +40. 
+****Increased Extended Volley’s Base Magazine Capacity from +9 to +12.  
+***Base & Prime: 
+****Increased Incarnon Charges from 90 to 120. 
+****Tweaked the recoil in Incarnon Form to make it less intense. 
+*Fixed Sicarus’ Incarnon Evolution II “Feigned Retreat” Perk base damage buff (+35) not working. 
+*Fixed activating any Incarnon weapons counting towards Okina’s Incarnon Evolution III challenge (activate this weapon’s Incarnon Form 0/6 times in a mission). 
+*Fixed the Okina daggers in the Incarnon evolution screen being super close together. They are now spaced out so that there’s no sibling squabbles.
+*Fixed “Sicarus Variant” (not a real thing) being listed in the Sicarus Incarnon tooltip in the Circuit reward path UI. 
+*Fixed swapping Perks in the Incarnon Evolution UI for the Dera, Cestra and Sicarus not updating correctly in the stats UI.
+*Fixed crash in Cavalero’s Incarnon Market.
+
+{{ver|37}}
+;NEW INCARNON GENESIS WEAPONS
+
+Cavalero has new offerings for you, Tenno!
+
+The following weapons now have Incarnon Geneses available to install. Earn them from The Circuit Steel Path reward track. Once acquired, visit Cavalero in the Chrysalith on the Zariman to have him install them to the corresponding weapons. 
+
+<u>'''NOTE: These weapons will become available in the Steel Path Circuit reward track with the upcoming weekly reset on Monday, October 7th @ 0:00 UTC.'''</u>
+
+*They will also become available to purchase from Cavalero’s Incarnon Market (Chrysalith, Zariman) when they are offered in The Circuit on October 7th @ 0:00 UTC. 
+
+'''Dera (Base & Vandal)'''
+
+Awaken this weapon’s ability to fire high power beams and gain Magnetic damage.
+
+'''Sybaris (Base, Dex & Prime)'''
+Awaken this weapon’s ability to fire 4-round bursts and gain Blast Status.
+ 
+'''Cestra'''
+
+Awaken this weapon’s ability to increase its Critical Chance the longer it is fired uninterrupted. 
+
+'''Sicarus (Base & Prime)'''
+
+Awaken this weapon’s ability to ricochet its bullets. 
+
+'''Okina (Base & Prime)'''
+   
+Awaken this weapon’s ability to spawn spectral daggers on kill. Daggers seek out enemies, applying max Cold Status Stacks. 
+
+Here is the updated Offering Rotation Schedule for the Steel Path Circuit with these new additions:
+*Week 1: Braton, Lato, Skana, Paris, Kunai (this week’s offerings)
+*Week 2: Boar, Gammacor, Angstrum, Gorgon, and Anku 
+*Week 3: Bo, Latron, Furis, Furax, Strun 
+*Week 4: Lex, Magistar, Boltor, Bronco, Ceramic Dagger 
+*Week 5: Torid, Dual Toxocyst, Dual Ichor, Miter, Atomos
+*Week 6: Ack & Brunt, Soma, Vasto, Nami Solo, Burston 
+*Week 7: Zylok, Sibear, Dread, Despair, Hate 
+*'''Week 8: (NEW) Dera, Sybaris, Cestra, Sicarus, Okina (Monday, October 7th @ 0:00 UTC)'''
+
+;CHANGES
+*Changed the description of the Swordsman’s Celerity Incarnon Perk for the Anku and Bo. 
+**Removed the “With Melee Equipped:” portion as this condition did not work and was always applying the Movement Speed bonus regardless of whether or not Melee was equipped. So now it reads “+30% Movement Speed”.
+
+;TOP FIXES
+*Fixed Torid Incarnon’s poison cloud charging its Transmutation gauge while its Incarnon Form is active if it is modded for Blast.
+*Fixed Incarnon Geneses of the Hate, Dual Ichor, Ceramic Dagger, Ack & Brunt, and Sibear missing the custom Melee Incarnon reticle.
+*Fixes towards Incarnon Challenge progress not tracking on specific accounts when playing as Client.
+**Certain challenges have been fixed, but we are aware that this issue is affecting many challenges for affected Tenno. We recommend attempting these challenges Solo or as Host while we continue to investigate.
+*Fixed Primary/Secondary Incarnons losing their special Incarnon reticle if the Melee Retaliation Arcane is equipped
+
+;FIXES
+'''UI Fixes:'''
+*Fixed activating Incarnon mode on a weapon while reloading not properly resetting the circle around the reticle. 
+**This UI element is used to denote both reload and Incarnon transformation, resulting in the Incarnon transformation appearing to be completed prematurely.
+
+'''General Fixes:'''
+*Fixed the Felarx and Strun Incarnon Transformations getting cancelled when shooting directly after triggering the Transformation. They will now match other Incarnon guns where a shot cannot be fired until the Transformation animation is complete.
+*Fixed the Incarnon UI elements (such as the Transmutation gauge) appearing in Duviri missions for Incarnon weapons you do not own.
+
+{{ver|36.0.8}}
+*Fixed Melee Incarnons not displaying Incarnon charging UI for Clients with Melee Retaliation equipped.
+
+{{ver|36}}
+*Fixed certain Incarnon Weapon stats showing as “0” and the UI showing a comparison state as if Mods had been equipped, when in fact they had not yet. 
+*Fixed repeatedly hovering over Praedos’ “Drifting Grace” Incarnon Evolution incorrectly increasing a Warframe’s Sprint Speed stat in the Arsenal UI.
+*Fixed the Critical Multiplier from Braton Incarnon’s “Prelude of Might” perk not being indicated in the Arsenal stats (this was strictly a UI issue, the stats increase was applying).
+*Fixed Ruvox Incarnon’s Damage stat not updating from Impact to Puncture when transformed to Incarnon Mode in the Arsenal stats.
+*We’ve updated Incarnon Evolution descriptions across all Incarnon Weapons and Incarnon Genesis to improve overall clarity and be more consistent with Mods, Arcanes, and each other. For reassurance, the upgrades themselves have not changed, only their descriptions. 
+**For example, Incarnons which previously contained the phrase “Increase Critical Chance by |VALUE|%” now read “Increase Base Critical Chance by |VALUE|%.
+*The Magistar Incarnon’s Evolution II Perk ‘Crushing Verdict’ has been changed from multiplicative follow-through to base follow-through. **This means that the value also changed from +100% to +40% to maintain the same effect. Players should not notice a functional change.
+*The Nami Solo Incarnon’s Evolution II Perk ‘Master’s Flourish’ has had its text corrected. The effect has not changed, but the text did not match the effect this perk was providing.
+**The text has been changed from “On Finisher:+20% Health per second for 10s.” to  “On Finisher: +40 Health per second for 10s."
+*Fixed interacting with a Terminal while a Glaive and Incarnon Form Pistol are dual-wielded resulting in only the Incarnon Form reticle being used. Now it should properly swap between Dual-Wield and Incarnon reticles depending on aim state.
+*Fixed Clients seeing the Incarnon Evolution challenge UI popping up in Duviri for unowned Incarnon Weapons (players cannot evolve these weapons as they do not own them, so the popup was misleading).
+*Changed the Braton Incarnon Genesis’s Evolution III Perk (On Punch Through Hit: 20% chance for 10% Ammo restored) to give 10% of the Braton’s Maximum Ammo instead of 10% of an Ammo pickup.
+**On an unmodded Braton Prime, this means the Perk will now give 60 Ammo instead of the previous 8 Ammo when it triggers.
+*Fixed Mirage’s Hall of Mirrors clones not shooting Incarnon Form weapons unless they had hit enemies before the Incarnon Form was triggered.
+*Fixed the Onos Evolution V challenge (Complete a solo mission with an Incarnon Weapon equipped in every slot) not completing when entering Extraction in Titania’s Razorwing form.
+*Fixed Onos’ Incarnon Form projectiles hitting enemies that are directly behind the player instead of where they are firing.
+*Fixed weapons in Incarnon Mode (notably Paris Prime and Dread Incarnon) dealing less damage to enemies trapped in Zephyr’s Tornadoes.
+*Fixed cases of the Onos’ Incarnon Form beam being misaligned from the reticle.
+**Also made under-the-hood changes to improve performance issues related to the Onos.
+*Fixed the Incarnon Mode switch sound not playing if you are dual wielding with Glaive.
+*Fixed the Rank 5 Incarnon challenge "Complete a Solo mission with an Incarnon weapon equipped in every slot" not completing if the player enters extraction as Operator.
+*Fixed the Incarnon Ceramic Dagger upgrade Gun and Blade triggering when killing enemies with a Secondary weapon.
+
+{{ver|35.5.3}}
+*Onos Changes & Fixes:
+**Increased Impaler Ferocity’s damage buff from +10% to +200% for 10 seconds. 
+***This is a fixed amount and does not stack up to 10x like the previous “+10% up to 10x stacks”. 
+**Increased Swift Deliverance’s Projectile Speed buff from +30% to +50%. 
+***We also fixed an issue where this buff was only being applied to while aiming. 
+**Fixed the “Sequential Skullbuster” Evolution perk not resetting its consecutive headshot stacks after missing a hit on a new enemy. 
+**Fixes to the Onos’ Incarnon Form Projectile ring and shot trail VFX positioning. 
+**Fixed a floating mesh lingering from the Onos while in Incarnon Form after swapping between it with the “Show when Holstered” option is toggled on. 
+**Fixed the Onos’ transition to/from Incarnon sound FX being out of sync with the animation. 
+**Fixed the Onos’ holster position being on the thigh instead of on the hand.
+**Fixed the Onos not being visible while riding K-Drive/Merulina. 
+*Fixed a combination of Protea’s Dispensary and Onos’ Incarnon Form causing Primary Weapons to exceed their Maximum Ammo amount.
+*Updated the Incarnon Evolution descriptions to provide more instructions about accessing Incarnon Evolution Challenges.
+**Now reads: “Challenge complete. Select Upgrade to unlock the next challenge.”
+*Fixed the "Incarnon ready" sound FX playing when swapping to/from an Incarnon Form weapon or Transferencing back to your Warframe with an Incarnon Form weapon equipped.
+*Fixed Ceramic Dagger Incarnon’s Gun and Blade Evolution Perk using the wrong description and Breacher’s Opportunity being blank. 
+
+{{ver|35.5.2}}
+*Fixed certain Incarnon Secondaries missing the new special reticle introduced with Dante Unbound when in Incarnon form.
+
+{{ver|35.5}}
+;NEW INCARNON WEAPONS
+
+'''RUVOX'''<br/>
+Albrecht's Void experiments revealed the true destructive potential of this fist weapon. In Incarnon form, perform Heavy Slams to impale nearby enemies with spikes.
+
+'''ONOS'''<br/>
+Albrecht's Void experiments revealed the true destructive potential of this wrist-mounted cannon. In Incarnon form, draw in ambient power to deal steadily increased damage to enemies. At full power, release a blast of Heat.
+
+;General UI Changes&#58;
+
+*Added “Incarnon Upgrade Available” to the notifications drop-down list to inform players when they have an Incarnon Weapon that has pending Evolutions. Hovering over it will show the list of Incarnon Weapons that are available to update in the Arsenal/at Cavalero. 
+**''Note: The tooltip will only list the Incarnon Weapons you have equipped, so a maximum of Weapons (Primary, Secondary, and Melee) will show here.''
+*Added an “UPGRADE AVAILABLE” category to Cavalero’s “Evolve Incarnon Weapons” screen that’ll sort the weapons available to be upgraded.
+**These weapons also now have an “Evolve” tag, icon, and special backing to indicate they have upgrades available.
+*Added a new Reticle for Melee Incarnon weapons to a) better communicate when the Incarnon form is ready and b) better showcase how much Incarnon charge is remaining.
+**Now an indicator will appear at the bottom of the Reticle when Incarnon Form is ready to trigger.
+**A custom reticle appears while in Incarnon Form, which showcases how much Charge is left via a progress bar in the inner section.
+**Also added new SFX when swapping to and from a weapon in Incarnon form.
+**'''Known issue:''' We are aware that some of the Melee Incarnon Weapons are missing this new reticle! We are investigating a fix. 
+*Made some visual updates to the Reticle for Primary/Secondary Incarnon Weapons to improve visibility similar to the changes above for Melee Incarnon weapons:
+**A new indicator will appear at the bottom of the Reticle when Incarnon Form is ready to trigger. 
+**The remaining Charge in the bar is now a blue color (the previous white was at times very difficult to see in contrast with the environment).
+
+;TOP FIXES
+*Fixed Latron Incarnon’s “Swift Punishment” Evolution tooltip missing the  "With Sprint Speed 1.2 or Higher" buff description.
+
+;GENERAL FIXES
+*Fixed multiple Primary Incarnon HUD buffs (Gorgon, Burston, Torrid, Dread, Braton, Paris) using a generic icon instead of their own. 
+*Fixed one of Dread Incarnon’s Evolution missing localized text.
+
+{{ver|35.1}}
+*Fixed Incarnon Mode not activating when dual wielding with Glaive.
+*Fixed Melee Influence being triggered by Dual Ichor Incarnon’s Toxin fields.  
+**''Melee Influence is intended to trigger “On Melee Electricity Status” and not from secondary effects (as they are not considered direct Melee hits). Since the Toxin fields deal damage independently of Melee attacks, it does not meet the Arcane’s criteria of triggering only if the Electricity Status originates from the weapon in hand.''
+
+{{ver|35.0.7}}
+*Fixed the Ammo Pool for Primary Weapons increasing beyond its max intended amount after transforming the Angstrum to its Incarnon Form and picking up ammo while Primary is out.
+*Fixed icon missing in the HUD for Burston Incarnon’s “Fortress Salvo” buff.
+*Fixed incorrect icons being used in the HUD for the Zylok and Kunai Incarnon evolution buffs.
+
+{{ver|35}}
+*Fixed custom reticle color from HUD settings not applying to Incarnon Weapons.
+*Fixed a rare issue where Incarnon challenge requirements could be surpassed which prevented the next Evolution tier from being unlocked.
+*Fixed an issue where aiming at enemies with Incarnon weapons, like the Felarx, caused a brief white flash in the reticle. The reticle now remains red as intended.
+
+{{ver|34.0.7}}
+*Fixed Clients receiving self-damage while shooting the Furis in Incarnon Form inside of a bullet attractor field (notably Xaku’s Whisper).
+*Fixed the “Incarnon Upgrade Available” Orbiter pop-up occurring when you already have all of the Incarnon’s upgrades unlocked.
+
+{{ver|34.0.5}}
+*Fixed the “Kill X Eximus with the weapon’s Incarnon Form” challenge for the Laetum/Phenmor/Felarx resetting even after completion.
+*Fixed the Magistar Incarnon’s Crushing Verdict buff HUD icon appearing as a black square.
+
+{{ver|34}}
+*You can now swap Incarnon Evolutions in the Arsenal! 
+**''Note: You will still need to visit Cavalero to unlock each Evolution, but once that’s done, you can swap to your heart’s delight from the comfort of your Orbiter.''
+*Improved the Incarnon UI VFX to better indicate when charges have been depleted.
+*Optimized trail particles count on the Latron Incarnon Genesis’ projectile.
+*Fixed Gorgon Incarnon challenge for Evolution IV not resetting when reloading if you’re the Client.
+*Fixed weapons with Incarnon Genesis not being offered as options in Teshin's Cave.
+*Fixed triggering Galvanized Aptitude on the Telos Boltor Incarnon granting it far more direct hit damage (at times tenfold) than intended. 
+*Fixed Dread Incarnon not expending its remaining charges upon switching back from Incarnon Mode. 
+*Fixed Dread Incarnon’s Stalker’s Resentment perk (with Hate and Despair Equipped: Hits increase damage by +10, stacks up to 5x. Resets on missed shot) resetting if ANY arrow in a volley is missed. This has been changed to be much more forgiving, and will now reset if ALL arrows miss. Each projectile still contributes to the stacks.
+*Fixed the Evolution IV challenge (Kill 40 enemies while airborne) for the Gammacor Incarnon (base and Synoid) tracking kills while not in the air as required.
+*Fixed Braton Incarnon’s Prelude of Might perk always applying instead of on its intended trigger condition (with Critical Chance Below 50%).
+*Fixed Incarnon Genesis Weapons having stretched UI icons. 
+*Fixed the “Incarnon Form” UI indicator missing for the Burston Prime while it is active.
+
+{{ver|33.6.5}}
+*Added clarification to Anku’s Incarnon Form description and function. Now, successful slide attacks grant +3 Range and inflict guaranteed Bleed Status Procs for all attacks for 6s. 
+**''Previously, the Anku’s Incarnon form would increase the bias towards Slash damage, but the result was not as impactful as we hoped. Now, this has been replaced with guaranteed Bleed Procs.''
+**''While making this change, we found that all melee attacks following a Slide Attack were able to maintain the Incarnon buff (instead of just the intended Slide attack), so long as the attack animations were uninterrupted. We have fixed this issue and incorporated this functionality as a 6s timer, to better facilitate this unintentional, but obviously desirable interaction. So overall, the mechanic is now much more comprehensible and achievable!''
+**''Added clarification: Some may have noticed that after last week’s Hotfix the description had been changed, but not the functionality - which is now live!'' 
+*Increased Anku’s Evolution II damage buffs for the Edge of Justice and Guardian’s Promise upgrades from +20 to +50. 
+*Updated Angstrum’s Incarnon Form description to specify that “direct hits” charge Transmutation, as per the change that went out in last week’s Hotfix. 
+*Fixed the Gammacor Incarnon not clearing its charges when reverting back to its non-Incarnon form.
+
+{{ver|33.6.4}}
+;Incarnon Genesis Changes&#58;
+
+A little over two weeks have passed since the Gammacor, Angstrum, Boar, and Gorgon Incarnon Geneses became available to earn on the Circuit. This has given you time to put them to work in-mission and share your thoughts with us and much of the feedback we’ve seen has consisted of requests to improve their Incarnon Forms. So today’s Hotfix brings you tweaks to reduce the friction to charging Transmutation and to increase the fluidity between modes. Paired with some other general stat improvements and fixes, take them for another spin and see how they feel! 
+
+The changes below apply to the base and variant versions of the weapons. Please note that we’re also reviewing the Anku Incarnon for our next Hotfix. 
+
+<u>Gammacor:</u>
+*Charging the Incarnon Transmutation gauge is now twice as fast!
+*Increased the explosion damage of its Incarnon projectile from 620 to 660 (Synoid from 760 to 800). 
+*Increased the Critical Chance bonus from Evolution IV Perk 1 (Critical Parallel) from 18% to 20% (Synoid from 6% to 10%). 
+*Increased the Critical Chance from Evolution IV Perk 2 (Survivor's Edge) from 10% to 12% (Synoid from 4% to 6%) and the Status Chance from 6% to 10% (Synoid from 4% to 6%). 
+*Increased the Status Chance from Evolution IV Perk 3 (Elemental Balance) from 12% to 20% (Synoid from 6% to 10%). 
+
+<u>Angstrum:</u>
+*Now uses direct projectile hits instead of headshots to charge its Incarnon Transmutation gauge. 
+**''The projectile must physically hit an enemy in order for it to count towards the charge, not the AOE damage dealt to them within proximity of the projectile.'' 
+*Improved tracking, speed and targeting of the Incarnon projectiles and added more ricochets off the walls to make it easier for them to land. 
+*Increased the Critical Chance bonus from Evolution IV Perk 1 (Critical Parallel) from 10% to 14% (Prisma from 6% to 10%). 
+*Increased the Critical and Status Chance bonus from Evolution IV Perk 2 (Survivor's Edge) from 6% to 9% (Prisma from 4% to 6%). 
+*Fixed being unable to reload the Prisma Angstrum after switching to Incarnon Form. 
+*Fixed Angstrum’s Incarnon Form altering the ammo pool of the equipped Primary weapon. 
+
+<u>Boar:</u>
+*Changed the way Elemental Balance’s Status Chance bonus (we will be doing the same for Survivor’s Edge in a follow up hotfix) applied to be consistent with the Strun Incarnon: Now it applies to each projectile instead of being divided by the Multishot count.
+**''Prior to the above change, Elemental Balance’s 12% Status Chance bonus would grant 7.5% - 9% per projectile. Now it grants 7.5% - 19.5% per projectile.'' 
+
+<u>Gorgon:</u>
+*Removed the initial charge delay on Incarnon projectiles fired and replaced it with an automatic trigger type. 
+**''In other words, you can now hold the fire weapon input to continuously fire its projectiles as long as a charge is available. The former 1.2 second charge delay is its new auto fire rate.'' 
+*Adjusted projectile detonation times so that it better matches the fire rate of each variant (base version having the longest and Prisma the quickest).   
+**''This goes hand in hand with the two above changes, with the initial charge delay removed and replaced with an automatic trigger there was room to establish a better rhythm for detonation while firing in auto. Instead of many projectiles taking a while to detonate, they will now roughly do so around the next auto shot fired.  '' 
+
+<u>General Incarnon Fixes:</u>
+*Fixed the Evolution VI Incarnon Challenge (Complete a mission with an Incarnon Weapon in every slot) not completing for the Felarx, Innodem, Laetum, Phenmor and the Praedos when using weapons with Incarnon Geneses installed. 
+*Fixed the Lex Incarnon Genesis’ final evolution challenge (Get 5 Headshots with this weapon in Incarnon form in a single mission) considering headshots from all weapons.
+*Fixed the Sibear Incarnon Genesis’ Evolution II “Thane’s Wrath” perk missing its UI icon.
+*Fixed the “Incarnon Form” text missing from the bottom right UI elements for the Gammacor and Synoid Gammacor while in Incarnon Form.
+
+{{ver|33.6.3}}
+*Updated Incarnon Genesis descriptions to reduce important information being cut off in the Steel Path Circuit Reward selection screen.
+
+{{ver|33.6.2}}
+*Added Incarnon descriptions to the on-hover pop-up in the Steel Path Circuit reward selection screen.
+
+{{ver|33.6}}
+;NEW INCARNON GENESES
+
+New Incarnon Geneses are being added to the Circuit Steel Path reward path! Once acquired, players can install them into the applicable weapons by visiting Cavalero on the Zariman.
+
+'''Boar (base and Prime)'''<br/>
+Awaken this weapon’s ability to fire three short-range beams that chain link enemies in Incarnon Form.
+
+'''Gammacor (base and Synoid)'''<br/>
+Awaken this weapon’s ability to fire projectiles that pull enemies into a Cold Damage explosion in Incarnon Form.
+
+'''Angstrum (base and Prisma)'''<br/>
+Awaken this weapon’s ability to launch target-seeking fireballs that ricochet toward enemies in Incarnon Form.
+
+'''Gorgon (base, Wraith, and Prisma)'''<br/>
+Awaken this weapon’s ability to fire embedding projectiles that explode with Heat Damage in Incarnon Form.
+
+'''Anku'''<br/>
+Awaken this weapon’s ability to increase Range and Slash Damage during slide attacks in Incarnon Form.
+
+'''Circuit Reward Path Rotation Date: Sunday, July 30th'''<br/>
+With respect to current Circuit Reward Path rotation, we wanted to give players fastest access to these new Incarnons as possible. As a result, we are altering the current Steel Path Circuit reward rotation to ensure they show up next week (July 30th).
+
+Here is the updated Offering Rotation Schedule for the Steel Path Circuit:
+
+Week 1: Braton, Lato, Skana, Paris, Kunai (this week’s offerings)<br/>
+Week 2: ('''NEW''') Boar, Gammacor, Angstrum, Gorgon, and Anku<br/>
+Week 3: Bo, Latron, Furis, Furax, Strun<br/>
+Week 4: Lex, Magistar, Boltor, Bronco, Ceramic Dagger<br/>
+Week 5: Torid, Dual Toxocyst, Dual Ichor, Miter, Atomos<br/>
+Week 6: Ack & Brunt, Soma, Vasto, Nami Solo, Burston<br/>
+Week 7: Zylok, Sibear, Dread, Despair, Hate
+
+'''New Incarnon Geneses Acquisition Method: Incarnon Market at Cavalero'''<br/>
+In addition to acquiring these new Incarnon Geneses via the Steel Path Circuit Rewards, they will also be available for purchase at Calavero with Platinum in the Incarnon Market starting the week they are available on the Circuit Reward path.
+
+As previously discussed on Devstream 172, the intention behind this experiment is to offer players the option to pay-to-skip should they desire, while ensuring that the free acquisition path is not prohibitive for players. Only these 5 new items will be available for Platinum via this experiment, and will become available following the Weekly Reset on July 30th.
+
+The “Incarnon Market” option will appear at Cavalero on July 30th once the rotation to the new Incarnon Geneses occur and will be permanently accessible as a one-time purchase for players who have unlocked The Steel Path.
+
+;GENERAL CHANGES&#58;
+*Updated the Incarnon Form transformation animations for the Dual Toxocyst.
+
+;INCARNON FIXES&#58;
+*Fixed Torid’s Renewed Horror perk not doubling duration on the damage field duration on first shot as intended. 
+*Fixed Evolution perks not being reflected in the Incarnon Weapon’s upgrade screen stats in Teshin’s Cave. 
+*Fixed Latron’s Incarnon Mode not benefiting from the Double Tap Augment Mod. 
+*Fixed Furis’ Haven Foray Incarnon perk not applying its bonus damage from Overshields. 
+*Fixed being able to self-stagger using the Ceramic Dagger Incarnon heavy attack.
+
+;UI/HUD FIXES&#58;
+*Fixed interacting with the “Incarnon Upgrade Available” prompt in your HUD while already in the “Evolve Incarnon Weapons” Menu at Cavalero resulting in function loss.
+
+{{ver|33.5.5}}
+*Fixed being unable to remove an Incarnon Genesis from a weapon if it is the only weapon that has one installed.
+
+{{ver|33.5.4}}
+*Fixed the Bo (base and variants) Incarnon’s Evolution IV challenge description not stating that it requires “slide attacks” to complete. 
+**''Was: Kill X enemies with this weapon.''
+**''Now: Kill X enemies with slide attacks.''
+*Fixed the Felarx Incarnon’s Evolution V challenge description appearing as a file path.
+*Fixed blinding VFX occurring when dual wielding the Furis Incarnon with a Glaive weapon.
+
+{{ver|33.5.3}}
+*More fixes towards the Strun Prime Incarnon not refilling its magazine when transforming from their Incarnon Form to base. 
+*Fixed challenge descriptions appearing as a file path for the following Incarnon Geneses weapons:
+**Braton (all variants) Evolution IV 
+**Furax’s (all variants) Evolution IV 
+**Ceramic Dagger’s Evolution IV 
+**Dual Ichor’s Evolution IV 
+**Sibear’s Evolution IV 
+**Miter’s Evolution IV 
+**''Known (fix to come): Felarx’ Evolution V''
+*Fixed the “Kill X enemies with this weapon’s Incarnon Form” Incarnon challenge description specifying “Eximus enemies” instead of just “enemies”.
+
+{{ver|33.5.2}}
+*Fixed being unable to uninstall Incarnon Genesis and getting the “Something went wrong during Incarnon Genesis removal. Please try again.” error when attempting to do so. 
+**''Also fixed players getting charged 5 Pathos Clamps for attempting to remove the Incarnon Genesis, even with the error pop-up. <s>We will be running a script shortly to refund Pathos Clamps to affected players.</s> Script has completed!''
+*Fixed Latron’s Incarnon Evolution II “ Swift Punishment” perk not granting its damage buff as intended with Sprint Speed 1.2 or higher. 
+*Fixed the Strun and Ferlarx Incarnons (base and variants) not refilling their magazine when transforming from their Incarnon Form to base.
+
+{{ver|33.5}}
+;INCARNON GENESES CHANGES
+
+'''Incarnon Geneses Removal:'''<br/>
+Cavalero can now remove Incarnon Geneses in the Chrysalith on the Zariman! 
+
+Select the “Evolve Incarnon Weapons” option and then the weapon you wish to remove the Incarnon Genesis from. The new “Remove Incarnon'' option is available upon selecting an eligible Incarnon Weapon via the Evolution screen from Cavalero.
+
+Removing an Incarnon Genesis will return it to your inventory, but '''you will not be refunded for the original resources used to install it.'''
+
+'''General Incarnon Geneses Changes & Fixes:'''
+*Added “Owned” and “Installed” Icons to Incarnon Geneses you own / have installed in the Steel Path Circuit Rewards selection screen.
+*Soma (base and Prime) Incarnon Genesis Changes: 
+**Soma Prime’s Incarnon Form fire now triggers the “Hata-Satya” Augment Mod’s Critical Chance buff. 
+***''Prior to this change, the Hata-Satya was part of the following list of Augment Mods that had no interaction with their weapon’s Incarnon Form - this is their current status:'' 
+****''Kunai’s Stockpiled Blight: It is intended for the Mod not to interact as it specifies Magazine capacity and Kunai’s Incarnon Form uses charges to fire, not ammo.'' 
+****''Latron’s Double Tap: We are investigating functionality and will share the outcome.'' 
+**Increased Status Chance and weighted total damage slightly more towards Slash Damage. 
+**“Fresh Havoc” Evolution IV perk 1: 
+***Increased the damage from +4 to +6 on reload from empty. 
+***Changed stacks from 3x to 2x. 
+**“Elemental Balance” Evolution IV perk 2 has been replaced with “Fatal Affliction”:
+***+40% damage per Status affecting target. 
+**“Zeroed In” Evolution IV perk 3: 
+***Increased Critical Damage from +0.4x to +0.6x. 
+*Melee Slam Damage Mods (such as Seismic Wave) now affect the Furax Incarnon Mode’s AOE Heat Damage on Heavy Slam attacks. 
+*Updated the description for Furis’ “Stormburst” Evolution I perk to better explain how it is triggered: 
+**''Was: Increase Damage by +28 (Furis) / +34 (Mk1). On Hit with Electricity: +40% multishot for 2s. Stacks up to 3x.''
+**''Now: Increase Damage by +28 (Furis) / +34 (Mk1). '''On hitting enemies affected by Electricity Status:''' +40% multishot for 2s. Stacks up to 3x.''
+*Changed Dread’s “Coup De Grace” Incarnon Evolution II perk name to “Stalker’s Resentment” and updated its description to better inform of its interaction with the other Stalker weapons. 
+**''Was: Increase Damage by +10. +10% Fire Rate, stacks up to 5x. Resets on missed shot.''
+**''Now: With Hate and Despair Equipped: Hits increase damage by +10, stacks up to 5x. Resets on missed shot.''
+*Fixed a redundant hit effect from the Paris’ Incarnon mode by removing it.
+**''The projectile on the Paris’ Incarnon mode had an unnecessary passthrough effect that would still trigger every time it hit a target, which was not needed!''
+*Fixed the explosions from Hate’s Incarnon Form causing players to be self-staggered or knocked down. 
+*Fixed Furis’ Incarnon Form causing self-damage when shooting an enemy that is affected by Scourge’s Alt-Fire.
+*Fixed Sibear’s “ice field on Slam” in Incarnon Mode missing its VFX - making it seem as if it is not functional. This was purely a visual bug, the effects of the ice field still applied.
+*Fixed the Zylok's Incarnon Form explosion not hitting enemies within range of the explosion if they were obstructed by another enemy.
+*Fixed low level enemies killed by headshots not filling the Incarnon Mode gauge for Primary and Secondary Incarnon weapons. 
+*Fixed the Torid gaining Incarnon charges by shooting at dead enemies. 
+*Fixed headshots from the Dual Toxocyst counting as body shots due to its high Status - making it extremely difficult to complete the Evolution IV challenge (“Get 17 consecutive headshots”) as Status Effects would often reset it. 
+*Fixed Melee Incarnon weapons (original and Genesis) missing their Incarnon Form stats in the Arsenal. 
+*Fixed the Innodem not transforming into Incarnon Mode when performing a Heavy Attack with the required 5x Melee combo count (also affected the Evolution IV “Incarnon Imago” perk). 
+*Fixed Nami Solo’s “Master's Flourish”  Incarnon Evolution II perk constantly regenerating Health instead of “On Finisher” as intended. 
+*Fixed Bronco Prime’s Incarnon Form “Max Charges” showing 40 instead of the intended 20. 
+**''It was always 20 in mission, this was just a description error in the Arsenal stats!''
+*Fixed the Evolution IV description of the Prisma Skana’s Incarnon Genesis stating 30% Status Chance increase instead of the intended 20%.  
+**''It was always 20% in mission, this was just a description error in the Arsenal stats!''
+*Fixed the resource requirements to install Incarnon Geneses at Cavalero only showing the exact amount required instead of including the total amount owned. 
+*Fixed Atomos’ Incarnon Form missing its projectile VFX. 
+*Fixed switching to Incarnon Mode with the Strun Wraith causing ammo to stick to the player and follow them around.
+*Fixed weapons with Incarnon Geneses installed not showing up in the Arsenal search function for “Incarnon”.
+
+{{ver|33.0.13}}
+*Changed the Dual Toxocyst Incarnon Genesis’ Evolution IV description to be accurate to the intended requirements (this was always the case, the description simply did not reflect it): 
+**Old: “Kill 0/17 enemies without reloading.”
+**New: “Get 0/17 consecutive headshots.” 
+***''Reloading never reset the challenge, so it was removed from description for inaccuracy. It does reset if you hit a body shot.''
+*Fixed Incarnon Genesis Atomos’ Evolution II perks not working at all. 
+*Fixed Incarnon Genesis Torid gaining charges while in Incarnon form by shooting enemies with Saryn’s Toxic Lash. 
+**''It is intended that charges cannot be gained while already in Incarnon form.''
+*Fixed Incarnon weapon stats disappearing in the Arsenal after unfocusing and refocusing on a weapon using an Incarnon Genesis. 
+*Fixed arrows shot from Incarnon Genesis Bows (Paris & Dread) not disappearing until they are out of their Incarnon Form. 
+*Fixed Clients Incarnon Genesis Bow quivers (Paris & Dread) and Secondary pouches (Despair & Kunai) not changing back to their default appearance after they are out of their Incarnon form. 
+
+{{ver|33.0.11}}
+*Added weapon name to the confirmation prompt when installing an Incarnon Genesis. 
+**Ex: “Are you sure you want to install an Incarnon Genesis on '''Prisma Skana'''?”
+*Fixed Dual Ichor’s Incarnon Form not having its intended function of creating Toxin clouds after killing enemies when wielded by Client.
+*Fixed attachments not showing while riding a K-Drive (and secondary is equipped) on the Furis, Atomos, Lex, Bronco, and Vasto with Incarnon Geneses.  
+*Fixed the Zylok’s Incarnon Form not displaying when dual wielding with a Glaive and while riding a K-drive. 
+*Fixed Incarnon transformation animations not playing while riding Kaithe.
+*Fixed the Incarnon Form transformation SFX spamming after you reach 0 ammo with weapons that have Incarnon Genesis installed.
+
+{{ver|33.0.8}}
+*Fixed thrown weapons with Incarnon Genesis equipped (Kunai for example) playing the Incarnon Mode SFX when they are not in that state. 
+*Fixed the SFX when Incarnon Mode ends not playing for weapons with Incarnon Genesis equipped.
+
+{{ver|33.0.7}}
+*Updated Strun’s Incarnon Genesis Evolution II “Blazing Barrel” description to say “On Firing” instead of “On fire”. 
+**''Now reads: “Increases Damage by +2. On Firing: +5% Multishot. Stacks up to 5x.”''
+*Fixed Ceramic Dagger’s Incarnon Evolution II upgrades “Gun and Blade” and “Butcher’s Opportunity” not applying their damage bonuses.
+*Fixed Boltor Prime’s Status Chance Incarnon Evolution IV upgrades being lower than intended (was 10% and is now 18%).
+
+{{ver|33.0.6}}
+;Resource Cost Changes for Incarnon Genesis Installation&#58;
+ 
+We have reduced the Duviri resource cost requirements for certain resources used in the Incarnon Genesis installation process at Cavalero. 
+
+We’re a bit over a week since the launch of The Duviri Paradox and have reviewed how players participate in resource collecting in Duviri. Ultimately, it was determined that the resource costs for Incarnon Genesis installation were simply too high for what players were earning.
+
+That said, the new resource costs now more accurately reflect what the average player collects as they complete Spirals. Incarnon Genesis costs specifically have been reduced for the following resources, with other costs remaining untouched: Ariette Scales, Nacreous Pebble, Saggen Pearl, Aggristone, and Lamentus.
+
+We are working on a script to refund applicable Incarnon Genesis costs. Seeing as there have been considerable reductions to costs you may have already purchased, we want to appropriately refund those contributions in light of these changes. 
+
+More details to come on exactly what the scripts will entail and when you can expect them to be run.
+
+;Changes&#58;
+*Changed the following Skana variant’s “Elemental Excess” Incarnon Genesis evolution:
+**Prisma Skana: Increase Status Chance by 20% (was 30%)
+**Skana Prime: Increase Status Chance by 10% (was 24%)
+***''Varying values for variants are intended for all Incarnon Genesis weapons, so the Skana was adjusted to match that format.''
+
+{{ver|33.0.5}}
+*Made various updates and fixes to the sound FX for Incarnon Genesis weapons.
+*Updated the VFX for Dread’s Incarnon Mode.
+*Fixed Melee Incarnon Weapons using the incorrect HUD indicator to state that Incarnon Mode was ready. 
+*Fixed arrow facing the wrong way when using any skin on the Paris’ Incarnon Mode. 
+
+{{ver|33.0.4}}
+*Updated the Zylok, Despair, Hate, and Sibear’s Incarnon Mode VFX.
+*Fixed the Nami Solo’s Incarnon Form (with Incarnon Genesis equipped) VFX blocking vision with certain holster cosmetics/positions.
+*Fixed Nami Solo’s VFX being oversized and covering the Evolution screen at Cavalero.
+
+{{ver|33.0.3}}
+*Updated the VFX on the Ack & Brunt, Soma, Vasto, Burston, and Bronco Incarnon Geneses.
+*Made several fixes and updates to Incarnon Geneses SFX (specifically how Host/Clients hear them).
+*Fixed a non-functional Evolutions screen after selecting Cavalero’s “Evolve Incarnon Weapons” option if you only have one eligible weapon and no other Incarnon Weapons (Incarnon Genesis weapons and the Felarx, Innodem, Laetum, Phenmor, and Praedos).
+**Evolutions were able to be selected but the UI was not reflecting that - leading to players being unable to see that their Incarnon Genesis has been equipped.
+*Fixed rare crash when using Kunai with Incarnon Genesis equipped.
+
+{{ver|33.0.1}}
+*Fixed several [PH] tags in Incarnon Genesis Evolution descriptions.
+
+{{ver|33}}
+;NEW GAMEMODE&#58; THE CIRCUIT
+
+;Steel Path Circuit
+Your journey in the Steel Path Circuit will be towards earning new Incarnon Genesis Adapters that can be installed across a variety of Weapons. The first time you enter the Steel Path Circuit each week (following the weekly reset on Sundays at 00:00 UTC), you will be prompted to select two Incarnon Genesis from a pool of five choices.
+
+'''Be mindful of the order you select them in, as this will decide what tier they are available at in your Reward Path.''' Your first choice will be unlocked at Tier 5, and your second choice at Tier 10. This order is reflected in the Tier icons above your selections.
+
+You can deselect and re-select Incarnons to get them in the order you wish. Once you’re satisfied, you can confirm your selections and they will be locked in for the week.
+
+Thirty total Incarnon Genesis can be acquired from the Steel Path Circuit at launch. '''Five of these will be available to choose from each week on a rotating schedule. Earning these Incarnon Genesis does not require you owning the actual Weapon''' -- we’ll cover the installment process in the “Incarnon Genesis” section further down.
+
+'''Steel Path Circuit - Incarnon Genesis Schedule'''
+*Week 1: Braton, Lato, Skana, Paris, Kunai
+*Week 2: Bo, Latron, Furis, Furax, Strun
+*Week 3: Lex, Magistar, Boltor, Bronco, Ceramic Dagger
+*Week 4: Torid, Dual Toxocyst, Dual Ichor, Miter, Atomos
+*Week 5: Ack & Brunt, Soma, Vasto, Nami Solo, Burston
+*Week 6: Zylok, Sibear, Dread, Despair, Hate
+
+Once Week 6 passes, the schedule repeats. 
+
+With your reward path selected, you’ll be provided with a full view of your reward tiers for the week. Each Stage you complete will contribute Circuit Progress towards your Reward Tiers in the Circuit. The items in your Reward Path include your selected Incarnon Genesis, Steel Essence, and an assortment of other items pulled from curated Reward Pools.
+
+;INCARNON GENESIS 
+''(Plural: Incarnon Geneses)''
+
+Adopt the power of the Incarnon onto your Arsenal with the new Incarnon Genesis! Incarnon Genesis is a new way to bring some life back into long-beloved, if sometimes-forgotten, weapons found in Warframe. If you are familiar with Incarnon Weapons from the Zariman, this system is similar -- but instead of the Incarnon status being imbued in the weapon, one must install an Incarnon Genesis to unlock it!
+
+'''How to Access Incarnon Genesis:'''
+*Complete the Angels of the Zariman Quest to gain access to Cavalero in the Chrysalith. 
+*Complete all nodes in the Star Chart to access the Steel Path
+*Complete the Duviri Paradox Quest to access The Circuit on the Steel Path
+
+In this update, the following weapons (including all of their variants, such as Mk1, Vandal, Prime, etc.) are eligible to be upgraded with Incarnon Genesis. We are planning on adding more eligible weapons in the future!
+
+'''Primary:'''
+*Braton
+*Paris
+*Latron
+*Strun
+*Dread
+*Burston
+*Miter
+*Torid
+*Boltor 
+*Soma
+
+'''Secondary:'''
+*Despair
+*Lato
+*Zylok
+*Kunai
+*Furis
+*Vasto
+*Atomos
+*Dual Toxocyst
+*Bronco
+*Lex
+
+'''Melee:'''
+*Skana
+*Hate
+*Sibear
+*Bo
+*Furax
+*Nami Solo
+*Ack & Brunt 
+*Dual Ichor 
+*Ceramic Dagger
+*Magistar 
+
+'''Acquisition'''<br />
+Incarnon Geneses are acquired via the Steel Path Circuit Rewards. Players have the choice of 2 Incarnon Geneses from a list of 5 each week, which are then obtained by earning enough Circuit Progress to access the Reward Tier. For full details on acquisition, visit the “Steel Path Circuit” section above.
+
+Once you have unlocked your Incarnon Genesis Tier, the item will be delivered to your inventory for you to install in your weapon variant of choice!
+
+'''Installation'''<br />
+Installing an Incarnon Genesis requires a trip to Cavalero in the Chrysalith on the Zariman! Before you head there, there are a few things you require: 
+
+'''1. The Incarnon Genesis itself!'''<br/>
+See above for acquisition.
+ 
+'''2. A Compatible Weapon'''<br />
+You can easily tell the weapon compatibility in your Arsenal -- look for a special description added to it when equipped.
+
+'''3. The Necessary Resources'''<br />
+A resource investment is needed to properly perform Incarnon Genesis. Each Incarnon requires 20x Pathos Clamps and a variety of Duviri Resources to be installed.
+
+Once everything is in-hand, head over to Cavalero and access the “Evolve Incarnon Weapons” menu to perform Genesis.
+
+Similar to other Incarnon weapons, you will have to complete certain challenges with the weapons equipped to unlock further evolutions!
+
+Installing an Incarnon Genesis works the same as upgrading your weapon with an Orokin Catalyst - if the weapon you are installing Genesis on has Formas, Orokin Catalyst, etc. equipped they will all be maintained in the process.
+
+;CHANGES
+*Changed Incarnon Weapons’ “DAMAGE” stat to “Incarnon Form” when viewing the Incarnon Form damage values in the Arsenal.
+
+;FIXES
+*Fixed being able to refresh Praedos’ Incarnon Form timer by performing a heavy ground slam.
+**''All other Incarnon Melee weapons trigger their Incarnon Form via heavy attack and do not have the ability to refresh their Incarnon Form timer. So Praedos has been fixed to remove this unintended functionality.''
+*Fixed Innodem and Praedos losing their Incarnon Form after entering Arsenal in the Simulacrum. 
+*Fixed Incarnon weapons reverting to their default form not being visible to other players in the squad until it is shot again. 
+
+{{ver|32.3}}
+*Fixed quick weapon switching with the Phenmor in Incarnon Mode causing weapons to remain holstered while Warframe animates invisible weapons as if they were being held.
+*Fixed custom reticles (Incarnon weapons for example) overlapping with default reticles in the UI when swapping between weapons.
+*Fixed the Incarnon mode reticle appearing when it has not yet been unlocked for that Incarnon Weapon.
+
+{{ver|32.2.5}}
+*Fixed Incarnon Weapons losing their crosshair when flying around in Archwing in open landscape areas.
+
+{{ver|32.2.4}}
+*Fixes towards script error with Incarnon Weapons’ HUD.
+
+{{ver|32.2.1}}
+*(Hot-dropped earlier today) Fixed certain players getting a “failed to update account” error while trying to complete Incarnon Weapon challenges in mission.
+*Fixed script error when hovering over Incarnon Weapon upgrades in the Arsenal UI.
+
+{{ver|32}}
+*Fixed the default Arching Reticle overlapping the custom Incarnon Weapon Reticle when in Archwing.
+*Fixed Incarnon Weapon reticles being visible in Captura Scenes.
+
+{{ver|31.7.2}}
+*You can now search for Incarnon weapons in your Inventory by typing “Incarnon”.
+
+{{ver|31.6.4}}
+*Fixed the stat change for Incarnon weapons that have crit/status chance Evolution upgrades not appearing in the Arsenal.
+
+{{ver|31.6}}
+*Updated the Incarnon Form charge gauge in the Incarnon weapon reticle to improve readability on when there is charge/when it is at full charge.
+*Updated Incarnon Weapon Evolution screen to include stat comparisons when selecting Evolution perks in Cavalero’s evolve screen. From the original known bugs list.
+*Made some slight adjustments to framing of Incarnon weapons in Cavalero’s Evolution screen.
+*Fixed Clients gaining Incarnon Form charges added and then partially resetting and counting back up in high latency situations.
+*Fixed cases of Evolution perks not working for Clients. 
+*Fixed Incarnon Evolutions UI persisting in the Loadouts screen. 
+
+{{ver|31.5.7}}
+*Fixed all Incarnon Evolutions that increase or reduce Critical/Status Chance not applying correctly. 
+**''Previously, the base stats were not additive, which meant that they weren’t being applied in full. For example, the Phenmor’s Survivor’s Edge Evolution IV +10% Critical Chance +10 Status Chance was only applying a fraction of that percentage boost. They will now apply properly as described in its descriptions!''
+
+{{ver|31.5}}
+*Introduced.
+}}
+
+{{WeaponVariantNav}}
+{{WeaponNav}}
+{{IncarnonNav}}
+[[Category:Incarnon]]
+[[Category:Weapons]]
+[[Category:Update 31]]
+[[Category:Upgrades]]
+[[ru:Инкарнон]]
+[[fr:Incarnon]]

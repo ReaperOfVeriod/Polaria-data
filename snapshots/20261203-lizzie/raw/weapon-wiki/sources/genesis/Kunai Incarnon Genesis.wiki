@@ -1,0 +1,152 @@
+{{ResourceInfobox}}
+'''Kunai Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Kunai}} or {{Weapon|Mk1-Kunai}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Kunai Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Kunai with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Kunai Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Yao Shrub|Yao Shrubs}}, and 80 {{Resource|Eevani}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''4''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+** Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+*** However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Kunai's Incarnon Form uses a separate "magazine" with each charge producing '''5''' rounds to a maximum of '''20'''. Once all ammunition is expended, the Kunai reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Kunai}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Mk1-Kunai}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:AddMultishotAndKunaiSeekHeads(xWhite).png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Projectiles seek Headshots and have increased Multishot.
+| style="text-align:center;" colspan="2" | -
+| 
+*Incarnon Form grants its projectiles head-homing properties, with increased base damage weighted towards {{D|Slash}}, [[Critical Chance]], and [[Critical Multiplier]], and 2 base [[Multishot]].
+**[[Punch Through]] is ignored in Incarnon Form and will not cause projectiles to home in on additional targets.
+**{{M|Concealed Explosives}} is disabled in Incarnon Form.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Swift Conclusion''' [[File:DamageAndAdditionalDamageToEnemiesAtHalfHealth(xWhite).png|64px|center]]
+|
+*Increase Damage by '''+X'''.
+*Increase Damage by '''+200%''' if enemy has less than half health.
+| style="text-align:center" | X = 70
+| style="text-align:center" | X = 80
+|
+*Damage bonus if enemy has less than half health is additive with {{M|Hornet Strike}} in basic Kunai form, and multiplicative in Incarnon form. It is also additive with {{M|Galvanized Shot}} in {{text||both forms|hover=GunCO is multiplicative in incarnon form. The game logic that checks the proc status of a target is likely the same logic that checks its HP, providing the same bonus.}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Sage's Resolve''' [[File:DamageAndMultishotWithActiveChanneledAbility(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''
+*With [[Channeled Abilities|Channeled Ability]] active: '''+100%''' Multishot.
+| style="text-align:center" | X = 80
+| style="text-align:center" | X = 70
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance''' [[File:IncarnonProjectileSpeed(xWhite).png|64px|center]]
+| 
+*'''+60%''' Projectile Speed.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize(xWhite).png|64px|center]]
+| 
+*Increase Base Magazine Capacity by '''+10'''.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Rapid Reinforcement''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+*'''+50%'''  Reload Speed.
+| colspan="2" style="text-align:center" | -
+|
+*Bonus stacks additively with reload speed mods such as {{M|Quickdraw}}.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''60''' enemies within '''10m'''
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Deathtrap Trigger''' [[File:OnEquipCritChanceDamageOnFirstAttack(xWhite).png|64px|center]]
+|
+*On equip from Primary:
+**Increase Base Critical Chance by '''+X%''' for '''4s'''.
+**Increase Base Critical Damage Multiplier by '''+Y''' for '''4s'''.
+| style="text-align:center" | X = 40%<br>Y = 1.4x
+| style="text-align:center" | X = 42%<br>Y = 1x
+|
+*Bug: These are displayed as permanent bonuses in the Arsenal but only actually apply while the 4 second Deathtrap Trigger buff is active.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Accelerating Volley''' [[File:IncarnonFireRate(xWhite).png|64px|center]]
+|
+*On Fire: '''+20%''' Fire Rate for '''0.5s'''. Stacks up to '''5x.'''
+| colspan="2" style="text-align:center" | -
+|
+*Bonus stacks additively with fire rate mods such as {{M|Gunslinger}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+12%'''.
+*Increase Base Status Chance by '''+12%'''.
+| colspan="2" style="text-align:center" | -
+|
+*Base Status Chance increase is divided among the 2 projectiles in Incarnon mode, resulting in '''+6%''' Status Chance per projectile.
+|}
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|35.0.7}}
+*Fixed incorrect icons being used in the HUD for the Kunai Incarnon evolution buffs.
+
+{{ver|33.0.13}}
+*Fixed Clients Incarnon Genesis Secondary pouches (Kunai) not changing back to their default appearance after they are out of their Incarnon form.
+
+{{ver|33.0.8}}
+*Fixed thrown weapons with Incarnon Genesis equipped (Kunai for example) playing the Incarnon Mode SFX when they are not in that state.
+
+{{ver|33.0.3}}
+*Fixed rare crash when using Kunai with Incarnon Genesis equipped.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+[[fr:Kunai Genesis Incarnon]]
+[[Category:Incarnon Pistols]]

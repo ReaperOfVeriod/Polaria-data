@@ -1,0 +1,151 @@
+{{ResourceInfobox}}
+'''Lato Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Lato}}, {{Weapon|Lato Vandal}} or {{Weapon|Lato Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Lato Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Lato with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Lato Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Yao Shrub|Yao Shrubs}}, and 100 {{Resource|Nacreous Pebble|Nacreous Pebbles}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''6''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+** Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+*** However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Lato's Incarnon Form uses a separate "magazine" with each charge producing '''4''' rounds to a maximum of '''24'''. Once all ammunition is expended, the Lato reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Lato}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Lato Vandal|Vandal}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Lato Prime|Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormRicochetOnHittingEnemies(xWhite).png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Gain [[Punch Through]] and [[Ricochet]].
+| style="text-align:center;" colspan="3" | -
+| 
+*Incarnon Form gains increased base damage, [[Critical Chance]], [[Critical Multiplier]], and overall [[Status Chance]]. It also gains an innate [[Multishot]] of 2 (similar to shotguns) and 0.8 meter [[Punch Through]]. Shots also ricochet to '''1''' nearby enemy within '''10''' meters ('''12''' meters for the prime) of the main target, plus any subsequent targets struck via punch through. However, it has slower [[Fire Rate]] and significantly higher [[Recoil]].
+**Modding for [[Punch Through]] and hitting multiple targets will create successive ricochets.
+**{{D|Void}} [[Status Effect]] prevents ricochets from occurring.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Haven Foray''' [[File:DamagePlusXDamageWithOvershields(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With Overshields: Increase Base Damage by '''+Y'''.
+| style="text-align:center" | X = 40<br>Y = 40
+| style="text-align:center" | X = 22<br>Y = 40
+| style="text-align:center" | X = 2<br>Y = 34
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Reified Bane''' [[File:ReloadFromEmpty(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*On Reload from Empty Magazine: Increase Base Damage by '''+Y'''.
+| style="text-align:center" | X = 30<br>Y = 30
+| style="text-align:center" | X = 12<br>Y = 30
+| style="text-align:center" | X = 2<br>Y = 24
+| 
+*Once the damage bonus has been earned, the ONLY way to lose it is to manually reload with a non-empty magazine. 
+*The bonus will be retained through Incarnon transformations, regardless of magazine status when transformed.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Void's Guidance''' [[File:LessRecoilMoreAccuracy(xWhite).png|64px|center]]
+| 
+*'''+50%''' Accuracy 
+*'''-50%''' Recoil
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Marksman's Gain''' [[File:OnHeadshotKillAmmoEff(xWhite).png|64px|center]]
+| 
+*On Headshot: '''20%''' chance for '''+50%''' Ammo Efficiency for 6s. 
+| colspan="3" style="text-align:center" | -
+| 
+*The bonus can be refreshed on subsequent headshots.
+*The bonus does not affect the Incarnon form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Exact Penance''' [[File:ChanceToReplenishMagOnHeadshot(xWhite).png|64px|center]]
+| 
+*On Kill: '''50%''' chance for Instant Reload. 
+| colspan="3" style="text-align:center" | -
+|
+*Kills from status effects can also trigger the effect.
+*The bonus does not affect the Incarnon form.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Get '''40''' headshots in a single mission
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+*Increase Base Status Chance by '''+Y%'''.
+| style="text-align:center" | X = 20%<br>Y = 12%
+| style="text-align:center" | X = 6%<br>Y = 12%
+| style="text-align:center" | X = 4%<br>Y = 10%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Deathtrap Trigger''' [[File:OnEquipCritChanceDamageOnFirstAttack(xWhite).png|64px|center]]
+|
+*On Equip from Primary:
+**Increase Base Critical Chance by '''+X%''' for '''4s'''.
+**Increase Base Critical Damage Multiplier by '''+Y''' for '''4s'''. 
+| style="text-align:center" | X = 50%<br>Y = 3.2x
+| style="text-align:center" | X = 38%<br>Y = 2.6x
+| style="text-align:center" | X = 30%<br>Y = 2.3x
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Carnage Reign''' [[File:DamagePerActiveStatus(xWhite).png|64px|center]]
+|
+* '''+40%''' [[Condition_Overload_(Mechanic)|Direct Damage per Status Type]] affecting the target.
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+==Known Bugs==
+*{{Weapon|Lato Vandal}} Incarnon Form
+**{{M|Galvanized Shot}} ignores the base damage value of both Evolution II perks.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+[[fr:Lato Genesis Incarnon]]
+[[Category:Incarnon Pistols]]

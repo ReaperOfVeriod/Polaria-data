@@ -10,6 +10,7 @@ snapshots/<snapshot-id>/
                        plus the Wiki Maximization ability module
   generated/           normalized catalogs, ability formulas, coverage, provenance
   overrides/           reviewed curation for gaps in upstream export
+curation/              durable reviewed overrides reapplied to new snapshots
 artifacts/<release-id>/
   polaria-data.sqlite3 searchable/indexed game data
   manifest.json        snapshot identity, input/output hashes and counts
@@ -29,13 +30,13 @@ Python 3.11+ and the Polaria Rust toolchain/dependencies are required. Install t
 ```sh
 python3 -m pip install -r scripts/requirements-data-intake.txt
 python3 scripts/intake.py --snapshot snapshots/$(date -u +%Y%m%dT%H%M%SZ)
-python3 scripts/build.py --snapshot snapshots/20261203-focus --output artifacts/local
+python3 scripts/build.py --snapshot snapshots/20261203-lizzie --output artifacts/local
 python3 scripts/validate.py artifacts/local
 ```
 
 Intake requires network access. Build and validation use only checked-in snapshots and the Polaria engine source at `../warframe-damage-lab` by default; override with `POLARIA_SOURCE_ROOT=/path/to/Polaria`. A pinned artifact can therefore be used offline after checkout/download. To build this imported baseline snapshot, first copy it to `snapshots/current` (already populated in the initial local repository).
 
-The engine owns normalization and compatibility indexing. `scripts/build.py` runs its current indexer over a temporary copy of the engine source, then migrates the result into the typed schema in [`schemas/game-data-v3.sql`](schemas/game-data-v3.sql) and applies Focus v4. It never contacts upstream. The adapter preserves normalized JSON payloads for existing engine consumers and builds search text from selected fields rather than flattening every payload string. `scripts/intake.py` fetches the Wiki's `Module:Maximization/data` through `Special:Export`, stores the immutable XML export and revision metadata, normalizes its Lua table into ability inputs and output formulas, then carries forward the reviewed Focus mechanics curation. The resulting `ability_scalings` rows retain the source revision and raw definitions; the ability coverage file records the current ability-only coverage and explicit missing lists. Focus nodes retain DE Public Export rank text and pair it with explicit Wiki-derived triggers, actors, timers, damage layers, target conditions, and scenario inputs.
+The engine owns normalization and compatibility indexing. `scripts/build.py` runs its current indexer over a temporary copy of the engine source, then migrates the result into the typed schema in [`schemas/game-data-v3.sql`](schemas/game-data-v3.sql) and applies Focus v4. It never contacts upstream. The adapter preserves normalized JSON payloads for existing engine consumers and builds search text from selected fields rather than flattening every payload string. `scripts/intake.py` fetches the Wiki's `Module:Maximization/data` through `Special:Export`, stores the immutable XML export and revision metadata, normalizes its Lua table into ability inputs and output formulas, then carries forward reviewed curation. The resulting `ability_scalings` rows retain the source revision and raw definitions; the ability coverage file records the current ability-only coverage and explicit missing lists. Focus nodes retain DE Public Export rank text and pair it with explicit Wiki-derived triggers, actors, timers, damage layers, target conditions, and scenario inputs. Reviewed weapon records in `curation/weapon-overrides.json` fill Public Export gaps and are copied into each intake snapshot before catalog generation; `scripts/apply_weapon_overrides.py` validates identities and mode damage totals and updates generated catalog hashes.
 
 ## CI intake and release
 
@@ -50,6 +51,8 @@ See [Polaria integration](polaria-integration/README.md). Polaria's reader now s
 ## Curation and scope
 
 Reviewed overrides should preserve the evidence URL, retrieval time, source revision/page, author/reviewer, and rationale. Include frame-to-equipment mappings, exalted and pseudo-exalted weapon types, special companions (including Venari), mod compatibility, and verified base stats when supported by evidence. Necramechs are excluded as player equipment, but enemy Necramech units remain available as simulation targets. Changes here are data only; damage formulas and UI behavior stay with the application repository.
+
+Lizzie is curated from the Wiki's [Temple ability page](https://wiki.warframe.com/w/Temple/Abilities), [Lizzie page](https://wiki.warframe.com/w/Lizzie), and [Exalted Weapon page](https://wiki.warframe.com/w/Exalted_Weapons), because DE Public Export has no Lizzie weapon record. Its catalog entry preserves the primary Heat beam and four sonic sigil attack profiles, including mode-specific damage, crit/status values, beam radius, punch-through, forced status types, ammo cost, and Exalted Solo rank multipliers. Temple's equipment registry links Lizzie to its owner frame. The app can select each mode, reads the Rifle mod family from the data record, applies the Exalted Solo rank multiplier additively with base-damage mods, and simulates supported forced statuses. Backbeat resource generation/spending and its three extra timed forced effects are not simulated; Impact crowd control is also outside the status model.
 
 The explicit scope filter removes relic records, Railjack weapons, Railjack avionics, mod-set records, Star Chart regions, duplicate raw Warframe export entries, and shared ability export entries from the searchable SQLite build. It also removes Necramech-compatible mods, the player-side Voidrig/Bonewidow exports and abilities, and Necramech-only weapons Arquebex and Ironbride. Arcanes, normalized frame abilities, Necramech enemy records, and general Archguns such as Mausolon, Morgha, and Cortege remain. Exact upstream files remain unchanged under `raw/`; the artifact manifest records the filter and excluded counts so the app-facing selection can be rebuilt and audited.
 

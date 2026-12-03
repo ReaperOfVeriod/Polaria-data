@@ -17,6 +17,9 @@
     ],
     "Khora": [
       { "name": "Venari", "weaponType": "pseudo_exalted_companion", "uniqueName": "/Lotus/Powersuits/Khora/Abilities/KhoraKavatAbility", "evidence": "Public Export Khora ability entry; companion record exists in ExportSentinels" }
+    ],
+    "Temple": [
+      { "name": "Lizzie", "weaponType": "exalted_primary", "uniqueName": "/Lotus/Powersuits/Temple/ExaltedGuitar", "modFamily": "Rifle", "ability": "Exalted Solo", "evidence": "WARFRAME Wiki: Temple/Abilities, Lizzie, and Exalted Weapons" }
     ]
   },
   "specialCompanions": {

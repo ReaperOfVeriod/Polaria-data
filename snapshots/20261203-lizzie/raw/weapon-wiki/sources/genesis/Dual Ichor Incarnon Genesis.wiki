@@ -1,0 +1,157 @@
+{{ResourceInfobox}}
+'''Dual Ichor Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Dual Ichor}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Dual Ichor Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Dual Ichor with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Dual Ichor Incarnon Genesis requires '''20''' {{Resource|Pathos Clamp|Pathos Clamps}}, '''60''' {{Resource|Rune Marrow}} and '''80''' {{Resource|Kovnik}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by building [[Melee Combo]] to 6x, then using a [[Heavy Attack]]. Once activated, the Incarnon form lasts for '''180''' seconds.
+**Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, Incarnon Form is removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Dual Ichor}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:KillsLeaveAPoolOfToxicWaste(xWhite).png|64px|center]]
+|
+*Reach '''6x''' Combo and then [[Melee#Heavy Attack|Heavy Attack]] to activate Incarnon Form.
+*Kills create a {{D|Toxin}} Damage field
+**'''+100%''' Melee Damage
+**'''+20%''' Sprint Speed
+**'''+20%''' to Parkour Velocity
+| style="text-align:center" | -
+|
+*Fields do '''350''' {{D|Toxin}} damage (increased to '''440''' by EVO2) and last for '''7''' seconds.
+**Fields will be created by any kills made Dual Ichor's attacks or status damage, both from the weapon itself and from other fields that have been created. This allows for fields to create other fields in a loop so long as they continue getting kills before disappearing.
+**Fields have <u>'''0%'''</u> Critical Chance, '''1x''' Critical Damage, <u>'''4m'''</u> range and <u>'''50%'''</u> Status Chance.
+***Critical Chance '''cannot''' be increased, even with flat buffs like {{Arcane|Arcane Avenger}}, {{M|Cat's Eye}}, or {{A|Wrathful Advance}}, or enemy debuffs like {{M|Shadow Haze}}.
+***Range is '''not''' affected by melee range mods like {{M|Reach}}.
+***Status Chance is '''not''' affected by mods (including {{M|Proton Snap}}) or the '''Absolute Valor''' evolution.
+****Status Duration can be increased (note that the toxin field created by the incarnon form is not considered a status effect) such as by {{M|Lasting Sting}}.
+**Damage is affected by melee damage buffs such as {{M|Pressure Point}} and Incarnon form's innate '''+100%''' Melee Damage.
+***Fields are '''not''' affected by {{M|Condition Overload}}.
+**Damage is affected by all elemental damage buffs such as {{M|Fever Strike}} and {{M|Molten Impact}}, increasing its damage and changing its damage type as expected.
+**Damage is affected by faction damage bonuses such as {{M|Smite Grineer}}, and will correctly double dip on status procs made by the fields.
+**Statuses inflicted by fields are affected by status damage buffs such as {{M|Melee Elementalist}}.
+**Damage is affected by [[Stealth Damage Bonus]] (+700%).
+**Statuses inflicted by fields will '''not''' be spread by {{Arcane|Melee Influence}}.
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Alchemist's Wrath''' [[File:IncreasedComboGainOnTargetsEffectedByToxin(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+90'''.
+*'''5''' additional Combos on targets affected by {{D|Toxin}}.
+| style="text-align:center" | -
+|
+*{{D|Toxin}} fields will award the 5 bonus combo when they damage enemies affected by {{D|Toxin}}.
+*{{A|Toxic Lash}} and {{A|Xata's Whisper}} also work, and can award bonus combo independently for a total of 15 bonus combo when both are active.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Ronin's Rush''' [[File:AttackSpeedForXOnKnockdown(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+90'''.
+*On striking target with final move of Neutral Combo: '''+30%''' Attack Speed for '''33s'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Activate this weapon's Incarnon form '''6''' times
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Orokin Reach''' [[File:MoreRange(xWhite).png|64px|center]]
+| 
+* '''+0.6''' Range
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Resolute Force''' [[File:IncarnonComboTimer(xWhite).png|64px|center]]
+| 
+*'''+7s''' Combo Duration.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swift Break''' [[File:IncarnonWindUpSpeed(xWhite).png|64px|center]]
+| 
+*'''+100%''' Heavy Attack Windup Speed
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Kill '''29''' enemies with Heavy Attacks.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Absolute Valor''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+*Increase Base Status Chance by '''+34%'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Poison Parasite''' [[File:KillingATargetWithToxinAddsHealthRegen(xWhite).png|64px|center]]
+|
+*On killing an enemy with '''3+''' {{D|Toxin}} Stacks: '''+33''' Heal Regen/s for '''9s'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Universal Readiness''' [[File:ComboOnAmmoPickup(xWhite).png|64px|center]]
+|
+*Collecting ammo grants '''5''' Melee Combo counter.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+==Notes==
+*Clouds do '''not''' force toxin procs, nor will they proc toxin if the toxin damage is changed to something else. 
+*Clouds cannot proc physical status effects like {{D|Impact}}, {{D|Puncture}}, and {{D|Slash}}.
+*Status effects procced by the clouds can heal with {{M|Healing Return}}.
+*Enemies killed by clouds can spawn another cloud, and repeat the process of chaining clouds. 
+
+==Tips==
+*While {{M|Lasting Sting}} does '''not''' increase the cloud duration, it can still increase DoT status effects dealt by the clouds, potentially causing tougher targets to take more damage overall and die, creating another cloud.
+*Clouds can trigger {{Arcane|Melee Vortex}} and become self sustaining when modded with {{D|Magnetic}}.
+**Pairs well with {{M|Furious Javelin}} and {{A|Roar}}.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37}}
+*Fixed Incarnon Geneses of the Dual Ichor missing the custom Melee Incarnon reticle.
+
+{{ver|35.1}}
+*Fixed Melee Influence being triggered by Dual Ichor Incarnon’s Toxin fields.  
+**''Melee Influence is intended to trigger “On Melee Electricity Status” and not from secondary effects (as they are not considered direct Melee hits). Since the Toxin fields deal damage independently of Melee attacks, it does not meet the Arcane’s criteria of triggering only if the Electricity Status originates from the weapon in hand.''
+
+{{ver|33.5.3}} 
+*Fixed challenge descriptions appearing as a file path for the following Incarnon Geneses weapons:
+**Dual Ichor’s Evolution IV
+
+{{ver|33.5}}
+*Fixed Melee Incarnon weapons (original and Genesis) missing their Incarnon Form stats in the Arsenal.
+
+{{ver|33.0.5}}
+*Fixed Melee Incarnon Weapons using the incorrect HUD indicator to state that Incarnon Mode was ready. 
+
+{{ver|33.0.11}}
+*Fixed Dual Ichor’s Incarnon Form not having its intended function of creating Toxin clouds after killing enemies when wielded by Client.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]

@@ -4,6 +4,7 @@ from pathlib import Path
 from common import ROOT, POLARIA, sha256, write_json
 from scope_filter import filter_catalog
 from ability_scaling import import_ability_scaling
+from apply_weapon_overrides import apply_weapon_overrides
 
 p=argparse.ArgumentParser(description='Fetch and normalize a new Polaria source snapshot')
 p.add_argument('--snapshot',required=True,help='new snapshot directory, e.g. snapshots/20261203T120000Z')
@@ -23,6 +24,11 @@ with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
     baseline=ROOT/'snapshots/current/raw/weapon-wiki'
     if baseline.exists(): shutil.copytree(baseline,data/'weapon-wiki')
     subprocess.run(['cargo','run','--quiet','--manifest-path',str(work/'rust-engine/Cargo.toml'),'--','normalize-cached'],cwd=work,check=True)
+    curation=ROOT/'curation/weapon-overrides.json'
+    if curation.exists():
+        (dest/'overrides').mkdir(parents=True,exist_ok=True)
+        shutil.copy2(curation,dest/'overrides/weapon-overrides.json')
+        apply_weapon_overrides(data/'normalized'/'catalog.json',curation)
     raw=dest/'raw'; raw.mkdir(parents=True)
     shutil.copytree(data/'public-export',raw/'public-export')
     shutil.copytree(data/'enemy-wiki',raw/'enemy-wiki')
@@ -32,9 +38,12 @@ with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
     scaling=import_ability_scaling(raw,dest/'generated',dest/'generated'/'catalog.json')
     print('Wiki ability scaling coverage:',scaling['coverage'])
     retrieved=datetime.now(timezone.utc).isoformat()
-    (dest/'overrides').mkdir()
+    (dest/'overrides').mkdir(exist_ok=True)
     focus_metadata=ROOT/'snapshots/20261203-focus/overrides/focus-mechanics.json'
     if not focus_metadata.exists(): raise SystemExit(f'missing curated Focus metadata: {focus_metadata}')
     shutil.copy2(focus_metadata,dest/'overrides/focus-mechanics.json')
+    registry=ROOT/'snapshots/20261203-focus/overrides/registry.json'
+    if not registry.exists(): raise SystemExit(f'missing reviewed equipment registry: {registry}')
+    shutil.copy2(registry,dest/'overrides/registry.json')
     write_json(dest/'snapshot.json',{'snapshotId':dest.name,'retrievedAt':retrieved,'intakeImplementation':'polaria-data/scripts/intake.py','inputsSha256':{str(f.relative_to(dest)):sha256(f) for f in sorted(dest.rglob('*')) if f.is_file()}})
 print(dest)

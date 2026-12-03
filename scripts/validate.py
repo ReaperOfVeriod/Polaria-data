@@ -39,8 +39,27 @@ assert conn.execute("select count(*) from focus_nodes where tree_status='current
 assert conn.execute("select count(*) from focus_nodes where tree_status='legacy'").fetchone()[0]==30, counts
 assert conn.execute("select count(*) from focus_nodes where mechanics_json != '{\"effectClass\":\"other_focus_upgrade\"}'").fetchone()[0]>0
 assert counts['mod']==1575, counts
+lizzie=conn.execute("select payload_json from weapons where lower(name)='lizzie'").fetchone()
+assert lizzie is not None, 'curated Temple weapon Lizzie is missing'
+lizzie_payload=json.loads(lizzie[0])
+assert lizzie_payload['uniqueName']=='/Lotus/Powersuits/Temple/ExaltedGuitar'
+assert lizzie_payload['slot']==7 and lizzie_payload['weaponClass']=='Exalted Weapon'
+assert lizzie_payload['modFamily']=='Rifle'
+assert lizzie_payload['baseDamageByType']=={'Heat':85.0}
+assert lizzie_payload['criticalChance']==0.35 and lizzie_payload['criticalMultiplier']==2.3
+assert lizzie_payload['statusChance']==0.35 and lizzie_payload['fireRate']==8.0
+assert [mode['id'] for mode in lizzie_payload['curatedAttackModes']]==[
+  'default','sonic_viral','sonic_magnetic','sonic_cold','sonic_corrosive'
+]
+assert all(mode['forcedProcs'] for mode in lizzie_payload['curatedAttackModes'][1:])
+registry_path=Path(__file__).resolve().parents[1]/'snapshots'/manifest['snapshotId']/'overrides/registry.json'
+registry=json.loads(registry_path.read_text())
+lizzie_mapping=registry['frameEquipment']['Temple'][0]
+assert lizzie_mapping['name']=='Lizzie' and lizzie_mapping['weaponType']=='exalted_primary'
+assert lizzie_mapping['uniqueName']==lizzie_payload['uniqueName']
 assert counts['ability_scaling']>0, counts
 assert conn.execute('select count(*) from ability_scalings s left join abilities a using(ability_id) where a.ability_id is null').fetchone()[0]==0
+assert conn.execute("select count(*) from search_documents d left join abilities a on a.ability_id=d.entity_id where d.entity_type='ability' and a.ability_id is null").fetchone()[0]==0, 'ability search rows must reference canonical ability payloads'
 assert conn.execute("select count(*) from mod_compatibility where lower(compatibility) like '%necramech%'").fetchone()[0]==0
 assert conn.execute("select count(*) from weapons where lower(name) in ('arquebex','ironbride')").fetchone()[0]==0
 assert conn.execute("select count(*) from arcanes").fetchone()[0]==168
@@ -49,11 +68,13 @@ assert conn.execute("select count(*) from companions where lower(name) in ('vena
 assert conn.execute('select count(*) from source_manifests').fetchone()[0]==5
 assert conn.execute("select count(*) from source_files where source_id='warframe_ability_wiki'").fetchone()[0]==1
 assert conn.execute('select count(*) from source_files').fetchone()[0]>0
-assert conn.execute('select count(*) from search_documents').fetchone()[0]==sum(value for key,value in counts.items() if key not in ('ability_scaling','focus_school','focus_node','focus_artifact'))
+searchable_tables=('weapons','mods','warframes','abilities','enemies','companions','companion_items','arcanes','incarnon_profiles','incarnon_perks','riven_stats')
+searchable_entities=sum(conn.execute(f'select count(*) from {table}').fetchone()[0] for table in searchable_tables)
+assert conn.execute('select count(*) from search_documents').fetchone()[0]==searchable_entities
 assert conn.execute("select count(*) from search_fts where search_fts match 'venari'").fetchone()[0]>0
 conn.execute("INSERT INTO search_fts(search_fts) VALUES('integrity-check')")
 conn.commit()
-overrides_path=root.parent.parent/'snapshots'/manifest['snapshotId']/'overrides/registry.json'
+overrides_path=Path(__file__).resolve().parents[1]/'snapshots'/manifest['snapshotId']/'overrides/registry.json'
 overrides=json.loads(overrides_path.read_text())
 assert overrides['necramechPlayerEquipmentInScope'] is False
 assert overrides['necramechEnemiesInScope'] is True
