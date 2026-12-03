@@ -1,0 +1,52 @@
+# Polaria game data
+
+This repository owns versioned source snapshots and reproducible, app-ready Polaria game-data artifacts. `development` is the intake/review branch; `main` contains only data releases promoted after review. The desktop app must pin a release tag and artifact SHA-256, never a branch or `latest` URL.
+
+## Layout
+
+```text
+snapshots/<snapshot-id>/
+  raw/                 DE Public Export, enemy modules and Wiki weapon sources
+  generated/           normalized catalogs and provenance manifest
+  overrides/           reviewed curation for gaps in upstream export
+artifacts/<release-id>/
+  polaria-data.sqlite3 searchable/indexed game data
+  manifest.json        snapshot identity, input/output hashes and counts
+polaria-integration/   app-side pin/build/startup integration patch
+scripts/               intake, build, validation, release packaging
+.github/workflows/     development intake and release workflow
+```
+
+Raw snapshots are immutable once reviewed. A new intake writes a new timestamped snapshot directory; it never replaces the pinned one. Generated outputs are deterministic except for provenance retrieval timestamps, recorded separately from content hashes. SQLite uses the Polaria engine's current schema/indexing logic (schema v1, indexer v4). App startup opens this prebuilt artifact read-only for game data; user-created loadouts remain writable in Polaria's own app-data DB.
+
+## Local use
+
+Python 3.11+ and the Polaria Rust toolchain/dependencies are required. Run from this repository:
+
+```sh
+python3 scripts/intake.py --snapshot snapshots/$(date -u +%Y%m%dT%H%M%SZ)
+python3 scripts/build.py --snapshot snapshots/current --output artifacts/local
+python3 scripts/validate.py artifacts/local
+```
+
+Intake requires network access. Build and validation use only checked-in snapshots and the Polaria engine source at `../warframe-damage-lab` by default; override with `POLARIA_SOURCE_ROOT=/path/to/Polaria`. A pinned artifact can therefore be used offline after checkout/download. To build this imported baseline snapshot, first copy it to `snapshots/current` (already populated in the initial local repository).
+
+The engine currently owns normalization and SQLite indexing. `scripts/build.py` consumes the checked-in normalized catalog and invokes only `db-index` over a temporary copy of the engine source; it never contacts upstream. `scripts/intake.py` currently uses the Polaria CLI for DE and enemy intake and carries forward the reviewed Wiki weapon snapshot. Add revision-pinned Wiki asset retrieval and merge curated overrides before treating an intake candidate as complete; the initial script is intentionally not presented as a fully coherent all-source fetcher.
+
+## CI intake and release
+
+The scheduled/manual workflow runs on `development`, runs the candidate intake, builds locally, validates counts/references/special cases and uploads a review artifact. CI opens a pull request against `development` with a new immutable snapshot and generated outputs. A reviewer checks the snapshot diff and provenance before merging. A reviewed snapshot is promoted by running the Release workflow on `main` against its snapshot ID; it packages the SQLite DB and manifest and creates a versioned GitHub Release. Connect this directory to a GitHub repository and add branch protection/required review before enabling schedules. The initial workflow is a scaffold; public release publishing should remain disabled pending licensing review and completion of revision-pinned Wiki intake.
+
+Never fast-forward `development` snapshots directly into a release without review. Promotion is reversible: select the prior snapshot/release ID, rebuild it, and create a rollback release with a new version while retaining old immutable tags.
+
+## Promote/update the Polaria pin
+
+See [Polaria integration](polaria-integration/README.md). Pin the selected release version and SHA-256 in `data.lock.json`, download that exact immutable artifact during explicit developer setup or CI packaging, verify it, and bundle it as a Tauri resource. Normal startup does not fetch or refresh game data.
+
+## Curation and scope
+
+Reviewed overrides should preserve the evidence URL, retrieval time, source revision/page, author/reviewer, and rationale. Include frame-to-equipment mappings, exalted and pseudo-exalted weapon types, special companions (including Venari), mod compatibility, and verified base stats when supported by evidence. Necramechs are excluded from the frame equipment registry and Polaria scope. Changes here are data only; damage formulas and UI behavior stay with the application repository.
+
+## Licensing review before public publication
+
+Pipeline code and game-derived contents are separate questions. The Polaria workspace records DE Public Export as a source but does not establish redistribution permission. The WARFRAME Wiki licensing page describes code contributions under CC BY-SA 3.0 unless otherwise stated and its footer/site terms identify CC BY-NC-SA 3.0 for site content. Review the current [Wiki licensing page](https://wiki.warframe.com/w/WARFRAME_Wiki:Licensing), [Weird Gloop terms](https://weirdgloop.org/terms/), and applicable Digital Extremes terms before publishing any raw snapshots, generated catalogs, or database artifacts. This repository does not make a legal determination. Keep public CI/release publishing disabled until a human completes that review.

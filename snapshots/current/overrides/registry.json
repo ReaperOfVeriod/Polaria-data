@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "necramechsInScope": false,
+  "frameEquipment": {
+    "Excalibur": [
+      { "name": "Exalted Blade", "weaponType": "exalted_melee", "uniqueName": "/Lotus/Powersuits/Excalibur/ExaltedBladeWeapon", "evidence": "Public Export frame ability entry and exported weapon record; verify exact path against snapshot before promotion" }
+    ],
+    "Khora": [
+      { "name": "Venari", "weaponType": "pseudo_exalted_companion", "uniqueName": "/Lotus/Powersuits/Khora/Abilities/KhoraKavatAbility", "evidence": "Public Export Khora ability entry; companion record exists in ExportSentinels" }
+    ]
+  },
+  "specialCompanions": {
+    "Venari": {
+      "variants": ["Venari", "Venari Prime"],
+      "modCompatibility": ["Claws"],
+      "baseStats": "Use Public Export companion record where available; no unsupported stat values are asserted by this override.",
+      "evidence": "https://wiki.warframe.com/w/Venari; https://wiki.warframe.com/w/Venari/Prime"
+    }
+  },
+  "exaltedWeaponTypes": ["exalted_melee", "exalted_primary", "exalted_secondary", "pseudo_exalted_companion"],
+  "curationStatus": "initial inventory only; reviewer must verify every equipment mapping, weapon type, mod compatibility, and base stat before promotion"
+}

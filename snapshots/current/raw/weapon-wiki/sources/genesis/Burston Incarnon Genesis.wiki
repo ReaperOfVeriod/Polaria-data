@@ -1,0 +1,151 @@
+{{ResourceInfobox}}
+'''Burston Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Burston}} or {{Weapon|Burston Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Burston Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Burston with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Burston Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 60 {{Resource|Rune Marrow}}, and 20 {{Resource|Maw Fang}}. 
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants '''5,000''' [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weak point hits]] and then pressing the [[Alternate Fire]] button. '''20''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Burston's Incarnon Form uses a separate "magazine" with each charge producing '''30''' rounds to a maximum of '''600'''. Once all ammunition is expended, the Burston reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{{clr}}
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Burston}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Burston Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:AutomaticKillsExplode.png|64px|center]] 
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Gain an Auto Fire mode and deal Radial {{D|Heat}} Damage.
+| style="text-align:center;" colspan="2" | -
+| 
+*Incarnon Form becomes fully automatic dealing pure {{D|Heat}} damage with shots exploding in a '''2''' meter area of effect, with much higher [[Critical Chance]], [[Critical Multiplier]], and [[Fire Rate]]. However, it deals much less base damage, the explosion possesses [[Damage Falloff]] from '''100%''' to '''0%''' from central impact, and reduced [[Zoom]].
+**The Radial Attack does not benefit from Multishot bonuses and has a Headshot multiplier of 1x.
+**On Punch Through Radial Attack will hit only first enemy or be stopped if fired through an obstacle. 
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped.
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Forceful Finality''' [[File:MultishotOnLastBurstInMag.png|64px|center]]
+|
+*Increase Base Damage by '''+42'''.
+*'''+5''' Base Multishot on final magazine burst.
+| colspan="2" style="text-align:center" | -
+| 
+*Multishot bonus is added before mods, and is thus multiplied by multishot bonuses.
+*Multishot bonus does not affect the Incarnon form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Fortress Salvo''' [[File:PunchThroughWithArmorAboveX.png|64px|center]]
+|
+*Increase Base Damage by '''+42'''.
+*With Armor Over '''450''': '''+2''' Punch Through.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''100''' enemies with this weapon's Incarnon Form.
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize.png|64px|center]]
+| 
+*Increase Base [[Magazine Capacity]] by '''+21'''.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="text-align:center" | Ready Retaliation [[File:IncarnonReloadSpeed.png|64px|center]]
+| 
+*On Reload From Empty: '''+100%''' [[Reload Speed]].
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Kinetic Battle''' [[File:LessRecoil.png|64px|center]]
+| 
+*'''-50%''' Weapon [[Recoil]].
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Get '''40''' weakpoint hits with this weapon in Incarnon form in a single mission.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Reaver's Rapture''' [[File:DamageIncreaseOnFullBurstHitResetOnReload.png|64px|center]]
+|
+*On Full Burst Hit: '''+20%''' Damage, resets on [[Reload]].
+| colspan="2" style="text-align:center" | -
+|
+*Caps at '''5x''' for '''+100%''' damage, additive with base damage mods such as {{M|Serration}}.
+*Burst condition is not affected by multishot or punch through, but counts object hits such as nullifier bubbles, and activates even if the first hit of a burst kills the target.
+*Resets when activating incarnon, and cannot be stacked in Incarnon form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Absolute Valor''' [[File:HighCrit.png|64px|center]]
+|
+*Increase Base Critical Chance by '''+22%'''.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Fatal Affliction''' [[File:DamagePerActiveStatus.png|64px|center]]
+| 
+*'''+40%''' Direct Damage per Status Type affecting the target.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|44}}
+*Fixed the Burston Incarnon Evolution III Challenge being completed by the use of secondary weapons.
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|38.5.3}}
+*Fixed Burston Incarnon's Ready Retaliation evolution not functioning consistently.
+
+{{ver|37.0.9}}
+*Fixed the “Ready Retaliation” Incarnon Evolution (on reload from empty: +100% reload speed) applying its buff on Burston anytime you reload, instead of only when reloading from empty.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|35.5}}
+*Fixed multiple Primary Incarnon HUD buffs (Burston) using a generic icon instead of their own.
+
+{{ver|35.0.7}}
+*Fixed icon missing in the HUD for Burston Incarnon’s “Fortress Salvo” buff.
+
+{{ver|33.0.3}}
+*Updated the VFX on the Burston Incarnon Geneses.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]

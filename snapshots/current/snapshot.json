@@ -1,0 +1,6 @@
+{
+  "snapshotId": "current",
+  "retrievedAt": "2026-12-01",
+  "status": "imported baseline from Polaria workspace; original source manifests retain per-source retrieval and revision timestamps",
+  "inputsSha256": "See raw and generated manifests; scripts/build.py additionally hashes every snapshot file in the release manifest."
+}

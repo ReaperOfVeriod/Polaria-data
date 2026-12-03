@@ -1,0 +1,311 @@
+{
+  "retrievedAt": "2026-12-01",
+  "files": [
+    {
+      "path": "incarnon-profiles.json",
+      "sha256": "9e860a30159d4baa9ea556db694dcd511c6269e2b389fcb11fa91f66e8b538d9"
+    },
+    {
+      "path": "sources/Incarnon.wiki",
+      "sha256": "d3125bbf1fb63c87ee87ddcea7f51455b4b62d35ef2729f59cb269192c238507"
+    },
+    {
+      "path": "sources/genesis/Ack & Brunt Incarnon Genesis.wiki",
+      "sha256": "1b0a0bdb19ba706615e62abb16ea6b496ee995cda416c97d10ccc786514d5caf"
+    },
+    {
+      "path": "sources/genesis/Angstrum Incarnon Genesis.wiki",
+      "sha256": "569c20945d698eb4ff41829463cdd4a6feea0f9d145f2a534057ad20e29f3177"
+    },
+    {
+      "path": "sources/genesis/Anku Incarnon Genesis.wiki",
+      "sha256": "12e8c273c3264dbf7562e4d370a776a918a15119493841b90e6d6306582f98c0"
+    },
+    {
+      "path": "sources/genesis/Atomos Incarnon Genesis.wiki",
+      "sha256": "10279447b2371c36c33ec6c88680537053513ede5389d6593d7ad79682680ed4"
+    },
+    {
+      "path": "sources/genesis/Ballistica Incarnon Genesis.wiki",
+      "sha256": "455980bf402f46485e9914b69769365d3b372b9252f98da26f297b39d8817d48"
+    },
+    {
+      "path": "sources/genesis/Bo Incarnon Genesis.wiki",
+      "sha256": "f856bc97ac06e2e719d747a4fc49e69afff93ded14d1a9225c551680185577d3"
+    },
+    {
+      "path": "sources/genesis/Boar Incarnon Genesis.wiki",
+      "sha256": "37ffa7a432b6cb1e299fc706c2e8d485bf5e960a1632294aeed19cf478079177"
+    },
+    {
+      "path": "sources/genesis/Boltor Incarnon Genesis.wiki",
+      "sha256": "75baa8623e3371d28f5d7048a3a392cb3f046fb1c4931a208a4b873fdd672c26"
+    },
+    {
+      "path": "sources/genesis/Braton Incarnon Genesis.wiki",
+      "sha256": "8d3f67cc5e20ca91f6f462d3cb309355d08beaeff22ada98b47366236ba647e8"
+    },
+    {
+      "path": "sources/genesis/Bronco Incarnon Genesis.wiki",
+      "sha256": "126155e538967619335ad0f18177ed379eb137920dd98efc96b94caef7cac698"
+    },
+    {
+      "path": "sources/genesis/Burston Incarnon Genesis.wiki",
+      "sha256": "f5819b9b0681e981a4d016d9d04a55644f6eb997b8f5943741c251fc0fbc850c"
+    },
+    {
+      "path": "sources/genesis/Ceramic Dagger Incarnon Genesis.wiki",
+      "sha256": "dc8e69f9abb034a73d8d1b11853d540daacf087f5248b9fca2316f55bc64eb5f"
+    },
+    {
+      "path": "sources/genesis/Cestra Incarnon Genesis.wiki",
+      "sha256": "fc619ffdac1c69aa72be655b9e71978c5e3e0f8c8e2c12d12b49281f367ee4f8"
+    },
+    {
+      "path": "sources/genesis/Dera Incarnon Genesis.wiki",
+      "sha256": "60bbed4043431d6dcb09503b8e556e8a8b6052f05b18b43daca3a20b9957c79b"
+    },
+    {
+      "path": "sources/genesis/Despair Incarnon Genesis.wiki",
+      "sha256": "6358c65787f7919712e7bf52191028e8e8640892c4a4efca7caa4959fb13c54d"
+    },
+    {
+      "path": "sources/genesis/Destreza Incarnon Genesis.wiki",
+      "sha256": "5bfb35aacd4a042f85751664966222924a133d788ee1d255d89ed49eda6e1920"
+    },
+    {
+      "path": "sources/genesis/Dread Incarnon Genesis.wiki",
+      "sha256": "f3a9c8dba12643bc6b211924fb16791cccdd7bcd41352f00e09747cc4bd66fb4"
+    },
+    {
+      "path": "sources/genesis/Dual Ichor Incarnon Genesis.wiki",
+      "sha256": "97783c09525b736b34a0be821c848562b0d89d77a0d7ef04d6b05ca6127e31b9"
+    },
+    {
+      "path": "sources/genesis/Dual Toxocyst Incarnon Genesis.wiki",
+      "sha256": "d3d3481d7779e5c186f2107b2e8bf15d2946fa159f37d7213d68a55f34aae9a6"
+    },
+    {
+      "path": "sources/genesis/Furax Incarnon Genesis.wiki",
+      "sha256": "4d143898c025797eb2f9813ad05647fd396a6fc1fff45bf93adc3bfc79e8ba68"
+    },
+    {
+      "path": "sources/genesis/Furis Incarnon Genesis.wiki",
+      "sha256": "f0b7eaa2996280ae7a56a24d36f5db0f6f80067830e31b554b2906a01e2e81c0"
+    },
+    {
+      "path": "sources/genesis/Gammacor Incarnon Genesis.wiki",
+      "sha256": "dc2a420778b0d3e37973899d2af581d74f51beb58171197fc7b4adf6a82d9cca"
+    },
+    {
+      "path": "sources/genesis/Gorgon Incarnon Genesis.wiki",
+      "sha256": "7f19739efa094bc097c70ad4f56f3f98604571c56a11e840eb0e789d7f87fead"
+    },
+    {
+      "path": "sources/genesis/Hate Incarnon Genesis.wiki",
+      "sha256": "29d8ca88cdf2be563e90c856744ae1bb74f1428e56422cde4edf4fb5c87127f4"
+    },
+    {
+      "path": "sources/genesis/Kunai Incarnon Genesis.wiki",
+      "sha256": "38bf6295c8f0e761c0491d5d89b4999969d0d42dc9d64a587905ea707a916167"
+    },
+    {
+      "path": "sources/genesis/Lato Incarnon Genesis.wiki",
+      "sha256": "4030cb705d13c401a390e8db69b983526c3fc653e7bf59a7e803429afdd9da4d"
+    },
+    {
+      "path": "sources/genesis/Latron Incarnon Genesis.wiki",
+      "sha256": "df217456a5cfe74b0adbb9d2b1bc952635b90158f8974198603a81e08da28240"
+    },
+    {
+      "path": "sources/genesis/Lex Incarnon Genesis.wiki",
+      "sha256": "1865b57affe7f249be4c34c91fc9a080e4a9cb8d3d541ca73f6068210a5c2cac"
+    },
+    {
+      "path": "sources/genesis/Magistar Incarnon Genesis.wiki",
+      "sha256": "5f44b750357a6d770165367cf7a4bea0d7db53593ce50fca34b09f94dd6b8d55"
+    },
+    {
+      "path": "sources/genesis/Miter Incarnon Genesis.wiki",
+      "sha256": "dd4bf5bccdcd5d4a7fdd56e5293a8d40a8fd0df293e55ba6ea7b352b6500c8e2"
+    },
+    {
+      "path": "sources/genesis/Nami Solo Incarnon Genesis.wiki",
+      "sha256": "3170c6eb482cc1820f04c21c512669872771c86c734509eb2fdce7b9c17cb721"
+    },
+    {
+      "path": "sources/genesis/Obex Incarnon Genesis.wiki",
+      "sha256": "19e5e42ce6c8d85042a7147a439ead74d71e401862391c4a070682f54244d95a"
+    },
+    {
+      "path": "sources/genesis/Okina Incarnon Genesis.wiki",
+      "sha256": "1370ccdb5f7c7be41bb0b1314cb95cdcae58a53c3bdb10a26d59dfbf33db3ce9"
+    },
+    {
+      "path": "sources/genesis/Paris Incarnon Genesis.wiki",
+      "sha256": "abf9d4b3021de5a4549f924c1c3bb6acb3fc20f5ffb320018fbd3fbb37608dad"
+    },
+    {
+      "path": "sources/genesis/Sibear Incarnon Genesis.wiki",
+      "sha256": "09f9ccbbae570af39abbe015d1dc0474bb8c48a56282d6d27dc616896a07dc4e"
+    },
+    {
+      "path": "sources/genesis/Sicarus Incarnon Genesis.wiki",
+      "sha256": "7f17ac7ebaab38a52a75fd930c0caf375caab2a165be1d58a3e078f9f91448fd"
+    },
+    {
+      "path": "sources/genesis/Skana Incarnon Genesis.wiki",
+      "sha256": "e85f6b3fb6249d6574445ce78e3f7bbb4c190da31134b76c9ab181eded4f6f84"
+    },
+    {
+      "path": "sources/genesis/Soma Incarnon Genesis.wiki",
+      "sha256": "97f6f035cd77d9fe3719e406f93ae436ef5cea08e10e1f81a99ba73acea49daa"
+    },
+    {
+      "path": "sources/genesis/Strun Incarnon Genesis.wiki",
+      "sha256": "57e104e400afe42c84817d022813e8bd823f45068bd13c60767c67e8ca18fd97"
+    },
+    {
+      "path": "sources/genesis/Stug Incarnon Genesis.wiki",
+      "sha256": "046260e605137090783272da06b7ac75d71c2584a1272d198367b486cf919ea2"
+    },
+    {
+      "path": "sources/genesis/Sybaris Incarnon Genesis.wiki",
+      "sha256": "65b1182bb640fe2e0a28d48ccfc9791dff18fea54a89deee99f23f436eebd386"
+    },
+    {
+      "path": "sources/genesis/Torid Incarnon Genesis.wiki",
+      "sha256": "897ccc6fb8b9ced043a2ce1f899d432b52ed8b8a95b91baff20f919cb8de3237"
+    },
+    {
+      "path": "sources/genesis/Vasto Incarnon Genesis.wiki",
+      "sha256": "707bd59531dffc6c17bc1952d2cd37f5589b4dd9c500d571234469226409b3a8"
+    },
+    {
+      "path": "sources/genesis/Vectis Incarnon Genesis.wiki",
+      "sha256": "dd7ac4e146c60c859c87e0e9dbcf4e5f61819bed6d7111bc5f5c692a3651d3b4"
+    },
+    {
+      "path": "sources/genesis/Zylok Incarnon Genesis.wiki",
+      "sha256": "8d9684f32cd211b1bc17ddc389a8c82e1654d87b98aeed5d8be45d01bb2e8bb9"
+    },
+    {
+      "path": "sources/modules/Weapons_melee.lua",
+      "sha256": "633f674dc86fb9d511b5760bd9f20721ac8ed97d478aa7f9b9c9ca52326e0edf"
+    },
+    {
+      "path": "sources/modules/Weapons_primary.lua",
+      "sha256": "4df3199cc9233c20f93c13944126e3ebd47e805bd196e31f05a6495df216e21c"
+    },
+    {
+      "path": "sources/modules/Weapons_secondary.lua",
+      "sha256": "ae871e3a6f3279551f8cc5cb4f3c20d93e619d7c8f1d18e306b18c50bc2c0e41"
+    },
+    {
+      "path": "sources/natural/Felarx.wiki",
+      "sha256": "6a967ffe8a67b773bfbd48c6885cb8c38b5c64019ba713d0388bdff9817758f8"
+    },
+    {
+      "path": "sources/natural/Innodem.wiki",
+      "sha256": "9b14b684ce779b6d67cc2657bab6b23b52724fbbee347468d4efa66dbeb44865"
+    },
+    {
+      "path": "sources/natural/Laetum.wiki",
+      "sha256": "862b8f17676cd406ae13835457fc59852fe5846839e2cf80bfcb2eaa00e35aa2"
+    },
+    {
+      "path": "sources/natural/Onos.wiki",
+      "sha256": "e246d55086b2d7b036a3cdde6827705283c6ded1893d79d5d1da2c8fbc56d731"
+    },
+    {
+      "path": "sources/natural/Phenmor.wiki",
+      "sha256": "6ba0c73c36ed5aa0624240d8edf2ceaad04523f262fd622dc61b5a0191073b9c"
+    },
+    {
+      "path": "sources/natural/Praedos.wiki",
+      "sha256": "0a9cf926e135f25ecb0bad0ebd9761312f21db176de4b4424742d3eb772cf5e2"
+    },
+    {
+      "path": "sources/natural/Ruvox.wiki",
+      "sha256": "86433201f3988a2f5cd0aac14b28fd2d31f1d1d72bc8c826188b01d15cc2f27f"
+    },
+    {
+      "path": "sources/natural/Thalys.wiki",
+      "sha256": "9adee083de029f29049370e8a92530f5584bf6c45bb0822387588434009b6a5c"
+    },
+    {
+      "path": "riven-stats.json",
+      "sha256": "cc4fd5e854747d70b886075f3dfa692789604bf2993ed5b7ed068f4ad3e14410"
+    }
+  ],
+  "profileCounts": {
+    "weaponVariants": 97,
+    "genesisVariants": 89,
+    "naturalVariants": 8,
+    "profilesWithFormModes": 75,
+    "formModes": 111,
+    "evolutionOptions": 905
+  },
+  "sources": [
+    "https://wiki.warframe.com/w/Module:Weapons/data/primary",
+    "https://wiki.warframe.com/w/Module:Weapons/data/secondary",
+    "https://wiki.warframe.com/w/Module:Weapons/data/melee",
+    "https://wiki.warframe.com/w/Incarnon",
+    "https://wiki.warframe.com/w/Okina_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Destreza_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Furax_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Nami_Solo_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Atomos_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Magistar_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Gorgon_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Dual_Toxocyst_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Miter_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Boltor_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Gammacor_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Burston_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Despair_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Paris_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Torid_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Sicarus_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Sybaris_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Vasto_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Soma_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Boar_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Zylok_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Ballistica_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Ceramic_Dagger_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Strun_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Dera_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Vectis_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Lex_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Skana_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Obex_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Latron_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Furis_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Anku_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Kunai_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Angstrum_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Dread_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Lato_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Cestra_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Bo_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Hate_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Dual_Ichor_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Sibear_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Bronco_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Braton_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Stug_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Ack_&_Brunt_Incarnon_Genesis",
+    "https://wiki.warframe.com/w/Innodem",
+    "https://wiki.warframe.com/w/Laetum",
+    "https://wiki.warframe.com/w/Felarx",
+    "https://wiki.warframe.com/w/Thalys",
+    "https://wiki.warframe.com/w/Phenmor",
+    "https://wiki.warframe.com/w/Praedos",
+    "https://wiki.warframe.com/w/Onos",
+    "https://wiki.warframe.com/w/Ruvox",
+    "https://wiki.warframe.com/w/Riven_Mods",
+    "https://www.warframe.com/en/patch-notes/pc/44-1-3"
+  ],
+  "notes": "Public WARFRAME Wiki module and article snapshots. Data are a source snapshot, not an assertion that all mechanics have been modeled. Profiles without form-mode records retain evolution option descriptions, but their special attack behavior is not available in the current mode catalog. Numeric effect translation is partial and heuristic; untranslated effects are preserved as descriptions."
+}

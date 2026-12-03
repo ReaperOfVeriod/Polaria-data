@@ -1,0 +1,36 @@
+name: Development data intake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1'
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  intake:
+    if: github.ref_name == 'development'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: development }
+      - uses: actions/checkout@v4
+        with:
+          repository: ReaperOfVeriod/Polaria
+          path: polaria
+          ref: main
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: echo "POLARIA_SOURCE_ROOT=$GITHUB_WORKSPACE/polaria" >> "$GITHUB_ENV"
+      - run: python3 scripts/intake.py --snapshot "snapshots/$(date -u +%Y%m%dT%H%M%SZ)"
+      - run: python3 scripts/build.py --snapshot "$(find snapshots -mindepth 1 -maxdepth 1 -type d | sort | tail -1)" --output artifacts/ci
+      - run: python3 scripts/validate.py artifacts/ci
+      - uses: actions/upload-artifact@v4
+        with: { name: polaria-data-intake-review, path: artifacts/ci }
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/data-intake
+          base: development
+          title: 'data: intake reviewed upstream snapshot'
+          body: 'Automated intake candidate. Review provenance, diffs, and the attached validation artifact before merging.'
+          commit-message: 'data: intake upstream snapshot'

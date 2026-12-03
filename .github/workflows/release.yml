@@ -1,0 +1,36 @@
+name: Build data release
+on:
+  workflow_dispatch:
+    inputs:
+      snapshot:
+        description: Reviewed snapshot directory name under snapshots/
+        required: true
+      version:
+        description: Immutable release tag, e.g. v0.2.0
+        required: true
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/checkout@v4
+        with:
+          repository: ReaperOfVeriod/Polaria
+          path: polaria
+          ref: main
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: echo "POLARIA_SOURCE_ROOT=$GITHUB_WORKSPACE/polaria" >> "$GITHUB_ENV"
+      - run: python3 scripts/build.py --snapshot "snapshots/${{ inputs.snapshot }}" --output artifacts/release
+      - run: python3 scripts/validate.py artifacts/release
+      - run: cd artifacts/release && sha256sum polaria-data.sqlite3 manifest.json > SHA256SUMS
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.version }}
+          name: Polaria game data ${{ inputs.version }}
+          files: artifacts/release/*

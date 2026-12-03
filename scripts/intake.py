@@ -1,0 +1,32 @@
+import argparse, json, shutil, subprocess, tempfile
+from datetime import datetime, timezone
+from pathlib import Path
+from common import ROOT, POLARIA, sha256, write_json
+
+p=argparse.ArgumentParser(description='Fetch and normalize a new Polaria source snapshot')
+p.add_argument('--snapshot',required=True,help='new snapshot directory, e.g. snapshots/20261203T120000Z')
+a=p.parse_args(); dest=(ROOT/a.snapshot).resolve()
+if dest.exists(): raise SystemExit(f'refusing to overwrite immutable snapshot {dest}')
+if not POLARIA.exists(): raise SystemExit(f'Polaria source not found at {POLARIA}; set POLARIA_SOURCE_ROOT')
+with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
+    work=Path(td)/'engine'
+    shutil.copytree(POLARIA/'rust-engine',work/'rust-engine',ignore=shutil.ignore_patterns('target','local-index.sqlite3'))
+    # Rust root_from_executable resolves data from CARGO_MANIFEST_DIR/../data.
+    data=work/'data'; data.mkdir()
+    (work/'rust-engine'/'data').symlink_to(data,target_is_directory=True)
+    subprocess.run(['cargo','run','--quiet','--manifest-path',str(work/'rust-engine/Cargo.toml'),'--','update-data'],cwd=work,check=True)
+    # Existing app intake covers DE export + enemy modules. Wiki weapon module
+    # files are copied from the coherent reviewed baseline until dedicated
+    # revision-pinned fetchers are added; do not silently mix remote page dates.
+    baseline=ROOT/'snapshots/current/raw/weapon-wiki'
+    if baseline.exists(): shutil.copytree(baseline,data/'weapon-wiki')
+    subprocess.run(['cargo','run','--quiet','--manifest-path',str(work/'rust-engine/Cargo.toml'),'--','normalize-cached'],cwd=work,check=True)
+    raw=dest/'raw'; raw.mkdir(parents=True)
+    shutil.copytree(data/'public-export',raw/'public-export')
+    shutil.copytree(data/'enemy-wiki',raw/'enemy-wiki')
+    shutil.copytree(data/'weapon-wiki',raw/'weapon-wiki')
+    shutil.copytree(data/'normalized',dest/'generated')
+    retrieved=datetime.now(timezone.utc).isoformat()
+    (dest/'overrides').mkdir()
+    write_json(dest/'snapshot.json',{'snapshotId':dest.name,'retrievedAt':retrieved,'intakeImplementation':'polaria-data/scripts/intake.py','inputsSha256':{str(f.relative_to(dest)):sha256(f) for f in sorted(dest.rglob('*')) if f.is_file()}})
+print(dest)

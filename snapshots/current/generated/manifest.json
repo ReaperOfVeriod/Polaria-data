@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "companions": 33,
+    "enemies": 986,
+    "modNamesWithDuplicates": 134,
+    "mods": 1603,
+    "warframes": 117,
+    "weaponNamesWithDuplicates": 10,
+    "weapons": 841
+  },
+  "enemyWikiManifestSha256": "699beeb43704d0216d0839a5593bda40dbce54a193feb2ac455851e3d0bad4fb",
+  "normalizedCatalog": {
+    "bytes": 2950094,
+    "file": "catalog.json",
+    "sha256": "08cf4c624ea927e52fdabbb8629f08d0e75bcda0f2eea0ebae4db5b092181c00"
+  },
+  "normalizedEnemyCatalog": {
+    "bytes": 431471,
+    "file": "enemies.json",
+    "sha256": "c24324c0e70ebcbde43357dea30cf7076ca706dde79a3bc033dc6777ac3944e8"
+  },
+  "schemaVersion": 1,
+  "upstreamManifestSha256": "1e8f35d860db1f0368c5e460efe3686647e69df060a06d39e8d5bbddb77e4da2",
+  "upstreamRetrievedAtUnix": 1796075446,
+  "weaponWikiModules": {
+    "Weapons_melee.lua": "633f674dc86fb9d511b5760bd9f20721ac8ed97d478aa7f9b9c9ca52326e0edf",
+    "Weapons_primary.lua": "4df3199cc9233c20f93c13944126e3ebd47e805bd196e31f05a6495df216e21c",
+    "Weapons_secondary.lua": "ae871e3a6f3279551f8cc5cb4f3c20d93e619d7c8f1d18e306b18c50bc2c0e41"
+  }
+}

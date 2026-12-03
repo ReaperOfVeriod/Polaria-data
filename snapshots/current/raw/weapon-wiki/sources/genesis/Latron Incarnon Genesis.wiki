@@ -1,0 +1,165 @@
+{{ResourceInfobox}}
+''' Latron Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Latron}}, {{Weapon|Latron Wraith}} or {{Weapon|Latron Prime}}.
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Latron Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Latron with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Latron Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 60 {{Resource|Rune Marrow}}, and 20 {{Resource|Maw Fang|Maw Fangs}}. 
+**When installed, the first Evolution tier is unlocked. Each evolution challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''8''' weakpoints will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Latron's Incarnon Form uses a separate "magazine" with each charge producing '''5''' rounds to a maximum of '''40'''. Once all ammunition is expended, the Latron reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Latron}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Latron Wraith|Wraith}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Latron Prime|Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormFiresWavesOfEnergyThatBounceOff.png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Fire {{D|Heat}} Damage energy waves that bounce off enemies and terrain.
+| style="text-align:center;" colspan="3" | -
+| 
+*Incarnon Form changes the weapon's fire mode from hitscan to a traveling [[projectile]] that can [[ricochet]] off enemies and terrain, exploding up to '''6''' times with a '''4''' meter radius, dealing damage once for any collision on enemies, and again for the explosion.
+**Collision deals {{D|Impact}} damage and have a guaranteed {{D|Impact}} proc.
+**Explosion deals {{D|Puncture}} and {{D|Heat}} damage, and can benefit from {{M|Firestorm}} ({{M|Primed Firestorm|Primed}}).
+**Each ricochet will cause the projectile to slow down.
+**Bullet attraction bubbles such as {{A|Magnetize}} or {{D|Void}} status will cause the projectile to orbit within until exploding at the end of its life, and seem to require multiple enemies to ricochet repeatedly.
+*Incarnon Form has no [[Recoil]], higher total damage, [[Critical Chance]], [[Critical Multiplier]], and [[Status Chance]]. However its {{D|Slash}} damage is removed, the [[Fire Rate]] is reduced, and the explosion possesses [[Damage Falloff]] from 100% to 80% from central impact.
+*[[Punch Through]] does not affect the incarnon projectile.
+*{{M|Double Tap}} affects Incarnon Form.
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Complete a solo mission with this weapon equipped.
+|-
+! rowspan="2 | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Riddled Target''' [[File:DamageAndOnPierce.png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*On {{D|Puncture}} Status Effect: '''+25%''' Multishot for '''8s'''. Stacks up to '''4x'''.
+| X = 48
+| X = 12
+| X = 6
+|
+*The multishot bonus stacks additively with mods such as {{M|Split Chamber}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swift Punishment''' [[File:DamageAndWithMoveSpeed.png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With [[Sprint Speed]] 1.2 or Higher: '''+30%''' Direct Damage per Status Type affecting the target.
+| X = 48
+| X = 12
+| X = 6
+|
+* Despite the description, the effect only requires '''1.1''' or higher sprint speed.
+* Equipping {{M|Amalgam Serration}} will allow any Warframe to reach the threshold without needing to mod for sprint speed on the Warframe itself.
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Kill '''100''' enemies with this weapon's Incarnon Form.
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Marksman's Hand''' [[File:LessRecoil.png|64px|center]]
+| 
+*'''-60%''' Weapon Recoil.
+| style="text-align:center;" colspan="3" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize.png|64px|center]]
+| 
+*Increase Base Magazine Capacity by '''+15'''.
+| colspan="3" style="text-align:center" | -
+| 
+|-
+| style="white-space: nowrap; text-align:center;" | '''Marksman's Focus''' [[File:LowerFOV.png|64px|center]]
+| 
+*'''-30%''' Zoom.
+| colspan="3" style="text-align:center" | -
+|
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Kill '''30''' enemies that are least '''40m''' away.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Flensing Spikes''' [[File:ArmourStrippedForEveryStackOfPierce.png|64px|center]]
+|
+*Remove '''20%''' of enemy [[Armor]] per {{D|Puncture}} Status.
+| colspan="3" style="text-align:center" | -
+| 
+*Has no effect on enemies immune to armor removal, such as [[Exploiter Orb]] or [[Archon]]s.
+*Can fully strip [[Acolytes]]' armor, though they cannot have more than four Puncture status stacks at once.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Deadhead''' [[File:HeadshotDamage.png|64px|center]]
+|
+*'''+100%''' Headshot Damage.
+| colspan="3" style="text-align:center" | -
+| 
+*The bonus stacks additively with other headshot multiplier bonuses such as the passive from {{Arcane|Primary Deadhead}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Critical Parallel''' [[File:CritChanceCritDamage.png|64px|center]]
+| 
+*Increase Base Critical Chance by '''+X%'''.
+*Increase Base Critical Damage Multiplier by '''+Yx'''.
+| X = 30%<br>Y = 0.6x
+| X = 24%<br>Y = 0.2x
+| X = 24%<br>Y = 0.2x
+| 
+|}
+
+==Bugs==
+*Extra projectiles generated by multishot will always use the stats of the {{Weapon|Latron}} even when using the Prime variant.<ref>[https://forums.warframe.com/topic/1526487-latron-prime-incarnon-shots-generated-by-multishot-will-always-use-the-stats-of-the-normal-latron/ Bug report]</ref> 
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|44.0.2}}
+*Fixed performance issues caused by the Latron's Incarnon Form projectiles if modded for a high fire rate while using Mirage's Hall of Mirrors.
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|35.5}}
+*Fixed Latron Incarnon’s “Swift Punishment” Evolution tooltip missing the "With Sprint Speed 1.2 or Higher" buff description.
+
+{{ver|34}}
+*Optimized trail particles count on the Latron Incarnon Genesis’ projectile.
+
+{{ver|33.6.9}}
+*Fixed Latron Prime’s Incarnon Mode not benefitting from the Double Tap Mod.
+
+{{ver|33.6}}
+*Fixed Latron’s Incarnon Mode not benefiting from the Double Tap Augment Mod.
+
+{{ver|33.5.2}}
+*Fixed Latron’s Incarnon Evolution II “ Swift Punishment” perk not granting its damage buff as intended with Sprint Speed 1.2 or higher.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+[[Category:Duviri]]
+[[Category:Incarnon Geneses]]
+[[Category:Incarnon]]
+[[Category:Update 33]]
+[[fr:Latron Genesis Incarnon]]
