@@ -20,7 +20,9 @@
         "supportsWeaponArcane": true,
         "rivenGenerationSupported": false,
         "trigger": "HELD",
-        "baseDamageByType": { "Heat": 85.0 },
+        "baseDamageByType": {
+          "Heat": 85.0
+        },
         "baseDamageTotal": 85.0,
         "criticalChance": 0.35,
         "criticalMultiplier": 2.3,
@@ -31,7 +33,7 @@
         "multishot": 1.0,
         "accuracy": null,
         "range": 10.0,
-        "ammoCostPerAttack": 0.0,
+        "ammoCostPerAttack": 1.0,
         "isContinuousBeam": true,
         "comboDuration": null,
         "followThrough": null,
@@ -48,7 +50,9 @@
             "id": "default",
             "label": "Primary fire · Heat beam",
             "baseDamage": 85.0,
-            "damageByType": { "Heat": 85.0 },
+            "damageByType": {
+              "Heat": 85.0
+            },
             "criticalChance": 0.35,
             "criticalMultiplier": 2.3,
             "statusChance": 0.35,
@@ -56,7 +60,7 @@
             "multishot": 1.0,
             "magazineSize": 275,
             "reloadTime": 0.0,
-            "ammoCostPerAttack": 0.0,
+            "ammoCostPerAttack": 1.0,
             "radius": 4.0,
             "windUp": 0.0,
             "isSlam": false,
@@ -65,13 +69,20 @@
             "isArea": true,
             "damageMultiplierApplication": "additive_with_base_damage_mods",
             "forcedProcs": [],
-            "abilityDamageMultipliersByRank": [1.0, 1.08, 1.15, 1.25]
+            "abilityDamageMultipliersByRank": [
+              1.0,
+              1.08,
+              1.15,
+              1.25
+            ]
           },
           {
             "id": "sonic_viral",
             "label": "Viral sonic sigil",
             "baseDamage": 100.0,
-            "damageByType": { "Viral": 100.0 },
+            "damageByType": {
+              "Viral": 100.0
+            },
             "criticalChance": 0.15,
             "criticalMultiplier": 2.0,
             "statusChance": 0.25,
@@ -90,15 +101,25 @@
             "innateDamageCombinesWithModElements": true,
             "punchThrough": 1.4,
             "projectileVelocity": 60.0,
-            "forcedProcs": ["Viral", "Impact"],
+            "forcedProcs": [
+              "Viral",
+              "Impact"
+            ],
             "backbeatForcedProcCount": 3,
-            "abilityDamageMultipliersByRank": [1.0, 1.08, 1.15, 1.25]
+            "abilityDamageMultipliersByRank": [
+              1.0,
+              1.08,
+              1.15,
+              1.25
+            ]
           },
           {
             "id": "sonic_magnetic",
             "label": "Magnetic sonic sigil",
             "baseDamage": 100.0,
-            "damageByType": { "Magnetic": 100.0 },
+            "damageByType": {
+              "Magnetic": 100.0
+            },
             "criticalChance": 0.15,
             "criticalMultiplier": 2.0,
             "statusChance": 0.25,
@@ -117,15 +138,25 @@
             "innateDamageCombinesWithModElements": true,
             "punchThrough": 1.4,
             "projectileVelocity": 60.0,
-            "forcedProcs": ["Magnetic", "Impact"],
+            "forcedProcs": [
+              "Magnetic",
+              "Impact"
+            ],
             "backbeatForcedProcCount": 3,
-            "abilityDamageMultipliersByRank": [1.0, 1.08, 1.15, 1.25]
+            "abilityDamageMultipliersByRank": [
+              1.0,
+              1.08,
+              1.15,
+              1.25
+            ]
           },
           {
             "id": "sonic_cold",
             "label": "Cold sonic sigil",
             "baseDamage": 100.0,
-            "damageByType": { "Cold": 100.0 },
+            "damageByType": {
+              "Cold": 100.0
+            },
             "criticalChance": 0.15,
             "criticalMultiplier": 2.0,
             "statusChance": 0.25,
@@ -144,15 +175,25 @@
             "innateDamageCombinesWithModElements": true,
             "punchThrough": 1.4,
             "projectileVelocity": 60.0,
-            "forcedProcs": ["Cold", "Impact"],
+            "forcedProcs": [
+              "Cold",
+              "Impact"
+            ],
             "backbeatForcedProcCount": 3,
-            "abilityDamageMultipliersByRank": [1.0, 1.08, 1.15, 1.25]
+            "abilityDamageMultipliersByRank": [
+              1.0,
+              1.08,
+              1.15,
+              1.25
+            ]
           },
           {
             "id": "sonic_corrosive",
             "label": "Corrosive sonic sigil",
             "baseDamage": 100.0,
-            "damageByType": { "Corrosive": 100.0 },
+            "damageByType": {
+              "Corrosive": 100.0
+            },
             "criticalChance": 0.15,
             "criticalMultiplier": 2.0,
             "statusChance": 0.25,
@@ -171,9 +212,17 @@
             "innateDamageCombinesWithModElements": true,
             "punchThrough": 1.4,
             "projectileVelocity": 60.0,
-            "forcedProcs": ["Corrosive", "Impact"],
+            "forcedProcs": [
+              "Corrosive",
+              "Impact"
+            ],
             "backbeatForcedProcCount": 3,
-            "abilityDamageMultipliersByRank": [1.0, 1.08, 1.15, 1.25]
+            "abilityDamageMultipliersByRank": [
+              1.0,
+              1.08,
+              1.15,
+              1.25
+            ]
           }
         ],
         "abilityResource": {
@@ -181,12 +230,17 @@
           "capacity": 275,
           "sonicSigilCost": 2,
           "timedAbilityCastRefund": 55,
-          "note": "Primary beam does not consume Backbeat charges. Timed ability casts replenish 55 charges; Exalted Solo itself is gated by this resource. The charge loop is documented but not simulated by the current damage engine."
+          "note": "Lizzie's primary beam consumes one Backbeat ammo per attack; each sonic sigil consumes two. Timed ability casts replenish 55 charges. The charge loop is documented but not simulated by the current damage engine."
         },
         "damageScaling": {
           "ability": "Exalted Solo",
-          "damageMultipliersByRank": [1.0, 1.08, 1.15, 1.25],
-          "note": "Captured from the Wiki. Polaria currently does not select Exalted Solo ability rank in the weapon damage simulator, so the profile defaults to rank 0 (1.0x)."
+          "damageMultipliersByRank": [
+            1.0,
+            1.08,
+            1.15,
+            1.25
+          ],
+          "note": "Rank values are Ability Strength coefficients: final Ability Strength × rank coefficient replaces the default 100% weapon-damage contribution and adds with weapon base-damage mods, following the Wiki Maximization formula. The app applies the selected Temple frame rank and modeled Ability Strength."
         },
         "source": "WARFRAME Wiki: Temple/Abilities (Exalted Solo)",
         "sourceUrls": [
@@ -194,7 +248,7 @@
           "https://wiki.warframe.com/w/Lizzie",
           "https://wiki.warframe.com/w/Exalted_Weapons"
         ],
-        "curationNotes": "Public Export omits Lizzie. Curated as Temple's moddable Exalted primary. The normal fire is an 85 Heat continuous beam with a 4 m impact radius and 10 m range. The four aim-cast sonic sigils have 100 innate damage of their named type, forced matching-element and Impact procs, and spend two Backbeat charges. Lizzie uses Rifle mods; it has no Riven generation."
+        "curationNotes": "Public Export omits Lizzie. Curated as Temple's moddable Exalted primary. The normal fire is an 85 Heat continuous beam (1 Backbeat ammo per attack) with a 4 m impact radius and 10 m range. The four aim-cast sonic sigils have 100 innate damage of their named type, forced matching-element and Impact procs, and spend two Backbeat charges. Lizzie uses Rifle mods; it has no Riven generation."
       }
     }
   ]

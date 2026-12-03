@@ -10,9 +10,9 @@
   },
   "enemyWikiManifestSha256": "699beeb43704d0216d0839a5593bda40dbce54a193feb2ac455851e3d0bad4fb",
   "normalizedCatalog": {
-    "bytes": 2927864,
     "file": "catalog.json",
-    "sha256": "f5999104b16af07ec736cedfd701c84a811ba26821e028d40d29cb7d727425e8"
+    "bytes": 2928032,
+    "sha256": "fc5d23fd3089ab9969faefa01f5d50617feceab71506db28b3073d4c255c54f9"
   },
   "normalizedEnemyCatalog": {
     "bytes": 431471,

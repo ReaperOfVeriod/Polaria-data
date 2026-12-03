@@ -48,6 +48,8 @@ assert lizzie_payload['modFamily']=='Rifle'
 assert lizzie_payload['baseDamageByType']=={'Heat':85.0}
 assert lizzie_payload['criticalChance']==0.35 and lizzie_payload['criticalMultiplier']==2.3
 assert lizzie_payload['statusChance']==0.35 and lizzie_payload['fireRate']==8.0
+assert lizzie_payload['ammoCostPerAttack']==1.0
+assert lizzie_payload['curatedAttackModes'][0]['ammoCostPerAttack']==1.0
 assert [mode['id'] for mode in lizzie_payload['curatedAttackModes']]==[
   'default','sonic_viral','sonic_magnetic','sonic_cold','sonic_corrosive'
 ]
