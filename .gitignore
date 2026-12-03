@@ -6,3 +6,4 @@ artifacts/ci/
 artifacts/repro/
 artifacts/release/
 artifacts/release-preview/
+artifacts/dev-*/

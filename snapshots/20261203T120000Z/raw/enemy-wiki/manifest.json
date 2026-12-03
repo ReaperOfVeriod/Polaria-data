@@ -1,0 +1,101 @@
+{
+  "enemyRecords": 986,
+  "files": {
+    "corpus": {
+      "bytes": 311026,
+      "file": "ModuleEnemies_corpus.xml",
+      "revisionId": "2794561",
+      "revisionTimestamp": "2026-07-18T17:29:47Z",
+      "sha256": "305f8800e74679fc69ebd7287becd96d9d91b35fa4881c28155fcabc5624f5df",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/corpus"
+    },
+    "grineer": {
+      "bytes": 240610,
+      "file": "ModuleEnemies_grineer.xml",
+      "revisionId": "2825561",
+      "revisionTimestamp": "2026-11-26T18:10:46Z",
+      "sha256": "5cb36b8d946cd68338365e1f59cc97be4894cbc1e7f576efb5321220b1830669",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/grineer"
+    },
+    "infestation": {
+      "bytes": 86435,
+      "file": "ModuleEnemies_infestation.xml",
+      "revisionId": "2807729",
+      "revisionTimestamp": "2026-09-13T04:26:29Z",
+      "sha256": "7d668358c21e806a1467eef356561dbf5393518288a15c35f6326fbd74a3f244",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/infestation"
+    },
+    "narmer": {
+      "bytes": 29286,
+      "file": "ModuleEnemies_narmer.xml",
+      "revisionId": "2799973",
+      "revisionTimestamp": "2026-08-16T21:16:36Z",
+      "sha256": "cf70868324f272c4e02c7fdb1fe1b9fd051549c444b2047b5d49aee95be2ca02",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/narmer"
+    },
+    "orokin": {
+      "bytes": 33891,
+      "file": "ModuleEnemies_orokin.xml",
+      "revisionId": "2816758",
+      "revisionTimestamp": "2026-10-08T01:54:49Z",
+      "sha256": "430623b944f5eba4d9fb17ce76c09520985a77709ecc5dc52893ad6fa6ceddd6",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/orokin"
+    },
+    "scaldra": {
+      "bytes": 11604,
+      "file": "ModuleEnemies_scaldra.xml",
+      "revisionId": "2817147",
+      "revisionTimestamp": "2026-10-08T22:41:26Z",
+      "sha256": "7c5a6a7a3adabe5ecb06da51123861cf830e12f605156c512daea9f34b049626",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/scaldra"
+    },
+    "sentient": {
+      "bytes": 23842,
+      "file": "ModuleEnemies_sentient.xml",
+      "revisionId": "2808235",
+      "revisionTimestamp": "2026-09-16T21:24:54Z",
+      "sha256": "02c29ce8f166072ecf77a29ebf910d144a47bfdcef8086438c09f94c33c3544a",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/sentient"
+    },
+    "stalker": {
+      "bytes": 9776,
+      "file": "ModuleEnemies_stalker.xml",
+      "revisionId": "2731845",
+      "revisionTimestamp": "2026-02-25T15:20:25Z",
+      "sha256": "48a823bf7f0ef49e28685f5890c69f99b476ad91bc6a5f6f4d1cd775a8f3389c",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/stalker"
+    },
+    "techrot": {
+      "bytes": 13685,
+      "file": "ModuleEnemies_techrot.xml",
+      "revisionId": "2802587",
+      "revisionTimestamp": "2026-08-24T22:19:18Z",
+      "sha256": "6074f06a68b88e9d95599a24f88362ba1c0ab08e3789e0f7893d2251d3e2f4c9",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/techrot"
+    },
+    "themurmur": {
+      "bytes": 21874,
+      "file": "ModuleEnemies_themurmur.xml",
+      "revisionId": "2731757",
+      "revisionTimestamp": "2026-02-24T22:10:01Z",
+      "sha256": "3114411d3ca82d1f890786415ee217e29427b35d30e6fdc9ec2eb734e0de38f8",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/themurmur"
+    },
+    "unaffiliated": {
+      "bytes": 70646,
+      "file": "ModuleEnemies_unaffiliated.xml",
+      "revisionId": "2824267",
+      "revisionTimestamp": "2026-11-14T06:09:02Z",
+      "sha256": "248a07eed3c32c3725e58b9437fc43a3d0e6a9cd009777f791f29206371b2eae",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Enemies/data/unaffiliated"
+    }
+  },
+  "license": "WARFRAME Wiki licensing page: Module/MediaWiki code contributions are CC BY-SA 3.0 unless otherwise stated; site footer identifies CC BY-NC-SA 3.0 for site content. Review https://wiki.warframe.com/w/WARFRAME_Wiki:Licensing and https://weirdgloop.org/terms/",
+  "notes": [
+    "Base health, shields, armor, overguard, and base level are sourced from the wiki modules.",
+    "Level-scaled values are computed separately from the published Enemy Level Scaling formulas.",
+    "Special mission modifiers, bosses with damage attenuation, and exceptional enemy variants may need additional scenario-specific rules."
+  ],
+  "retrievedAtUnix": 1796075447,
+  "source": "WARFRAME Wiki enemy stat modules"
+}

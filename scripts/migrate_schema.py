@@ -1,9 +1,10 @@
 """Convert the engine's compatibility index into the versioned data artifact schema."""
 import json
+import hashlib
 import sqlite3
 from pathlib import Path
 
-SCHEMA = Path(__file__).resolve().parents[1] / 'schemas/game-data-v2.sql'
+SCHEMA = Path(__file__).resolve().parents[1] / 'schemas/game-data-v3.sql'
 
 TABLES = {
     'weapon': 'weapons', 'mod': 'mods', 'warframe': 'warframes', 'ability': 'abilities',
@@ -12,7 +13,7 @@ TABLES = {
     'incarnon_perk': 'incarnon_perks', 'riven_stat': 'riven_stats',
 }
 
-def build_v2(source_db: Path, output_db: Path, snapshot_id: str) -> dict:
+def build_v3(source_db: Path, output_db: Path, snapshot: Path) -> dict:
     src = sqlite3.connect(f'file:{source_db.resolve()}?mode=ro', uri=True)
     src.row_factory = sqlite3.Row
     out = sqlite3.connect(output_db)
@@ -25,7 +26,7 @@ def build_v2(source_db: Path, output_db: Path, snapshot_id: str) -> dict:
             add_source_files(out, row['source_id'], row['manifest_json'])
         old_meta = dict(src.execute('SELECT key,value FROM app_meta'))
         for key, value in {
-            'schema_version': '2', 'indexer_version': '5', 'snapshot_id': snapshot_id,
+            'schema_version': '3', 'indexer_version': '5', 'snapshot_id': snapshot.name,
             'source_fingerprint': old_meta.get('source_fingerprint', ''),
         }.items():
             out.execute('INSERT INTO game_meta VALUES(?,?)', (key, value))
@@ -52,6 +53,34 @@ def build_v2(source_db: Path, output_db: Path, snapshot_id: str) -> dict:
                 link_id = f"ability:{frame['name'].lower()}:{slot}"
                 out.execute('INSERT INTO frame_abilities VALUES(?,?,?,?)', (link_id, frame_id, slot, canonical_id))
 
+        # Wiki ability scaling is an independently sourced, revision-pinned dataset.
+        scaling_path=snapshot/'generated/ability-scaling.json'
+        source_manifest_path=snapshot/'raw/ability-wiki/manifest.json'
+        if scaling_path.exists() and source_manifest_path.exists():
+            scaling=json.loads(scaling_path.read_text(encoding='utf-8'))
+            source_manifest=json.loads(source_manifest_path.read_text(encoding='utf-8'))
+            source_id=source_manifest['sourceId']
+            manifest_json=json.dumps(source_manifest,separators=(',', ':'),ensure_ascii=False)
+            out.execute('INSERT INTO source_manifests VALUES(?,?,?,?)',(
+                source_id,source_manifest.get('retrievedAt',''),hashlib.sha256(manifest_json.encode()).hexdigest(),manifest_json
+            ))
+            add_source_files(out,source_id,manifest_json)
+            imported=set()
+            for entry in scaling.get('abilities',[]):
+                payload=entry.get('wikiDefinition',{})
+                for ability_id in entry.get('abilityIds',[]):
+                    if not out.execute('SELECT 1 FROM abilities WHERE ability_id=?',(ability_id,)).fetchone():
+                        raise ValueError(f"Wiki scaling references unknown ability id {ability_id} ({entry.get('abilityName')})")
+                    if ability_id in imported:
+                        raise ValueError(f"Duplicate Wiki scaling definition for {ability_id}")
+                    imported.add(ability_id)
+                    out.execute('INSERT INTO ability_scalings VALUES(?,?,?,?,?,?,?)',(
+                        ability_id,entry['abilityName'],source_id,str(source_manifest['revisionId']),
+                        json.dumps(entry.get('inputs',[]),separators=(',', ':'),ensure_ascii=False),
+                        json.dumps(entry.get('outputs',[]),separators=(',', ':'),ensure_ascii=False),
+                        json.dumps(payload,separators=(',', ':'),ensure_ascii=False),
+                    ))
+
         # Index a curated projection, separate from the canonical JSON payloads.
         for row in list(out.execute('SELECT document_id,display_name,aliases,summary FROM search_documents')):
             out.execute('INSERT INTO search_fts(rowid,display_name,aliases,summary) VALUES(?,?,?,?)', tuple(row))
@@ -64,6 +93,7 @@ def build_v2(source_db: Path, output_db: Path, snapshot_id: str) -> dict:
         if check: raise ValueError(f'foreign-key violations: {check[:5]}')
         counts={category:out.execute(f'SELECT count(*) FROM {table}').fetchone()[0] for category,table in TABLES.items()}
         counts['frame_abilities']=out.execute('SELECT count(*) FROM frame_abilities').fetchone()[0]
+        counts['ability_scalings']=out.execute('SELECT count(*) FROM ability_scalings').fetchone()[0]
         counts['search_documents']=out.execute('SELECT count(*) FROM search_documents').fetchone()[0]
         out.close(); src.close()
         return counts

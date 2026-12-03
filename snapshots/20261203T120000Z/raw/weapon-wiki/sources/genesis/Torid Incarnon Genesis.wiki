@@ -1,0 +1,145 @@
+{{ResourceInfobox}}
+'''Torid Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Torid}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Torid Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Torid with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Torid Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 60 {{Resource|Rune Marrow}} and 20 {{Resource|Maw Fang|Maw Fangs}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by hitting enemies with direct hits and then pressing the [[Alternate Fire]] button. '''5''' direct hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Torid's poison cloud does '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Torid's Incarnon Form uses a separate "magazine" with each charge producing '''34''' rounds to a maximum of '''170'''. Once all ammunition is expended, the Torid reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Torid}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:IncarnonFormLongRangeBeam(xWhite).png|64px|center]]
+| 
+* Direct shots charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+* Fire a long-range {{D|Toxin}} beam.
+| style="text-align:center" | -
+| 
+* Incarnon Form becomes a continuous beam weapon with a '''37''' meter range, and a '''2.3''' meter damage radius from the point of impact against a surface. The beam is then capable of chaining to up to '''5''' nearby enemies within '''7''' meters of each other, with each chain doing '''75%''' of the previous chain's damage. The base damage, [[Critical Chance]], [[Critical Multiplier]], and [[Status Chance]] are also increased. However, the [[Zoom]] is reduced.
+** [[Punch Through]] mods have no effect on the behavior of the beam.
+** The 2.3 meter damage radius from the point of impact '''CAN''' be benefit from {{M|Firestorm}} ({{M|Primed Firestorm|Primed}}). 
+** Mods such as {{M|Sinister Reach}} or {{M|Combustion Beam}} are '''not''' available for use, as the base Torid is not a beam weapon.
+** As a continuous weapon, the spherical damage radius does '''not''' benefit from [[Multishot]]; only targets directly hit by the beam benefit.
+** The beam will chain independently to 5 additional enemies starting from '''each''' target hit by the initial damage radius. Each chain chooses targets independently, and an enemy can be struck by multiple chains. However, due to the damage radius not benefiting from multishot, beams chaining from targets that were in the damage radius but '''not''' directly struck by the initial beam itself will also '''not''' benefit from multishot.
+** The damage radius is '''not''' a separate damage instance from the beam, so a target that is directly struck by the beam is still only hit once.
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Final Fusillade''' [[File:DamageXMultishotOnLastShotInMag(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+51'''.
+* '''+3''' Multishot on last shot in magazine.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Plentiful Mayhem''' [[File:MultishotCostsAmmoTakenFromPoolAdditionalDamage(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+31'''.
+* Multishot consumes ammo directly from Capacity and increases Damage by '''+60%'''.
+| style="text-align:center" | -
+|
+* Damage bonus from multishot consuming ammo is multiplicative to base damage bonuses like {{M|Serration}}.
+* Affects both modes. In the case of Incarnon Form, it pools directly from its magazine.
+** Damage bonus from multishot consuming ammo on applies to projectiles generated by multishot.
+** In the Incarnon form, instead of increasing the damage of additional projectiles created by multishot, all multishot bonuses are increased by 60%.
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance''' [[File:IncarnonProjectileSpeed(xWhite).png|64px|center]]
+| 
+* '''+50%''' Projectile Speed
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Renewed Horror''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+* On Reload from Empty: Lingering damage field duration doubles on first shot.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize(xWhite).png|64px|center]]
+| 
+* Increase Base Magazine Capacity by '''+9'''.
+| style="text-align:center" | -
+|
+* Does not apply to Incarnon Form's Magazine.
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Activate Incarnon Form '''15''' times
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Commodore's Fortune''' [[File:HighCrit(xWhite).png|64px|center]]
+|
+* Increase Base Critical Chance by '''+20%'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+* Increase Base Critical Chance by '''+15%'''.
+* Increase Base Status Chance by '''+15%'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Elemental Balance''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+* Increase Base Status Chance by '''+34%'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37}}
+*Fixed Torid Incarnon’s poison cloud charging its Transmutation gauge while its Incarnon Form is active if it is modded for Blast.
+
+{{ver|35.5}}
+*Fixed multiple Primary Incarnon HUD buffs (Torid) using a generic icon instead of their own.
+
+{{ver|33.6}}
+*Fixed Torid’s Renewed Horror perk not doubling duration on the damage field duration on first shot as intended.
+
+{{ver|33.5}}
+*Fixed the Torid gaining Incarnon charges by shooting at dead enemies.
+
+{{ver|33.0.13}}
+*Fixed Incarnon Genesis Torid gaining charges while in Incarnon form by shooting enemies with Saryn’s Toxic Lash. 
+**''It is intended that charges cannot be gained while already in Incarnon form.''
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+[[Category:Chaining Weapons]]
+[[Category:Chaining Projectiles]]

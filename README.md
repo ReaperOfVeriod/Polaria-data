@@ -7,7 +7,8 @@ This repository owns versioned source snapshots and reproducible, app-ready Pola
 ```text
 snapshots/<snapshot-id>/
   raw/                 DE Public Export, enemy modules and Wiki weapon sources
-  generated/           normalized catalogs and provenance manifest
+                       plus the Wiki Maximization ability module
+  generated/           normalized catalogs, ability formulas, coverage, provenance
   overrides/           reviewed curation for gaps in upstream export
 artifacts/<release-id>/
   polaria-data.sqlite3 searchable/indexed game data
@@ -17,15 +18,16 @@ scripts/               intake, build, validation, release packaging
 .github/workflows/     development intake and release workflow
 ```
 
-Raw snapshots are immutable once reviewed. A new intake writes a new timestamped snapshot directory; it never replaces the pinned one. Generated outputs are deterministic except for source retrieval times, recorded separately from content hashes. The game artifact uses schema v2/indexer v5: typed domain tables, source provenance, and a compact FTS5 projection. User-owned records belong in the separate writable schema in [`schemas/user-data-v1.sql`](schemas/user-data-v1.sql).
+Raw snapshots are immutable once reviewed. A new intake writes a new timestamped snapshot directory; it never replaces the pinned one. Generated outputs are deterministic except for source retrieval times, recorded separately from content hashes. The published `v0.2.0` game artifact uses schema v2/indexer v5. Development snapshots now build schema v3, adding revision-pinned, ability-specific Wiki scaling definitions while retaining source provenance and the compact FTS5 projection. User-owned records belong in the separate writable schema in [`schemas/user-data-v1.sql`](schemas/user-data-v1.sql).
 
 The first v2 release is published privately as `v0.2.0` from the reviewed `current` snapshot. Its database and manifest hashes are recorded in [`data.lock.json`](data.lock.json). Polaria pins and verifies this release, reads the v2 artifact read-only, and bundles it for Tauri builds; user-owned records stay in a separate writable database. Do not treat a mutable branch artifact as a shipped release.
 
 ## Local use
 
-Python 3.11+ and the Polaria Rust toolchain/dependencies are required. Run from this repository:
+Python 3.11+ and the Polaria Rust toolchain/dependencies are required. Install the Lua sandbox dependency before intake; build and validation need no additional Python package. Run from this repository:
 
 ```sh
+python3 -m pip install -r scripts/requirements-data-intake.txt
 python3 scripts/intake.py --snapshot snapshots/$(date -u +%Y%m%dT%H%M%SZ)
 python3 scripts/build.py --snapshot snapshots/current --output artifacts/local
 python3 scripts/validate.py artifacts/local
@@ -33,7 +35,7 @@ python3 scripts/validate.py artifacts/local
 
 Intake requires network access. Build and validation use only checked-in snapshots and the Polaria engine source at `../warframe-damage-lab` by default; override with `POLARIA_SOURCE_ROOT=/path/to/Polaria`. A pinned artifact can therefore be used offline after checkout/download. To build this imported baseline snapshot, first copy it to `snapshots/current` (already populated in the initial local repository).
 
-The engine owns normalization and compatibility indexing. `scripts/build.py` runs its current indexer over a temporary copy of the engine source, then migrates the result into the typed schema in [`schemas/game-data-v2.sql`](schemas/game-data-v2.sql). It never contacts upstream. The adapter preserves normalized JSON payloads for existing engine consumers and builds search text from selected fields rather than flattening every payload string. `scripts/intake.py` currently uses the Polaria CLI for DE and enemy intake and carries forward the reviewed Wiki weapon snapshot. Add revision-pinned Wiki asset retrieval and merge curated overrides before treating an intake candidate as complete; the initial script is intentionally not presented as a fully coherent all-source fetcher.
+The engine owns normalization and compatibility indexing. `scripts/build.py` runs its current indexer over a temporary copy of the engine source, then migrates the result into the typed schema in [`schemas/game-data-v3.sql`](schemas/game-data-v3.sql). It never contacts upstream. The adapter preserves normalized JSON payloads for existing engine consumers and builds search text from selected fields rather than flattening every payload string. `scripts/intake.py` fetches the Wiki's `Module:Maximization/data` through `Special:Export`, stores the immutable XML export and revision metadata, then safely normalizes its Lua table into ability inputs and output formulas. The resulting `ability_scalings` rows retain the source revision and raw definitions; [`snapshots/20261203T120000Z/generated/ability-scaling-coverage.json`](snapshots/20261203T120000Z/generated/ability-scaling-coverage.json) records the current ability-only coverage and explicit missing lists.
 
 ## CI intake and release
 

@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from common import ROOT, POLARIA, sha256, write_json
 from scope_filter import filter_catalog
+from ability_scaling import import_ability_scaling
 
 p=argparse.ArgumentParser(description='Fetch and normalize a new Polaria source snapshot')
 p.add_argument('--snapshot',required=True,help='new snapshot directory, e.g. snapshots/20261203T120000Z')
@@ -28,6 +29,8 @@ with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
     shutil.copytree(data/'weapon-wiki',raw/'weapon-wiki')
     shutil.copytree(data/'normalized',dest/'generated')
     filter_catalog(dest/'generated')
+    scaling=import_ability_scaling(raw,dest/'generated',dest/'generated'/'catalog.json')
+    print('Wiki ability scaling coverage:',scaling['coverage'])
     retrieved=datetime.now(timezone.utc).isoformat()
     (dest/'overrides').mkdir()
     write_json(dest/'snapshot.json',{'snapshotId':dest.name,'retrievedAt':retrieved,'intakeImplementation':'polaria-data/scripts/intake.py','inputsSha256':{str(f.relative_to(dest)):sha256(f) for f in sorted(dest.rglob('*')) if f.is_file()}})

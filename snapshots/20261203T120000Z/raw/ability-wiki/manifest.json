@@ -1,0 +1,18 @@
+{
+  "files": {
+    "Module_Maximization_data.xml": {
+      "bytes": 239964,
+      "file": "Module_Maximization_data.xml",
+      "revisionId": "2825963",
+      "sha256": "9c3da7208d2f8e3f9b55faaa23288cf49a7fa9a52fe6356fdb0951cafc851efa",
+      "url": "https://wiki.warframe.com/w/Special:Export/Module:Maximization/data"
+    }
+  },
+  "page": "Module:Maximization/data",
+  "retrievedAt": "2026-12-03T06:11:27.221709+00:00",
+  "revisionId": "2825963",
+  "revisionTimestamp": "2026-11-28T14:45:08Z",
+  "source": "WARFRAME Wiki",
+  "sourceId": "warframe_ability_wiki",
+  "url": "https://wiki.warframe.com/w/Module:Maximization/data"
+}
