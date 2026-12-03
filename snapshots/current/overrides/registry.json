@@ -27,6 +27,32 @@
       "evidence": "https://wiki.warframe.com/w/Venari; https://wiki.warframe.com/w/Venari/Prime"
     }
   },
+  "modularCompanions": {
+    "Vulpaphyla": {
+      "subspecies": ["Crescent", "Panzer", "Sly"],
+      "mutagens": [
+        { "name": "Adra", "resistances": ["Heat", "Puncture"], "resistancePercent": 50 },
+        { "name": "Elsa", "resistances": ["Electricity", "Slash"], "resistancePercent": 50 },
+        { "name": "Zarim", "resistances": ["Cold", "Impact"], "resistancePercent": 50 },
+        { "name": "Phijar", "resistances": ["Toxin", "Slash"], "resistancePercent": 50 }
+      ],
+      "antigens": [
+        { "name": "Desus", "polarity": "Vazarin" },
+        { "name": "Virox", "polarity": "Madurai" },
+        { "name": "Plagen", "polarity": "Naramon" },
+        { "name": "Poxi", "polarity": "Penjaga" }
+      ],
+      "breeding": {
+        "maxMutagenTraits": 4,
+        "maxAntigenTraits": 4,
+        "label": "4x4",
+        "duplicateResistanceCapPercent": 75,
+        "gildingAddsPolarity": true
+      },
+      "evidence": "https://wiki.warframe.com/w/Vulpaphyla; https://wiki.warframe.com/w/Mutagen; https://wiki.warframe.com/w/Update_36",
+      "notes": "Mutagen and Antigen traits are inherited by imprint breeding. A 4x4 has all four Vulpaphyla Mutagens and all four Antigens; Slash resistance is capped at 75% when both Slash traits are present."
+    }
+  },
   "exaltedWeaponTypes": ["exalted_melee", "exalted_primary", "exalted_secondary", "pseudo_exalted_companion"],
   "curationStatus": "initial inventory only; reviewer must verify every equipment mapping, weapon type, mod compatibility, and base stat before promotion"
 }
