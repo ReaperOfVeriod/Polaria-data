@@ -6,6 +6,7 @@ import sqlite3
 from pathlib import Path
 from common import ROOT, POLARIA, assemble_engine_root, engine, sha256, write_json
 from scope_filter import filter_catalog, filter_index_inputs
+from migrate_schema import build_v2
 
 p=argparse.ArgumentParser(); p.add_argument('--snapshot',default='snapshots/current'); p.add_argument('--output',default='artifacts/local'); a=p.parse_args()
 snapshot=(ROOT/a.snapshot).resolve(); out=(ROOT/a.output).resolve()
@@ -23,17 +24,18 @@ with tempfile.TemporaryDirectory(prefix='polaria-data-build-') as td:
     shutil.copytree(temp/'normalized', root/'data/normalized')
     excluded=filter_index_inputs(root/'data')
     print(f"scope filter excluded indexed export records: {excluded}")
-    db=temp/'polaria-data.sqlite3'
-    engine(['db-index',str(db)],engine_root)
+    compatibility_db=temp/'compatibility-index.sqlite3'
+    engine(['db-index',str(compatibility_db)],engine_root)
     # Checkpoint WAL and close the handle before copying; Tauri ships one file.
-    conn=sqlite3.connect(db); conn.execute('PRAGMA wal_checkpoint(TRUNCATE)'); conn.close()
+    conn=sqlite3.connect(compatibility_db); conn.execute('PRAGMA wal_checkpoint(TRUNCATE)'); conn.close()
+    db=temp/'polaria-data.sqlite3'
+    database_counts=build_v2(compatibility_db,db,snapshot.name)
     if out.exists(): shutil.rmtree(out)
     out.mkdir(parents=True)
     shutil.copy2(db,out/'polaria-data.sqlite3')
-    shutil.copytree(temp/'normalized',out/'normalized')
     input_files=[]
     for path in sorted(snapshot.rglob('*')):
         if path.is_file(): input_files.append({'path':str(path.relative_to(snapshot)),'bytes':path.stat().st_size,'sha256':sha256(path)})
-    manifest={'artifactVersion':'0.1.0','snapshotId':snapshot.name,'inputFiles':input_files,'scopeFilters':{'rule':'polaria-content-scope-v2','excludedFromIndex':excluded},'database':{'file':'polaria-data.sqlite3','bytes':(out/'polaria-data.sqlite3').stat().st_size,'sha256':sha256(out/'polaria-data.sqlite3')},'normalizedManifestSha256':sha256(out/'normalized/manifest.json'),'engineSource':'Polaria rust-engine/src/database.rs','engineSchemaVersion':1,'indexerVersion':'4'}
+    manifest={'artifactVersion':'0.2.0','snapshotId':snapshot.name,'inputFiles':input_files,'scopeFilters':{'rule':'polaria-content-scope-v2','excludedFromIndex':excluded},'databaseCounts':database_counts,'database':{'file':'polaria-data.sqlite3','bytes':(out/'polaria-data.sqlite3').stat().st_size,'sha256':sha256(out/'polaria-data.sqlite3')},'normalizedManifestSha256':sha256(temp/'normalized/manifest.json'),'engineSource':'Polaria rust-engine/src/database.rs plus polaria-data schema adapter','engineSchemaVersion':2,'indexerVersion':'5'}
     write_json(out/'manifest.json',manifest)
 print(out)

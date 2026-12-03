@@ -1,35 +1,51 @@
-import argparse, hashlib, json, sqlite3, sys
+import argparse, hashlib, json, sqlite3
 from pathlib import Path
 from common import sha256
 
 p=argparse.ArgumentParser(); p.add_argument('artifact',nargs='?',default='artifacts/local'); a=p.parse_args(); root=Path(a.artifact)
 manifest=json.loads((root/'manifest.json').read_text()); db=root/manifest['database']['file']
 assert sha256(db)==manifest['database']['sha256'], 'database hash mismatch'
-conn=sqlite3.connect(f'file:{db.resolve()}?mode=ro',uri=True)
-tables={r[0] for r in conn.execute("select name from sqlite_master where type='table'")}
-required={'app_meta','sources','entities','entity_search','saved_builds','reference_scenarios','damage_observations'}
-assert required <= tables, f'missing tables: {required-tables}'
-counts={category:conn.execute('select count(*) from entities where category=?',(category,)).fetchone()[0] for category in ('weapon','mod','warframe','companion','enemy')}
-assert all(counts[k]>0 for k in counts), counts
-assert conn.execute('pragma foreign_key_check').fetchall()==[], 'foreign key violations'
-names={r[0].lower() for r in conn.execute("select name from entities where category='companion'")}
-assert {'venari','venari prime'} <= names, 'Venari entries missing'
-assert not any('necramech' in n for n in (r[0].lower() for r in conn.execute("select name from entities where category='warframe'"))), 'Necramech leaked into Warframe registry'
-assert conn.execute("select count(*) from entities where category='mod' and (lower(name) like '%necramech%' or lower(payload_json) like '%necramech%')").fetchone()[0] == 0, 'Necramech-compatible mods leaked into indexed scope'
-assert conn.execute("select count(*) from entities where category='weapon' and lower(name) in ('arquebex','ironbride')").fetchone()[0] == 0, 'Necramech weapons leaked into indexed scope'
-assert conn.execute("select count(*) from entities where category='relic'").fetchone()[0] == 0, 'relics leaked into indexed scope'
-assert conn.execute("select count(*) from entities where category='arcane'").fetchone()[0] > 0, 'Arcane records were removed with relics'
-excluded_categories=('ability_shared','avionics','focus_upgrade','mod_set','railjack_weapon','region','warframe_export')
-excluded_counts={category:conn.execute('select count(*) from entities where category=?',(category,)).fetchone()[0] for category in excluded_categories}
-assert all(value == 0 for value in excluded_counts.values()), f'excluded data categories remain indexed: {excluded_counts}'
-assert conn.execute("select count(*) from entities where category='ability'").fetchone()[0] > 0, 'normalized Warframe ability search was removed'
-enemy_names={r[0].lower() for r in conn.execute("select name from entities where category='enemy'")}
-assert 'rogue voidrig' in enemy_names, 'Necramech enemy target was incorrectly removed'
-assert int(conn.execute('pragma user_version').fetchone()[0])==1
-overrides=json.loads((root.parent.parent/'snapshots/current/overrides/registry.json').read_text())
+conn=sqlite3.connect(db)
+conn.execute('PRAGMA foreign_keys=ON')
+tables={r[0] for r in conn.execute("select name from sqlite_master where type in ('table','view')")}
+required={'game_meta','source_manifests','source_files','weapons','mods','mod_compatibility','warframes','abilities','frame_abilities','enemies','companions','companion_items','arcanes','incarnon_profiles','incarnon_perks','riven_stats','search_documents','search_fts'}
+assert required <= tables, f'missing schema objects: {required-tables}'
+assert not ({'entities','entity_search','saved_builds','reference_scenarios','damage_observations'} & tables), 'legacy generic index or user tables leaked into game artifact'
+assert conn.execute('PRAGMA user_version').fetchone()[0]==2
+assert conn.execute('PRAGMA application_id').fetchone()[0]==1347378241
+assert conn.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
+assert conn.execute('PRAGMA foreign_key_check').fetchall()==[], 'foreign key violations'
+counts={
+  'weapon':conn.execute('select count(*) from weapons').fetchone()[0],
+  'mod':conn.execute('select count(*) from mods').fetchone()[0],
+  'warframe':conn.execute('select count(*) from warframes').fetchone()[0],
+  'ability':conn.execute('select count(*) from frame_abilities').fetchone()[0],
+  'enemy':conn.execute('select count(*) from enemies').fetchone()[0],
+  'companion':conn.execute('select count(*) from companions').fetchone()[0],
+  'companion_item':conn.execute('select count(*) from companion_items').fetchone()[0],
+  'arcane':conn.execute('select count(*) from arcanes').fetchone()[0],
+  'incarnon':conn.execute('select count(*) from incarnon_profiles').fetchone()[0],
+  'incarnon_perk':conn.execute('select count(*) from incarnon_perks').fetchone()[0],
+  'riven_stat':conn.execute('select count(*) from riven_stats').fetchone()[0],
+}
+assert all(value>0 for value in counts.values()), counts
+assert counts['mod']==1575, counts
+assert conn.execute("select count(*) from mod_compatibility where lower(compatibility) like '%necramech%'").fetchone()[0]==0
+assert conn.execute("select count(*) from weapons where lower(name) in ('arquebex','ironbride')").fetchone()[0]==0
+assert conn.execute("select count(*) from arcanes").fetchone()[0]==168
+assert conn.execute("select count(*) from enemies where lower(name)='rogue voidrig'").fetchone()[0]>0
+assert conn.execute("select count(*) from companions where lower(name) in ('venari','venari prime')").fetchone()[0]==2
+assert conn.execute('select count(*) from source_manifests').fetchone()[0]==4
+assert conn.execute('select count(*) from source_files').fetchone()[0]>0
+assert conn.execute('select count(*) from search_documents').fetchone()[0]==sum(counts.values())
+assert conn.execute("select count(*) from search_fts where search_fts match 'venari'").fetchone()[0]>0
+conn.execute("INSERT INTO search_fts(search_fts) VALUES('integrity-check')")
+conn.commit()
+overrides_path=root.parent.parent/'snapshots'/manifest['snapshotId']/'overrides/registry.json'
+overrides=json.loads(overrides_path.read_text())
 assert overrides['necramechPlayerEquipmentInScope'] is False
 assert overrides['necramechEnemiesInScope'] is True
-frame_names={r[0].lower() for r in conn.execute("select name from entities where category='warframe'")}
-assert all(name.lower() in frame_names for name in overrides['frameEquipment'].keys()), 'override references unknown frame'
-assert overrides['specialCompanions']['Venari']['modCompatibility'] == ['Claws']
-print(json.dumps({'valid':True,'counts':counts,'databaseSha256':sha256(db)},indent=2))
+frame_names={r[0].lower() for r in conn.execute('select name from warframes')}
+assert all(name.lower() in frame_names for name in overrides['frameEquipment'])
+assert overrides['specialCompanions']['Venari']['modCompatibility']==['Claws']
+print(json.dumps({'valid':True,'schemaVersion':2,'counts':counts,'searchDocuments':conn.execute('select count(*) from search_documents').fetchone()[0],'databaseSha256':sha256(db)},indent=2))

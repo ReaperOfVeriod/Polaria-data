@@ -17,7 +17,9 @@ scripts/               intake, build, validation, release packaging
 .github/workflows/     development intake and release workflow
 ```
 
-Raw snapshots are immutable once reviewed. A new intake writes a new timestamped snapshot directory; it never replaces the pinned one. Generated outputs are deterministic except for provenance retrieval timestamps, recorded separately from content hashes. SQLite uses the Polaria engine's current schema/indexing logic (schema v1, indexer v4). App startup opens this prebuilt artifact read-only for game data; user-created loadouts remain writable in Polaria's own app-data DB.
+Raw snapshots are immutable once reviewed. A new intake writes a new timestamped snapshot directory; it never replaces the pinned one. Generated outputs are deterministic except for source retrieval times, recorded separately from content hashes. The game artifact uses schema v2/indexer v5: typed domain tables, source provenance, and a compact FTS5 projection. User-owned records belong in the separate writable schema in [`schemas/user-data-v1.sql`](schemas/user-data-v1.sql).
+
+The v2 artifact has been built and validated locally. Polaria's current app reader still expects v1's generic tables, so its existing `data.lock.json` remains on the v1 baseline and must not be changed to claim v2 compatibility until the app-side reader migration is complete.
 
 ## Local use
 
@@ -31,7 +33,7 @@ python3 scripts/validate.py artifacts/local
 
 Intake requires network access. Build and validation use only checked-in snapshots and the Polaria engine source at `../warframe-damage-lab` by default; override with `POLARIA_SOURCE_ROOT=/path/to/Polaria`. A pinned artifact can therefore be used offline after checkout/download. To build this imported baseline snapshot, first copy it to `snapshots/current` (already populated in the initial local repository).
 
-The engine currently owns normalization and SQLite indexing. `scripts/build.py` consumes the checked-in normalized catalog and invokes only `db-index` over a temporary copy of the engine source; it never contacts upstream. `scripts/intake.py` currently uses the Polaria CLI for DE and enemy intake and carries forward the reviewed Wiki weapon snapshot. Add revision-pinned Wiki asset retrieval and merge curated overrides before treating an intake candidate as complete; the initial script is intentionally not presented as a fully coherent all-source fetcher.
+The engine owns normalization and compatibility indexing. `scripts/build.py` runs its current indexer over a temporary copy of the engine source, then migrates the result into the typed schema in [`schemas/game-data-v2.sql`](schemas/game-data-v2.sql). It never contacts upstream. The adapter preserves normalized JSON payloads for existing engine consumers and builds search text from selected fields rather than flattening every payload string. `scripts/intake.py` currently uses the Polaria CLI for DE and enemy intake and carries forward the reviewed Wiki weapon snapshot. Add revision-pinned Wiki asset retrieval and merge curated overrides before treating an intake candidate as complete; the initial script is intentionally not presented as a fully coherent all-source fetcher.
 
 ## CI intake and release
 
@@ -41,7 +43,7 @@ Never fast-forward `development` snapshots directly into a release without revie
 
 ## Promote/update the Polaria pin
 
-See [Polaria integration](polaria-integration/README.md). Pin the selected release version and SHA-256 in `data.lock.json`, download that exact immutable artifact during explicit developer setup or CI packaging, verify it, and bundle it as a Tauri resource. Normal startup does not fetch or refresh game data.
+See [Polaria integration](polaria-integration/README.md). Pin the selected release version and SHA-256 in `data.lock.json`, download that exact immutable artifact during explicit developer setup or CI packaging, verify it, and bundle it as a Tauri resource. Normal startup does not fetch or refresh game data. Polaria's reader still needs to move from schema v1's generic `entities` table to the v2 typed tables, and app startup must open the game artifact read-only plus a separate user database; this standalone repo does not modify that app checkout.
 
 ## Curation and scope
 
