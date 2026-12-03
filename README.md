@@ -12,14 +12,14 @@ snapshots/<snapshot-id>/
 artifacts/<release-id>/
   polaria-data.sqlite3 searchable/indexed game data
   manifest.json        snapshot identity, input/output hashes and counts
-polaria-integration/   app-side pin/build/startup integration patch
+polaria-integration/   app-side artifact pin/build integration notes
 scripts/               intake, build, validation, release packaging
 .github/workflows/     development intake and release workflow
 ```
 
 Raw snapshots are immutable once reviewed. A new intake writes a new timestamped snapshot directory; it never replaces the pinned one. Generated outputs are deterministic except for source retrieval times, recorded separately from content hashes. The game artifact uses schema v2/indexer v5: typed domain tables, source provenance, and a compact FTS5 projection. User-owned records belong in the separate writable schema in [`schemas/user-data-v1.sql`](schemas/user-data-v1.sql).
 
-The v2 artifact has been built and validated locally. Polaria's current app reader still expects v1's generic tables, so its existing `data.lock.json` remains on the v1 baseline and must not be changed to claim v2 compatibility until the app-side reader migration is complete.
+The v2 artifact has been built and validated locally. Polaria now reads both the v1 compatibility index and the v2 typed artifact; v2 is opened read-only, while user-owned records are stored in a separate writable database. The app's artifact lock and packaging download step are still pending, so do not treat a mutable branch artifact as a shipped release.
 
 ## Local use
 
@@ -37,13 +37,13 @@ The engine owns normalization and compatibility indexing. `scripts/build.py` run
 
 ## CI intake and release
 
-The scheduled/manual workflow runs on `development`, runs the candidate intake, builds locally, validates counts/references/special cases and uploads a review artifact. CI opens a pull request against `development` with a new immutable snapshot and generated outputs. A reviewer checks the snapshot diff and provenance before merging. A reviewed snapshot is promoted by running the Release workflow on `main` against its snapshot ID; it packages the SQLite DB and manifest and creates a versioned GitHub Release. Connect this directory to a GitHub repository and add branch protection/required review before enabling schedules. The initial workflow is a scaffold; public release publishing should remain disabled pending licensing review and completion of revision-pinned Wiki intake.
+The scheduled/manual workflow runs on `development`, runs the candidate intake, builds locally, validates counts/references/special cases and uploads a review artifact. CI opens a pull request against `development` with a new immutable snapshot and generated outputs. A reviewer checks the snapshot diff and provenance before merging. A reviewed snapshot is promoted by running the Release workflow on `main` against its snapshot ID; it packages the SQLite DB and manifest and creates a versioned GitHub Release. The repository is private; only run that workflow after review, and keep public release publishing disabled pending licensing review and completion of revision-pinned Wiki intake.
 
 Never fast-forward `development` snapshots directly into a release without review. Promotion is reversible: select the prior snapshot/release ID, rebuild it, and create a rollback release with a new version while retaining old immutable tags.
 
 ## Promote/update the Polaria pin
 
-See [Polaria integration](polaria-integration/README.md). Pin the selected release version and SHA-256 in `data.lock.json`, download that exact immutable artifact during explicit developer setup or CI packaging, verify it, and bundle it as a Tauri resource. Normal startup does not fetch or refresh game data. Polaria's reader still needs to move from schema v1's generic `entities` table to the v2 typed tables, and app startup must open the game artifact read-only plus a separate user database; this standalone repo does not modify that app checkout.
+See [Polaria integration](polaria-integration/README.md). Polaria's reader now supports v2 and opens the game artifact read-only, with user records separated into a writable database. Pin an approved release version and SHA-256 in Polaria, download that immutable artifact during explicit developer setup or CI packaging, verify it, and bundle it as a Tauri resource. Normal startup does not fetch or refresh game data. This standalone repo does not modify the Polaria app checkout.
 
 ## Curation and scope
 
