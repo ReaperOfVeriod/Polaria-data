@@ -19,7 +19,7 @@ scripts/               intake, build, validation, release packaging
 
 Raw snapshots are immutable once reviewed. A new intake writes a new timestamped snapshot directory; it never replaces the pinned one. Generated outputs are deterministic except for source retrieval times, recorded separately from content hashes. The game artifact uses schema v2/indexer v5: typed domain tables, source provenance, and a compact FTS5 projection. User-owned records belong in the separate writable schema in [`schemas/user-data-v1.sql`](schemas/user-data-v1.sql).
 
-The v2 artifact has been built and validated locally. Polaria now reads both the v1 compatibility index and the v2 typed artifact; v2 is opened read-only, while user-owned records are stored in a separate writable database. The app's artifact lock and packaging download step are still pending, so do not treat a mutable branch artifact as a shipped release.
+The first v2 release candidate is prepared as `v0.2.0` from the reviewed `current` snapshot. Its database and manifest hashes are recorded in [`data.lock.json`](data.lock.json). Polaria reads the v2 typed artifact read-only, while user-owned records are stored in a separate writable database. The app-side artifact pin and packaging download step are still pending; do not treat a mutable branch artifact as a shipped release.
 
 ## Local use
 
