@@ -32,4 +32,5 @@ def assemble_engine_root(snapshot, temp):
     return temp
 
 def engine(command, root):
-    subprocess.run(["cargo", "run", "--quiet", "--manifest-path", str(POLARIA / "rust-engine/Cargo.toml"), "--", *command], cwd=root, check=True)
+    manifest = root / "Cargo.toml"
+    subprocess.run(["cargo", "run", "--quiet", "--manifest-path", str(manifest), "--", *command], cwd=root, check=True)

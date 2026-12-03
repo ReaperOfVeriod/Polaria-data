@@ -1,0 +1,76 @@
+"""Apply Polaria's explicit content scope to generated catalogs."""
+import hashlib
+import json
+from pathlib import Path
+
+RULE_ID = "exclude-necramech-compatible-content-v1"
+
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+def filter_catalog(generated: Path) -> int:
+    catalog_path = generated / "catalog.json"
+    manifest_path = generated / "manifest.json"
+    catalog = json.loads(catalog_path.read_text())
+    mods = catalog.get("mods", [])
+    kept = [m for m in mods if "necramech" not in str(m.get("compatibility", "")).casefold()]
+    removed = len(mods) - len(kept)
+    catalog["mods"] = kept
+    weapons = catalog.get("weapons", [])
+    kept_weapons = [w for w in weapons if not is_mech_equipment(w)]
+    removed_weapons = len(weapons) - len(kept_weapons)
+    catalog["weapons"] = kept_weapons
+    catalog_bytes = (json.dumps(catalog, indent=2, ensure_ascii=False) + "\n").encode()
+    catalog_path.write_bytes(catalog_bytes)
+
+    manifest = json.loads(manifest_path.read_text())
+    counts = manifest.setdefault("counts", {})
+    counts["mods"] = len(kept)
+    counts["weapons"] = len(kept_weapons)
+    counts["modNamesWithDuplicates"] = len({
+        m.get("lookupName", "") for m in kept
+        if sum(1 for other in kept if other.get("lookupName") == m.get("lookupName")) > 1
+    })
+    manifest["normalizedCatalog"] = {
+        "file": "catalog.json", "bytes": len(catalog_bytes), "sha256": sha256_bytes(catalog_bytes)
+    }
+    prior = manifest.get("scopeFilter", {})
+    manifest["scopeFilter"] = {
+        "id": RULE_ID,
+        "removedNecramechCompatibleMods": prior.get("removedNecramechCompatibleMods", 0) + removed,
+        "removedNecramechWeapons": prior.get("removedNecramechWeapons", 0) + removed_weapons,
+    }
+    manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
+    return removed
+
+def is_mech_equipment(entry: dict) -> bool:
+    identity = " ".join(str(entry.get(k, "")) for k in ("name", "uniqueName", "productCategory")).casefold()
+    return any(term in identity for term in ("necramech", "nechrotech", "entrati mech", "arquebex", "ironbride"))
+
+def filter_index_inputs(data_root: Path) -> dict:
+    """Filter DE-export records in the build staging tree, leaving raw snapshot untouched."""
+    public = data_root / "public-export"
+    counts = {}
+    for filename, keys in [
+        ("ExportWarframes_en.json", ("ExportWarframes", "ExportAbilities")),
+        ("ExportWeapons_en.json", ("ExportWeapons", "ExportRailjackWeapons")),
+        ("ExportSentinels_en.json", ("ExportSentinels",)),
+    ]:
+        path = public / filename
+        if not path.exists():
+            continue
+        value = json.loads(path.read_text())
+        for key in keys:
+            entries = value.get(key)
+            if not isinstance(entries, list):
+                continue
+            if key == "ExportWeapons":
+                kept = [entry for entry in entries if not is_mech_equipment(entry)]
+            elif key in ("ExportWarframes", "ExportAbilities"):
+                kept = [entry for entry in entries if not any(term in json.dumps(entry).casefold() for term in ("necramech", "nechrotech", "entrati mech", "voidrig", "bonewidow"))]
+            else:
+                kept = [entry for entry in entries if not is_mech_equipment(entry)]
+            counts[key] = len(entries) - len(kept)
+            value[key] = kept
+        path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
+    return counts

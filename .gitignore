@@ -1,4 +1,5 @@
 __pycache__/
 *.py[cod]
+.git.sha1-backup/
 artifacts/local/
 artifacts/ci/

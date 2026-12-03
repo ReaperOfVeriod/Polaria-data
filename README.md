@@ -45,7 +45,9 @@ See [Polaria integration](polaria-integration/README.md). Pin the selected relea
 
 ## Curation and scope
 
-Reviewed overrides should preserve the evidence URL, retrieval time, source revision/page, author/reviewer, and rationale. Include frame-to-equipment mappings, exalted and pseudo-exalted weapon types, special companions (including Venari), mod compatibility, and verified base stats when supported by evidence. Necramechs are excluded from the frame equipment registry and Polaria scope. Changes here are data only; damage formulas and UI behavior stay with the application repository.
+Reviewed overrides should preserve the evidence URL, retrieval time, source revision/page, author/reviewer, and rationale. Include frame-to-equipment mappings, exalted and pseudo-exalted weapon types, special companions (including Venari), mod compatibility, and verified base stats when supported by evidence. Necramechs are excluded as player equipment, but enemy Necramech units remain available as simulation targets. Changes here are data only; damage formulas and UI behavior stay with the application repository.
+
+The explicit scope filter removes Necramech-compatible mods, the player-side Voidrig/Bonewidow exports and abilities, and Necramech-only weapons Arquebex and Ironbride from generated catalogs and the searchable SQLite build. Necramech enemy records remain. Other Archguns such as Mausolon, Morgha, and Cortege remain as general weapons. Exact upstream files remain unchanged under `raw/`; the normalized manifest records the filter and excluded counts so the app-facing selection can be rebuilt and audited.
 
 ## Licensing review before public publication
 

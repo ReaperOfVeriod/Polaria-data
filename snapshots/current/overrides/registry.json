@@ -1,6 +1,16 @@
 {
   "schemaVersion": 1,
-  "necramechsInScope": false,
+  "necramechPlayerEquipmentInScope": false,
+  "necramechEnemiesInScope": true,
+  "scopeExclusions": [
+    {
+      "rule": "exclude-necramech-compatible-content-v1",
+      "appliesTo": "generated player-equipment catalogs and searchable SQLite index",
+      "match": "exclude Necramech-compatible mods and player-side export records or abilities identifying Necramechs (case-insensitive); keep enemy records for simulation targets",
+      "rawSourcesRetained": true,
+      "reason": "Necramechs are excluded as player equipment; Necramech enemy units remain as simulation targets. Raw upstream snapshots remain available for provenance and reproducible filtering."
+    }
+  ],
   "frameEquipment": {
     "Excalibur": [
       { "name": "Exalted Blade", "weaponType": "exalted_melee", "uniqueName": "/Lotus/Powersuits/Excalibur/ExaltedBladeWeapon", "evidence": "Public Export frame ability entry and exported weapon record; verify exact path against snapshot before promotion" }

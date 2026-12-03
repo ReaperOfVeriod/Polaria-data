@@ -3,20 +3,20 @@
     "companions": 33,
     "enemies": 986,
     "modNamesWithDuplicates": 134,
-    "mods": 1603,
+    "mods": 1575,
     "warframes": 117,
     "weaponNamesWithDuplicates": 10,
-    "weapons": 841
+    "weapons": 839
   },
   "enemyWikiManifestSha256": "699beeb43704d0216d0839a5593bda40dbce54a193feb2ac455851e3d0bad4fb",
   "normalizedCatalog": {
-    "bytes": 2950094,
     "file": "catalog.json",
-    "sha256": "08cf4c624ea927e52fdabbb8629f08d0e75bcda0f2eea0ebae4db5b092181c00"
+    "bytes": 2920052,
+    "sha256": "509ef061be5d1ae5e12aa3034ba0e2f2c507e8ddea88debe6dc6a50411348224"
   },
   "normalizedEnemyCatalog": {
-    "bytes": 431471,
     "file": "enemies.json",
+    "bytes": 431471,
     "sha256": "c24324c0e70ebcbde43357dea30cf7076ca706dde79a3bc033dc6777ac3944e8"
   },
   "schemaVersion": 1,
@@ -26,5 +26,10 @@
     "Weapons_melee.lua": "633f674dc86fb9d511b5760bd9f20721ac8ed97d478aa7f9b9c9ca52326e0edf",
     "Weapons_primary.lua": "4df3199cc9233c20f93c13944126e3ebd47e805bd196e31f05a6495df216e21c",
     "Weapons_secondary.lua": "ae871e3a6f3279551f8cc5cb4f3c20d93e619d7c8f1d18e306b18c50bc2c0e41"
+  },
+  "scopeFilter": {
+    "id": "exclude-necramech-compatible-content-v1",
+    "removedNecramechCompatibleMods": 28,
+    "removedNecramechWeapons": 2
   }
 }

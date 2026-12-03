@@ -5,6 +5,7 @@ import tempfile
 import sqlite3
 from pathlib import Path
 from common import ROOT, POLARIA, assemble_engine_root, engine, sha256, write_json
+from scope_filter import filter_catalog, filter_index_inputs
 
 p=argparse.ArgumentParser(); p.add_argument('--snapshot',default='snapshots/current'); p.add_argument('--output',default='artifacts/local'); a=p.parse_args()
 snapshot=(ROOT/a.snapshot).resolve(); out=(ROOT/a.output).resolve()
@@ -16,6 +17,11 @@ with tempfile.TemporaryDirectory(prefix='polaria-data-build-') as td:
     # current Polaria CLI's normalize-cached also refreshes timestamps and
     # has no versioned curation merge contract yet.
     shutil.copytree(snapshot/'generated', temp/'normalized')
+    removed=filter_catalog(temp/'normalized')
+    print(f"scope filter excluded {removed} Necramech-compatible mods")
+    shutil.rmtree(root/'data/normalized')
+    shutil.copytree(temp/'normalized', root/'data/normalized')
+    print(f"scope filter excluded indexed export records: {filter_index_inputs(root/'data')}")
     db=temp/'polaria-data.sqlite3'
     engine(['db-index',str(db)],engine_root)
     # Checkpoint WAL and close the handle before copying; Tauri ships one file.

@@ -4,8 +4,8 @@
   "snapshot": "current",
   "release": "v0.1.0-baseline",
   "artifact": "polaria-data.sqlite3",
-  "sha256": "768f1aff90391c75b6f072ef8712fb1b08bc7ce910e5aae2cd02b8e60634cfff",
-  "manifestSha256": "3391f607361b369dcc743df0fc8b7fed4da10c6ed3af868e44ac9fa175623491",
+  "sha256": "71fdd926a8346bea3a95edec795b80915634e15d25b7b57f6fc0481fec1b5183",
+  "manifestSha256": "fc2dc5deae112ab95e7f58a1a791ebf687c3aadb5ab172a791c6e758010219d1",
   "engineSchemaVersion": 1,
   "indexerVersion": "4"
 }
