@@ -19,6 +19,10 @@ assert conn.execute("select count(*) from entities where category='mod' and (low
 assert conn.execute("select count(*) from entities where category='weapon' and lower(name) in ('arquebex','ironbride')").fetchone()[0] == 0, 'Necramech weapons leaked into indexed scope'
 assert conn.execute("select count(*) from entities where category='relic'").fetchone()[0] == 0, 'relics leaked into indexed scope'
 assert conn.execute("select count(*) from entities where category='arcane'").fetchone()[0] > 0, 'Arcane records were removed with relics'
+excluded_categories=('ability_shared','avionics','focus_upgrade','mod_set','railjack_weapon','region','warframe_export')
+excluded_counts={category:conn.execute('select count(*) from entities where category=?',(category,)).fetchone()[0] for category in excluded_categories}
+assert all(value == 0 for value in excluded_counts.values()), f'excluded data categories remain indexed: {excluded_counts}'
+assert conn.execute("select count(*) from entities where category='ability'").fetchone()[0] > 0, 'normalized Warframe ability search was removed'
 enemy_names={r[0].lower() for r in conn.execute("select name from entities where category='enemy'")}
 assert 'rogue voidrig' in enemy_names, 'Necramech enemy target was incorrectly removed'
 assert int(conn.execute('pragma user_version').fetchone()[0])==1

@@ -51,10 +51,19 @@ def filter_index_inputs(data_root: Path) -> dict:
     """Filter DE-export records in the build staging tree, leaving raw snapshot untouched."""
     public = data_root / "public-export"
     counts = {}
+    empty_keys = {
+        "ExportWarframes": "warframe_export",
+        "ExportAbilities": "ability_shared",
+        "ExportRailjackWeapons": "railjack_weapon",
+        "ExportFocusUpgrades": "focus_upgrade",
+        "ExportModSet": "mod_set",
+        "ExportAvionics": "avionics",
+    }
     for filename, keys in [
         ("ExportWarframes_en.json", ("ExportWarframes", "ExportAbilities")),
         ("ExportWeapons_en.json", ("ExportWeapons", "ExportRailjackWeapons")),
         ("ExportSentinels_en.json", ("ExportSentinels",)),
+        ("ExportUpgrades_en.json", ("ExportUpgrades", "ExportFocusUpgrades", "ExportModSet", "ExportAvionics")),
     ]:
         path = public / filename
         if not path.exists():
@@ -64,7 +73,9 @@ def filter_index_inputs(data_root: Path) -> dict:
             entries = value.get(key)
             if not isinstance(entries, list):
                 continue
-            if key == "ExportWeapons":
+            if key in empty_keys:
+                kept = []
+            elif key == "ExportWeapons":
                 kept = [entry for entry in entries if not is_mech_equipment(entry)]
             elif key in ("ExportWarframes", "ExportAbilities"):
                 kept = [entry for entry in entries if not any(term in json.dumps(entry).casefold() for term in ("necramech", "nechrotech", "entrati mech", "voidrig", "bonewidow"))]
@@ -73,6 +84,13 @@ def filter_index_inputs(data_root: Path) -> dict:
             counts[key] = len(entries) - len(kept)
             value[key] = kept
         path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
+    region_path = public / "ExportRegions_en.json"
+    if region_path.exists():
+        value = json.loads(region_path.read_text())
+        records = value.get("ExportRegions", [])
+        counts["ExportRegions"] = len(records)
+        value["ExportRegions"] = []
+        region_path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n")
     relic_path = public / "ExportRelicArcane_en.json"
     if relic_path.exists():
         value = json.loads(relic_path.read_text())

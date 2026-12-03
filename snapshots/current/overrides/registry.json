@@ -6,7 +6,7 @@
     {
       "rule": "polaria-content-scope-v2",
       "appliesTo": "generated player-equipment catalogs and searchable SQLite index",
-      "match": "exclude unused relic records; exclude Necramech-compatible mods and player-side export records or abilities identifying Necramechs (case-insensitive); keep enemy records and Arcanes",
+      "match": "exclude relics, Railjack weapons/avionics, mod sets, regions, duplicate raw Warframe exports, shared ability exports, Necramech-compatible mods and player-side Necramech equipment; keep normalized Warframe abilities, Arcanes and Necramech enemy records",
       "rawSourcesRetained": true,
       "reason": "Necramechs are excluded as player equipment; Necramech enemy units remain as simulation targets. Raw upstream snapshots remain available for provenance and reproducible filtering."
     }
