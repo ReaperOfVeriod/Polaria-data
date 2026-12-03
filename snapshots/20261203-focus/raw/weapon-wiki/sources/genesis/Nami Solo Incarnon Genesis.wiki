@@ -1,0 +1,140 @@
+{{ResourceInfobox}}
+'''Nami Solo Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Nami Solo}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Nami Solo Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Nami Solo with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Nami Solo Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Dracroot}}, and 150 {{Resource|Aggristone|Aggristones}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by building [[Melee Combo]] to 6x, then using a [[Heavy Attack]]. Once activated, the Incarnon form lasts for '''180''' seconds.
+**Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, Incarnon Form is removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Nami Solo}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:ExtremeRange(xWhite).png|64px|center]]
+| 
+*Reach '''6x''' Combo and then [[Melee#Heavy Attack|Heavy Attack]] to activate Incarnon Form.
+*Greatly increase Range
+**'''+3''' Range
+**'''+100%''' Melee Damage
+**'''+20%''' Sprint Speed
+**'''+20%''' to Parkour Velocity
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Brigand's Frenzy''' [[File:IncarnonAttackSpeed(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+80'''.
+*On Equip: '''+30%''' Attack Speed for '''4s'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Master's Flourish''' [[File:OnFinisherHealthRegen(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+80'''.
+*On Finisher Kill: '''+40''' Health per second for '''10s'''.
+| style="text-align:center" | -
+|
+* Will trigger on Mercy kills even while using an Exalted Melee such as {{A|Exalted Blade}}.
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Activate this weapon's Incarnon form '''6''' times in a mission
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Lone Blade''' [[File:MoreRange(xWhite).png|64px|center]]
+| 
+*With Melee Weapon Equipped: Increase Base Follow Through by '''+60%'''
+| style="text-align:center" | -
+|
+*Follow Through bonus requires manually equipping the melee, either by holding the weapon swap key (default {{Keybind|F}}) or going into a mission with only the melee weapon equipped.
+*Follow Through bonus does <u>not</u> affect quickswap melee attacks. 
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swift Break''' [[File:IncarnonWindUp(xWhite).png|64px|center]]
+| 
+*'''+50%''' Heavy Attack Windup Speed
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Resolute Force''' [[File:IncarnonComboTimer(xWhite).png|64px|center]]
+| 
+*'''+6s''' Combo Duration
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Perform '''40''' Finisher Attacks with Melee Weapon equipped
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Absolute Valor''' [[File:HighCrit(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+21%'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Versatile Creed''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+14%'''.
+*Increase Base Status Chance by '''+14%'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Absolute Dominion''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+*Increase Base Status Chance by '''+30%'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+==Notes==
+*Evolution IV's unlock challenge requires manually equipping the melee, either by holding the weapon swap key (default {{Keybind|F}}) or going into a mission with only the melee weapon equipped.
+
+==Tips==
+*Using {{WF|Titania}}'s {{A|Razorwing}} deactivates the incarnon form of melee weapons, helping you unlock Evolution III quicker.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|41.1}}
+*Fixed alternative Holster Styles for the following Incarnons missing offsets: 
+**Nami Solo Incarnon
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|36}}
+*The Nami Solo Incarnon’s Evolution II Perk ‘Master’s Flourish’ has had its text corrected. The effect has not changed, but the text did not match the effect this perk was providing.
+**The text has been changed from “On Finisher:+20% Health per second for 10s.” to  “On Finisher: +40 Health per second for 10s."
+
+{{ver|33.5}}
+*Fixed Melee Incarnon weapons (original and Genesis) missing their Incarnon Form stats in the Arsenal.
+*Fixed Nami Solo’s “Master's Flourish”  Incarnon Evolution II perk constantly regenerating Health instead of “On Finisher” as intended.
+
+{{ver|33.0.5}}
+*Fixed Melee Incarnon Weapons using the incorrect HUD indicator to state that Incarnon Mode was ready. 
+
+{{ver|33.0.4}}
+*Fixed the Nami Solo’s Incarnon Form (with Incarnon Genesis equipped) VFX blocking vision with certain holster cosmetics/positions.
+*Fixed Nami Solo’s VFX being oversized and covering the Evolution screen at Cavalero.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]

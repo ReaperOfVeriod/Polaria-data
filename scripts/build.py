@@ -6,9 +6,9 @@ import sqlite3
 from pathlib import Path
 from common import ROOT, POLARIA, assemble_engine_root, engine, sha256, write_json
 from scope_filter import filter_catalog, filter_index_inputs
-from migrate_schema import build_v3
+from migrate_schema import add_focus_v4, build_v3
 
-p=argparse.ArgumentParser(); p.add_argument('--snapshot',default='snapshots/current'); p.add_argument('--output',default='artifacts/local'); p.add_argument('--artifact-version',default='0.3.0-dev'); a=p.parse_args()
+p=argparse.ArgumentParser(); p.add_argument('--snapshot',default='snapshots/20261203-focus'); p.add_argument('--output',default='artifacts/local'); p.add_argument('--artifact-version',default='0.4.0-dev'); a=p.parse_args()
 snapshot=(ROOT/a.snapshot).resolve(); out=(ROOT/a.output).resolve()
 if not (snapshot/'raw/public-export/manifest.json').exists(): raise SystemExit(f"missing snapshot: {snapshot}")
 with tempfile.TemporaryDirectory(prefix='polaria-data-build-') as td:
@@ -30,12 +30,14 @@ with tempfile.TemporaryDirectory(prefix='polaria-data-build-') as td:
     conn=sqlite3.connect(compatibility_db); conn.execute('PRAGMA wal_checkpoint(TRUNCATE)'); conn.close()
     db=temp/'polaria-data.sqlite3'
     database_counts=build_v3(compatibility_db,db,snapshot)
+    focus_counts=add_focus_v4(db, snapshot/'raw/public-export/ExportUpgrades_en.json', snapshot/'overrides/focus-mechanics.json')
+    database_counts.update(focus_counts)
     if out.exists(): shutil.rmtree(out)
     out.mkdir(parents=True)
     shutil.copy2(db,out/'polaria-data.sqlite3')
     input_files=[]
     for path in sorted(snapshot.rglob('*')):
         if path.is_file(): input_files.append({'path':str(path.relative_to(snapshot)),'bytes':path.stat().st_size,'sha256':sha256(path)})
-    manifest={'artifactVersion':a.artifact_version,'snapshotId':snapshot.name,'inputFiles':input_files,'scopeFilters':{'rule':'polaria-content-scope-v2','excludedFromIndex':excluded},'databaseCounts':database_counts,'abilityScalingCoverage':json.loads((snapshot/'generated/ability-scaling.json').read_text()).get('coverage',{}),'database':{'file':'polaria-data.sqlite3','bytes':(out/'polaria-data.sqlite3').stat().st_size,'sha256':sha256(out/'polaria-data.sqlite3')},'normalizedManifestSha256':sha256(temp/'normalized/manifest.json'),'engineSource':'Polaria rust-engine/src/database.rs plus polaria-data schema adapter','engineSchemaVersion':3,'indexerVersion':'5'}
+    manifest={'artifactVersion':a.artifact_version,'snapshotId':snapshot.name,'inputFiles':input_files,'scopeFilters':{'rule':'polaria-content-scope-v2','excludedFromIndex':excluded},'databaseCounts':database_counts,'abilityScalingCoverage':json.loads((snapshot/'generated/ability-scaling.json').read_text()).get('coverage',{}),'database':{'file':'polaria-data.sqlite3','bytes':(out/'polaria-data.sqlite3').stat().st_size,'sha256':sha256(out/'polaria-data.sqlite3')},'normalizedManifestSha256':sha256(temp/'normalized/manifest.json'),'engineSource':'Polaria rust-engine/src/database.rs plus polaria-data schema adapter','engineSchemaVersion':4,'indexerVersion':'5'}
     write_json(out/'manifest.json',manifest)
 print(out)

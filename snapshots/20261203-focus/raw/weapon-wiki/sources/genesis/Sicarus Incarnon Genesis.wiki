@@ -1,0 +1,165 @@
+{{ResourceInfobox}}
+'''Sicarus Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Sicarus}} or {{Weapon|Sicarus Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Sicarus Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Sicarus with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Sicarus Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 100 {{Resource|Nacreous Pebble}}, and 150 {{Resource|Aggristone}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+=== Overview ===
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Incarnon Form is activated by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''12''' weakpoints (or '''4''' bursts) will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+** Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+*** However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Instead of drawing ammunition from its reserves, the Sicarus's Incarnon Form uses a separate "magazine" with each charge producing '''10''' rounds to a maximum of '''120'''. Once all ammunition is expended, the Sicarus reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+{{Clr}}
+
+=== Evolutions ===
+{| class="wikitable sortable stickyHeader"
+! colspan="3" class="unsortable" |Evolution
+! class="unsortable" style="white-space: nowrap;" |{{Weapon|Sicarus}}
+! class="unsortable" style="white-space: nowrap;" |{{Weapon|Sicarus Prime|Prime}}
+! class="unsortable" |Notes
+|-
+!EVO1
+| style="white-space: nowrap; text-align:center;" |'''Incarnon Form'''[[File:IncarnonFormRicochetOnHittingEnemies(xWhite).png|center|width=64x64]]
+|
+* Bullets [[ricochet]].
+| colspan="2" style="text-align:center;" | -
+|
+* Base damage, base [[Critical Chance]], and base [[Critical Multiplier]] are increased. {{Weapon|Sicarus}} also gains increased base [[Status Chance]].
+* Shots ricochet to '''1''' nearby enemy within '''6''' meters of the main target and any subsequent targets struck by punch through.
+* Ricochets '''can''' hit weakpoints, but not reliably.
+|-
+! colspan="3" |Evolution Challenge
+! colspan="3" |Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" |EVO2
+| style="white-space: nowrap; text-align:center;" | '''Feigned Retreat'''[[File:XDamageToEnemiesAtFullHealthAndBelowHalfHealth(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+X.'''
+*'''+40%''' Damage to enemies below half Health.
+| style="text-align:center" |X = 50
+| style="text-align:center" |X = 40
+|
+* Bonus damage is additive with mods such as  {{M|Hornet Strike}} but does not take into account the Base Damage increase from this perk.
+|-
+| style="white-space: nowrap; text-align:center;" |'''King's Gambit'''[[File:BodyShotsCantCritHeadshotsIncCritChance(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+X.'''
+*'''x0''' [[Critical Chance]] on Bodyshots, '''+150%''' Critical Chance on Weakpoint Hits.
+| style="text-align:center" |X = 50
+| style="text-align:center" |X = 40
+|
+* Bodyshot modifier is multiplicative with all sources of Critical Chance, effectively making non-headshot critical hits impossible.
+** {{WF|Citrine}}'s {{A|Crystallize}} is an exception to this.
+* Weakpoint modifier is additive with mods such as {{M|Pistol Gambit}}
+|-
+! colspan="3" |Evolution Challenge
+! colspan="3" |Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" |EVO3
+| style="white-space: nowrap; text-align:center;" |'''Void's Guidance'''[[File:MoreAccuracy(xWhite).png|center|width=64x64]]
+|
+* '''+40%''' [[Accuracy|Accuracy.]]
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" |'''Rapid Reinforcement'''[[File:IncarnonReloadSpeed(xWhite).png|center|width=64x64]]
+|
+* '''+50%''' [[Reload Speed|Reload Speed.]]
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" |'''Extended Volley'''[[File:IncarnonClipSize(xWhite).png|center|width=64x64]]
+|
+* Increase Base [[Magazine Capacity]] by '''+X.'''
+| style="text-align:center" |X = 9
+| style="text-align:center" | X = 12
+| style="text-align:center" | -
+|-
+! colspan="3" |Evolution Challenge
+! colspan="3" |Get '''40''' weakpoint hits with this weapon in Incarnon form in a single mission
+|-
+! rowspan="3" |EVO4
+| style="white-space: nowrap; text-align:center;" |'''Commodore's Fortune'''[[File:HighCrit(xWhite).png|center|width=64x64]]
+|
+* Increase Base [[Critical Chance]] by '''+X%.'''
+| style="text-align:center" |X = 18
+| style="text-align:center" | X = 14
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" |'''Survivor's Edge'''[[File:XCritChanceYStatChance(xWhite).png|center|width=64x64]]
+|
+* Increase Base [[Critical Chance]] by '''X%.'''
+* Increase Base [[Status Chance]] to '''Y%.'''
+| style="text-align:center" |X = 12
+Y = 12
+| style="text-align:center" | X = 9
+Y = 9
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" |'''Wiseman's Regard'''[[File:GainStatusChanceOfCritChance(xWhite).png|center|width=64x64]]
+|
+* Increase Base [[Status Chance]] by '''30%''' of current [[Critical Chance]], up to '''40%'''
+| colspan="2" style="text-align:center" | -
+|
+* Maximum Base Status Chance increase is gained at '''134%''' Critical Chance, achievable with '''+734%''' (Sicarus) / '''+434%''' (Prime) modded Critical Chance, or '''+567%''' (Sicarus) / '''+345%''' (Prime) in Incarnon Form.
+* Incarnon Form Status Chance is displayed in the [[Arsenal]] screen as if using the normal form's Critical Chance, but will properly use its' own Critical chance while in-mission.
+* In addition to regular Critical Chance mods, it is also affected by both parts of {{M|Galvanized Crosshairs}} while aiming, {{Arcane|Secondary Outburst}}, {{Arcane|Cascadia Overcharge}}, {{Arcane|Arcane Avenger}}, {{Arcane|Secondary Enervate}}, {{WF|Yareli}}'s Passive, {{WF|Zephyr}}'s Passive, {{A|Covenant}}'s baseline Critical Chance bonus but ''not'' the 4x multiplier on headshots, and {{M|Cat's Eye}}.
+* '''Not''' affected by the '''King's Gambit''' Evolution II perk, {{Arcane|Cascadia Accuracy}}, {{A|Crystallize}}, or {{M|Shadow Haze}}.
+|}
+
+==Notes==
+The increased Base Damage from '''Feigned Retreat''' and '''King's Gambit''' is not taken into account for the damage bonus of {{M|Galvanized Shot}}.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39.1}}
+*Fixed the Incarnon forms for the Sicarus Prime not functioning as intended.
+
+{{ver|37.0.7}}
+*Fixed an incorrect HUD buff icon popping up when using the Sicarus Prime Incarnon.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.” 
+*Fixed Sicarus Prime’s Incarnon form Damage Multiplier being unintentionally high. 
+**The multiplier was stacking based on the amount of charges left in the gauge, which on an unmodded Sicarus Prime could reach up to 90x the damage it should be dealing. So we’ve fixed this unintended interaction. 
+**We still want the Sicarus Incarnon to feel impactful so we’ve made made the following buffs in light of the above fix: 
+***Base Sicarus Incarnon:
+****Increased Feigned Retreat and King’s Gambit base Damage from +35 to +50. 
+****Increased Commodore's Fortune’s base Critical Chance from +14% to +18%. 
+****Increased Survivor's Edge Base Critical Chance and Status Chance from +9% to +12%.
+***Sicarus Prime Incarnon:
+****Increased Feigned Retreat and King’s Gambit Base Damage from +35 to +40. 
+****Increased Extended Volley’s Base Magazine Capacity from +9 to +12.  
+***Base & Prime: 
+****Increased Incarnon Charges from 90 to 120. 
+****Tweaked the recoil in Incarnon Form to make it less intense. 
+*Fixed Sicarus’ Incarnon Evolution II “Feigned Retreat” Perk base damage buff (+35) not working. 
+*Fixed “Sicarus Variant” (not a real thing) being listed in the Sicarus Incarnon tooltip in the Circuit reward path UI. 
+*Fixed swapping Perks in the Incarnon Evolution UI for the Sicarus not updating correctly in the stats UI.
+
+{{ver|37}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Incarnon Pistols]]

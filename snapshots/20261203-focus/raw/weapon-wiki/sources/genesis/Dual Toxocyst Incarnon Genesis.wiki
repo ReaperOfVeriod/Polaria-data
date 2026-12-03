@@ -1,0 +1,163 @@
+{{ResourceInfobox}}
+'''Dual Toxocyst Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Dual Toxocyst}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Dual Toxocyst Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Dual Toxocyst with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Dual Toxocyst Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70{{Resource|Yao Shrub|Yao Shrubs}} and 80 {{Resource|Eevani}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+====Overview====
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Incarnon Form is activated by filling the Incarnon Transmutation gauge that appears under the reticule by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''9''' weakpoints will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Instead of drawing ammunition from its reserves, the Dual Toxocyst's Incarnon Form uses a separate "magazine" with each charge producing '''30''' rounds to a maximum of '''270'''. Once all ammunition is expended, the Dual Toxocyst reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+*When Incarnon Form ends, the normal form's magazine will be refilled with newly generated ammunition (not ammo pulled from the reserve).
+{{Clr}}
+
+=== Evolutions ===
+{| class="wikitable sortable"
+! colspan="3" |Evolution
+!{{Weapon|Dual Toxocyst}}
+!Notes
+|-
+!EVO1
+| style="white-space: nowrap; text-align:center;" |'''Incarnon Form'''[[File:IncarnonFormRicochetOnHittingEnemies(xWhite).png|center|width=64x64]]
+|
+* Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+* Gain an Auto Fire mode and [[Ricochet]].
+| colspan="1" style="text-align:center;" | -
+|
+* Incarnon Form becomes fully automatic with higher [[Critical Chance]], [[Critical Multiplier]], [[Status Chance]], [[Fire Rate]], significantly less [[Recoil]], and shots now ricochet to '''1''' nearby enemy per shot within '''5''' meters of the main target.
+** The ricochet is capable of headshotting and triggering Dual Toxocyst's Frenzy buff.
+** Additional pellets generated via [[Multishot]] can ricochet into different targets.
+** Ricochet rounds are affected by {{M|Galvanized Shot}} and the base damage values of both Evolution II perks.
+** By using [[Punch Through]] every enemy hit with the main shot along the punch through line creates ricochet rounds.
+** Enemies in a {{D|Ragdoll}} state cannot be hit by ricochet rounds so any grouping tool that isn't {{Arcane|Magus Anomaly}} or {{A|Ensnare}} will prevent ricochet shots from hitting any of the other grouped targets.
+|-
+! colspan="3" |Evolution Challenge
+! colspan="2" |Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" |EVO2
+| style="white-space: nowrap; text-align:center;" |'''Carnage Reign'''[[File:DamagePerStatusOnEnemyWithEnergyPool(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+60'''.
+*'''+33%''' Direct [[Condition Overload (Mechanic)|Damage per Status Type]] affecting the target.
+| colspan="1" style="text-align:center;" | -
+|
+* Damage per Status Type bonus has an unlisted requirement of "With Energy Max ≥ 200."
+|-
+| style="white-space: nowrap; text-align:center;" |'''Fevered Frenzy'''[[File:IncreasedFireRateOnAbilityUseStacks(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+50'''.
+*On Ability Cast: '''+5%''' Multishot. Stacks up to '''20x'''.
+| colspan="1" style="text-align:center;" | -
+|
+* The multishot bonus stacks additively with multishot mods such as {{M|Barrel Diffusion}}.
+* This effect remains active until the end of the mission.
+|-
+! colspan="3" |Evolution Challenge
+! colspan="2" |Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" |EVO3
+| style="white-space: nowrap; text-align:center;" |'''Ready Retaliation'''[[File:IncarnonReloadSpeed(xWhite).png|center|width=64x64]]
+|
+* On Reload from Empty: '''+100%''' Reload Speed.
+| colspan="1" style="text-align:center;" | -
+|
+* Currently does not work.
+|-
+| style="white-space: nowrap; text-align:center;" |'''Evolved Autoloader'''[[File:IncarnonReloadSpeed(xWhite).png|center|width=64x64]]
+|
+* '''+50%''' Magazine Reloaded/s when [[holster]]ed.
+| colspan="1" style="text-align:center;" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" |'''Marksman's Hand'''[[File:LessRecoil(xWhite).png|center|width=64x64]]
+|
+* '''-50%''' Weapon Recoil.
+| colspan="1" style="text-align:center;" | -
+|
+|-
+! colspan="3" |Evolution Challenge
+! colspan="2" |'''Get 17 consecutive headshots'''
+|-
+! rowspan="3" |EVO4
+| style="white-space: nowrap; text-align:center;" |'''Commodore's Fortune'''[[File:HighCrit(xWhite).png|center|width=64x64]]
+|
+* Increase Base Critical Chance by '''+20%'''.
+| colspan="1" style="text-align:center;" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" |'''Neurotoxin'''[[File:AdditionalViralDamageInFrenziedState(xWhite).png|center|width=64x64]]
+|
+* On Headshot: '''+70%''' {{D|Toxin}} for '''3s'''.
+| colspan="1" style="text-align:center;" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" |'''Ripper Rounds'''[[File:OnKillPunchThrough(xWhite).png|center|width=64x64]]
+|
+* On Kill: '''+3''' [[Punch Through]] for '''7s'''.
+| colspan="1" style="text-align:center;" | -
+|
+|}
+
+== Notes ==
+
+====Evolution IV====
+*''Unlock Challenge:'' Get '''17''' consecutive headshots.
+**Challenge will reset from inflicting body shots or damage dealt from [[Companion]]s. [[Status Effect]] damage does not reset the challenge.
+**Hits landed from multishot count towards this challenge.
+**Headshots landed on invulnerable targets count for the challenge, so an easy way to complete it is by going to the [[Plains of Eidolon]] at night and shooting at the [[Eidolon Teralyst]]'s very large head.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|44.0.2}}
+*Fixed the Dual Toxocyst Incarnon's Neurotoxin evolution not adding Toxin damage.
+
+{{ver|40}}
+*Fixed the following upgrades with “on ability cast” conditions triggering from Transference:  
+**Dual Toxocyst’s Fevered Frenzy Incarnon Perk
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|33.6}}
+*Updated the Incarnon Form transformation animations for the Dual Toxocyst.
+
+{{ver|33.5}}
+*Fixed headshots from the Dual Toxocyst counting as body shots due to its high Status - making it extremely difficult to complete the Evolution IV challenge (“Get 17 consecutive headshots”) as Status Effects would often reset it.
+
+{{ver|33.0.13}}
+*Changed the Dual Toxocyst Incarnon Genesis’ Evolution IV description to be accurate to the intended requirements (this was always the case, the description simply did not reflect it): 
+**Old: “Kill 0/17 enemies without reloading.”
+**New: “Get 0/17 consecutive headshots.” 
+***''Reloading never reset the challenge, so it was removed from description for inaccuracy. It does reset if you hit a body shot.''
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+[[Category:Chaining Projectiles]]
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+[[Category:Incarnon Pistols]]

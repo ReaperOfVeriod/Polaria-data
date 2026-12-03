@@ -8,10 +8,10 @@ assert sha256(db)==manifest['database']['sha256'], 'database hash mismatch'
 conn=sqlite3.connect(db)
 conn.execute('PRAGMA foreign_keys=ON')
 tables={r[0] for r in conn.execute("select name from sqlite_master where type in ('table','view')")}
-required={'game_meta','source_manifests','source_files','weapons','mods','mod_compatibility','warframes','abilities','frame_abilities','ability_scalings','enemies','companions','companion_items','arcanes','incarnon_profiles','incarnon_perks','riven_stats','search_documents','search_fts'}
+required={'game_meta','source_manifests','source_files','weapons','mods','mod_compatibility','warframes','abilities','frame_abilities','ability_scalings','enemies','companions','companion_items','arcanes','incarnon_profiles','incarnon_perks','riven_stats','focus_schools','focus_nodes','focus_artifacts','search_documents','search_fts'}
 assert required <= tables, f'missing schema objects: {required-tables}'
 assert not ({'entities','entity_search','saved_builds','reference_scenarios','damage_observations'} & tables), 'legacy generic index or user tables leaked into game artifact'
-assert conn.execute('PRAGMA user_version').fetchone()[0]==3
+assert conn.execute('PRAGMA user_version').fetchone()[0]==4
 assert conn.execute('PRAGMA application_id').fetchone()[0]==1347378241
 assert conn.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
 assert conn.execute('PRAGMA foreign_key_check').fetchall()==[], 'foreign key violations'
@@ -28,8 +28,16 @@ counts={
   'incarnon':conn.execute('select count(*) from incarnon_profiles').fetchone()[0],
   'incarnon_perk':conn.execute('select count(*) from incarnon_perks').fetchone()[0],
   'riven_stat':conn.execute('select count(*) from riven_stats').fetchone()[0],
+  'focus_school':conn.execute('select count(*) from focus_schools').fetchone()[0],
+  'focus_node':conn.execute('select count(*) from focus_nodes').fetchone()[0],
+  'focus_artifact':conn.execute('select count(*) from focus_artifacts').fetchone()[0],
 }
 assert all(value>0 for value in counts.values()), counts
+assert counts['focus_school']==5 and counts['focus_artifact']==5, counts
+assert counts['focus_node']==105, counts
+assert conn.execute("select count(*) from focus_nodes where tree_status='current'").fetchone()[0]==75, counts
+assert conn.execute("select count(*) from focus_nodes where tree_status='legacy'").fetchone()[0]==30, counts
+assert conn.execute("select count(*) from focus_nodes where mechanics_json != '{\"effectClass\":\"other_focus_upgrade\"}'").fetchone()[0]>0
 assert counts['mod']==1575, counts
 assert counts['ability_scaling']>0, counts
 assert conn.execute('select count(*) from ability_scalings s left join abilities a using(ability_id) where a.ability_id is null').fetchone()[0]==0
@@ -41,7 +49,7 @@ assert conn.execute("select count(*) from companions where lower(name) in ('vena
 assert conn.execute('select count(*) from source_manifests').fetchone()[0]==5
 assert conn.execute("select count(*) from source_files where source_id='warframe_ability_wiki'").fetchone()[0]==1
 assert conn.execute('select count(*) from source_files').fetchone()[0]>0
-assert conn.execute('select count(*) from search_documents').fetchone()[0]==sum(value for key,value in counts.items() if key!='ability_scaling')
+assert conn.execute('select count(*) from search_documents').fetchone()[0]==sum(value for key,value in counts.items() if key not in ('ability_scaling','focus_school','focus_node','focus_artifact'))
 assert conn.execute("select count(*) from search_fts where search_fts match 'venari'").fetchone()[0]>0
 conn.execute("INSERT INTO search_fts(search_fts) VALUES('integrity-check')")
 conn.commit()
@@ -52,4 +60,4 @@ assert overrides['necramechEnemiesInScope'] is True
 frame_names={r[0].lower() for r in conn.execute('select name from warframes')}
 assert all(name.lower() in frame_names for name in overrides['frameEquipment'])
 assert overrides['specialCompanions']['Venari']['modCompatibility']==['Claws']
-print(json.dumps({'valid':True,'schemaVersion':3,'counts':counts,'searchDocuments':conn.execute('select count(*) from search_documents').fetchone()[0],'databaseSha256':sha256(db)},indent=2))
+print(json.dumps({'valid':True,'schemaVersion':4,'counts':counts,'searchDocuments':conn.execute('select count(*) from search_documents').fetchone()[0],'databaseSha256':sha256(db)},indent=2))

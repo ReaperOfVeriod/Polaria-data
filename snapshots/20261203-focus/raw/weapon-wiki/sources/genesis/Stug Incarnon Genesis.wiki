@@ -1,0 +1,148 @@
+{{ResourceInfobox}}
+'''Stug Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Stug}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Stug Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Stug with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the {{PAGENAME}} requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 150 {{Resource|Aggristone|Aggristone}}, and 60 {{Resource|Tasoma Extract|Tasoma Extract}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants '''5,000''' [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by hitting enemies with direct hits and then pressing the [[Alternate Fire]] button. '''30''' direct hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+** '''1''' Incarnon charge is given on direct hit. '''1''' charge is given when a blob explodes, but only if the blob is attached to an enemy (charge is only given from the attached target, not surrounding enemies hit by the explosion). '''0''' charge is given from the embed DoT damage.
+*** Once an enemy is killed, leftover blobs stuck to them will not give charge when they explode.
+** Shooting additional blobs onto a blob that's already attached to an enemy will still grant '''1''' charge for each direct hit. However, only '''1''' ''total'' charge will be given for the final blob explosion, regardless of how many blobs are combined.
+*** Because of this, Incarnon charge can be built faster by spreading out shots rather than stacking blobs in one spot. This will allow every shot to grant '''2''' charges; '''1''' from the direct hit and '''1''' from the explosion.
+*** [[Multishot]] increases blob size rather than the number of blobs, so it does '''not''' increase the number of Incarnon charges gained per blob.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Stug's Incarnon Form uses a separate "magazine" with each charge producing '''4''' rounds to a maximum of '''120'''. Once all ammunition is expended, the Stug reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+=== Evolutions ===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Stug}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:ExplodingBouncyBallProjections(xWhite).png|64px|center]]
+|
+* Direct hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge. Unleash a chaotic maelstrom of bouncing corrosive blobs.
+| style="text-align:center" | -
+|
+* Incarnon form fires embedding {{D|Corrosive}} shots that explode after '''1.5''' seconds or reaching max stacks. The explosion releases secondary projectiles that bounce up to '''3''' times, and explode in a '''1.5''' meter radius on each bounce.
+** Incarnon form shots can stack up to '''5''' times before exploding, increasing their damage and explosion range.
+** Number of secondary projectiles scales with how stacked the initial shot was. A '''1 / 2 / 3 / 4 / 5''' stack shot will release '''2 / 2 / 3 / 4 / 5''' secondary projectiles.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Blazing Barrel''' [[File:GainMultishotOnFireResetOnReload(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+175'''.
+* On Firing: '''+5%''' Multishot. Stacks up to 10x
+| style="text-align:center" | -
+|
+*Base Damage bonus of '''+175''' is only applied once to the embed DoT and explosion, regardless of the number of stacks.
+**Base form embed DoT is increased from '''4 - 36''' to '''179 - 211''', and explosion damage is increased from '''75 - 750''' to '''250 - 925'''.
+**Incarnon form embed DoT is increased from '''50 - 200''' to '''225 - 375''', and explosion damage is increased from '''200 to 375'''.
+*Does not require the shots to hit enemies to stack.
+*Bonus is additive to other sources of multishot such as {{M|Split Chamber}}.
+*Resets after reloading, which can be bypassed by using {{M|Blood Forge}}, but not effects that reload the weapon while holstered such as {{M|Lock and Load}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Overcharge Blast''' [[File:MaxEnergyAboveXIncreaseRadialSize(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+300'''.
+* With Energy Max above 700: '''+50%''' Blast Radius
+| style="text-align:center" | -
+|
+*Base Damage bonus of '''+300''' is only applied once to the embed DoT and explosion, regardless of the number of stacks.
+**Base form embed DoT is increased from '''4 - 36''' to '''304 - 336''', and explosion damage is increased from '''75 - 750''' to '''375 - 1075'''.
+**Incarnon form embed DoT is increased from '''50 - 200''' to '''350 - 500''', and explosion damage is increased from '''200 to 500'''.
+* Blast Radius increase is '''additive''' with other sources, such as ({{M|Primed Fulmination|Primed}}) {{M|Fulmination}}.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill 100 Enemies with this weapons Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Rapid Reinforcement''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+* '''+50%''' [[Reload Speed]]
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance''' [[File:IncarnonProjectileSpeed(xWhite).png|64px|center]]
+| 
+* '''+50%''' [[Projectile Speed]].
+| style="text-align:center" | -
+|
+* Projectile speed increase does not apply to bouncing blobs, only the initial shot.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Resonant Restore''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+* On Reload From Empty: Increase Base Magazine Capacity by '''+10'''. Stacks up to '''3x'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Activate this weapons Incarnon Form 15 times in-mission
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+| 
+* Increase Base Critical Chance by '''+15%'''.
+* Increase Base Status Chance by '''+15%'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Deathtrap Trigger''' [[File:CritChanceCritDamage(xWhite).png|64px|center]]
+| 
+* Increase Base Critical Chance by '''+25%'''.
+* Increase Base Critical Damage Multiplier by '''+1.5x'''.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Elemental Dominance''' [[File:GainStatusChanceOfCritChance(xWhite).png|64px|center]]
+| 
+* Increase Base [[Status Chance]] by '''+20%'''. Effect doubles in Incarnon Form.
+| style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+==Notes==
+
+==Tips==
+
+==Known Bugs==
+<!-- *Does not proc {{D|Void}} when used with {{A|Xata's Whisper}} -->
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|44}}
+*Fixed the Stug Incarnon stacking Secondary Enervate by switching weapons before detonation.
+
+{{ver|43.0.5}}
+*Fixed explosion kills from the Stug Incarnon Forms not counting towards the "Kill 100 Enemies" challenge.
+
+{{ver|43.0.4}}
+*Fixed the Stug's Incarnon form being able to hit enemies through Limbo's Rift.
+*Fixed various issues with Stug's stats in the Upgrade Screen:
+**Critical Chance, Radial Status Chance, and Status Chance always displaying as 0%.
+**Blob Embed Damage causing Elemental Damage to appear twice for Quick Shot stats.
+
+{{ver|43}}
+*Introduced.
+}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]

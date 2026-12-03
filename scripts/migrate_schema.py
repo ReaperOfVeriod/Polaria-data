@@ -3,6 +3,7 @@ import json
 import hashlib
 import sqlite3
 from pathlib import Path
+from collections import Counter
 
 SCHEMA = Path(__file__).resolve().parents[1] / 'schemas/game-data-v3.sql'
 
@@ -100,6 +101,96 @@ def build_v3(source_db: Path, output_db: Path, snapshot: Path) -> dict:
     except Exception:
         out.rollback(); out.close(); src.close()
         raise
+
+def add_focus_v4(database: Path, public_export_path: Path, mechanics_path: Path) -> dict:
+    """Add typed Focus data without polluting the searchable mod catalog."""
+    exported = json.loads(public_export_path.read_text())
+    upgrades = exported.get('ExportFocusUpgrades', [])
+    mechanics = json.loads(mechanics_path.read_text())
+    track_to_school = {
+        'Attack': 'madurai', 'Tactic': 'naramon', 'Ward': 'unairu',
+        'Defense': 'vazarin', 'Power': 'zenurik',
+    }
+    school_defs = mechanics['schools']
+    node_meta = mechanics.get('nodes', {})
+    legacy_nodes = {unique for definition in school_defs.values() for unique in definition.get('legacyNodes', [])}
+    expected_tracks = mechanics.get('expectedSchoolNodeCounts', {})
+    actual_tracks = Counter()
+    school_counts = Counter()
+    nodes_by_unique = {}
+    for node in upgrades:
+        unique_name = node.get('uniqueName', '')
+        parts = unique_name.split('/')
+        if len(parts) < 7 or parts[1:4] != ['Lotus', 'Upgrades', 'Focus']:
+            raise ValueError(f'unrecognized Focus upgrade path: {unique_name}')
+        school_id = track_to_school.get(parts[4])
+        if not school_id:
+            raise ValueError(f'unknown Focus school path segment: {unique_name}')
+        nodes_by_unique[unique_name] = (school_id, parts[5], node)
+        school_counts[school_id] += 1
+        actual_tracks[parts[4]] += 1
+    if len(upgrades) != mechanics.get('expectedExportNodeCount') or dict(actual_tracks) != expected_tracks:
+        raise ValueError(f'Focus Public Export changed; review legacy/current node classification: {dict(actual_tracks)}')
+    if set(school_counts) != set(school_defs):
+        raise ValueError(f'Focus school coverage mismatch: {school_counts}')
+    if len(nodes_by_unique) != len(upgrades):
+        raise ValueError('duplicate Focus upgrade uniqueName in Public Export')
+    missing_legacy = legacy_nodes - set(nodes_by_unique)
+    if missing_legacy:
+        raise ValueError(f'curated legacy Focus nodes are missing from Public Export: {sorted(missing_legacy)}')
+    legacy_counts = Counter(nodes_by_unique[unique][0] for unique in legacy_nodes)
+    if any(school_counts[school] - legacy_counts[school] != 15 for school in school_counts):
+        raise ValueError(f'current Focus tree does not resolve to 15 nodes per school: {school_counts}, {legacy_counts}')
+
+    db = sqlite3.connect(database)
+    db.execute('PRAGMA foreign_keys=ON')
+    db.executescript((Path(__file__).resolve().parents[1] / 'schemas/migrations/004-focus-schools.sql').read_text())
+    artifact_model = mechanics['artifactModel']
+    for school_id, definition in school_defs.items():
+        payload = {**definition, 'artifactModel': artifact_model}
+        db.execute(
+            'INSERT INTO focus_schools VALUES(?,?,?,?,?)',
+            (school_id, definition['name'], definition['displayOrder'], 'public_export', json.dumps(payload, separators=(',', ':'), ensure_ascii=False)),
+        )
+    for unique_name in sorted(nodes_by_unique):
+        school_id, branch, node = nodes_by_unique[unique_name]
+        node_id = f'focus-node:{unique_name}'
+        tree_status = 'legacy' if unique_name in legacy_nodes else 'current'
+        rank_stats = node.get('levelStats') or []
+        node_effect = node_meta.get(unique_name, {'effectClass': 'other_focus_upgrade'})
+        payload = {**node, 'effectMetadataSource': 'wiki-curation' if unique_name in node_meta else 'public-export-only'}
+        db.execute(
+            'INSERT INTO focus_nodes VALUES(?,?,?,?,?,?,?,?,?,?)',
+            (node_id, school_id, node.get('name', 'Unknown Focus node'), unique_name, branch, tree_status, len(rank_stats), 'public_export',
+             json.dumps(payload, separators=(',', ':'), ensure_ascii=False),
+             json.dumps(node_effect, separators=(',', ':'), ensure_ascii=False)),
+        )
+    for school_id, definition in school_defs.items():
+        artifact = definition['artifact']
+        unique_name = artifact['strikeNode']
+        entry = nodes_by_unique.get(unique_name)
+        if not entry or entry[0] != school_id:
+            raise ValueError(f"Tauron artifact strike node missing or assigned to wrong school: {unique_name}")
+        payload = {**artifact, **artifact_model, 'wikiUrl': definition['wikiUrl']}
+        db.execute(
+            'INSERT INTO focus_artifacts VALUES(?,?,?,?,?,?)',
+            (f'tektolyst:{school_id}', school_id, artifact['name'], f'focus-node:{unique_name}', 'public_export',
+             json.dumps(payload, separators=(',', ':'), ensure_ascii=False)),
+        )
+    db.commit()
+    counts = {
+        'focus_schools': db.execute('SELECT count(*) FROM focus_schools').fetchone()[0],
+        'focus_nodes': db.execute('SELECT count(*) FROM focus_nodes').fetchone()[0],
+        'focus_nodes_current': db.execute("SELECT count(*) FROM focus_nodes WHERE tree_status='current'").fetchone()[0],
+        'focus_nodes_legacy': db.execute("SELECT count(*) FROM focus_nodes WHERE tree_status='legacy'").fetchone()[0],
+        'focus_artifacts': db.execute('SELECT count(*) FROM focus_artifacts').fetchone()[0],
+        'focus_nodes_with_curated_mechanics': db.execute("SELECT count(*) FROM focus_nodes WHERE mechanics_json != '{\"effectClass\":\"other_focus_upgrade\"}'").fetchone()[0],
+    }
+    fk_errors = db.execute('PRAGMA foreign_key_check').fetchall()
+    if fk_errors:
+        raise ValueError(f'Focus data foreign-key violations: {fk_errors[:5]}')
+    db.close()
+    return counts
 
 def add_source_files(db, source_id, manifest_json):
     manifest=json.loads(manifest_json)

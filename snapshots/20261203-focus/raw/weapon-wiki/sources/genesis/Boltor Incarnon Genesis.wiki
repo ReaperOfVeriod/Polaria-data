@@ -1,0 +1,156 @@
+{{ResourceInfobox}}
+''' Boltor Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Boltor}}, {{Weapon|Telos Boltor}} or {{Weapon|Boltor Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Boltor Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Boltor with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Boltor Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 60 {{Resource|Rune Marrow}}, and 60 {{Resource|Silphsela}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''20''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Boltor's Incarnon Form uses a separate "magazine" with each charge producing '''8''' rounds to a maximum of '''160'''. Once all ammunition is expended, the Boltor reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Boltor}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Telos Boltor|Telos}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Boltor Prime|Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormShrapnelMultishotIncreasedSlash(xWhite).png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Prioritize {{D|Slash}} Damage and gain Multishot.
+| style="text-align:center;" colspan="3" | -
+| 
+*Incarnon Form turns the weapon in a rapid-fire pseudo-shotgun with '''3''' base [[multishot]], increased overall damage stats, added {{D|Slash}} damage, and slightly faster [[fire rate]], but with lower [[accuracy]] resulting in a shotgun-like spread pattern.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Hunter's Mantra''' [[File:DamageAccuracyPunchThroughActiveChanAbility(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With [[Channeled Abilities|Channeled Ability]] active: [[Punch Through]] '''+4''' and '''+40%''' [[Accuracy]].
+| style="text-align:center" | X = 18
+| style="text-align:center" | X = 4
+| style="text-align:center" | X = 4
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Crimson Overture''' [[File:DamageAmmoEfficiencyOnKill(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*On Kill: '''+25%''' [[Ammo Efficiency]] for '''5s'''. Stacks up to '''3x'''.
+| style="text-align:center" | X = 12
+| style="text-align:center" | X = 0
+| style="text-align:center" | X = 0
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance''' [[File:IncarnonProjectileSpeed(xWhite).png|64px|center]]
+| 
+*'''+60%''' Projectile Speed.
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize(xWhite).png|64px|center]]
+| 
+*Increase Base Magazine Capacity by '''+20'''.
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Rapid Reinforcement''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+*'''+60%''' Reload Speed.
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''40''' enemies while sliding.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Elemental Balance''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+*Increase Base Status Chance by '''+X%'''
+| style="text-align:center" | X = 20%
+| style="text-align:center" | X = 20%
+| style="text-align:center" | X = 18%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''
+*Increase Base Status Chance by '''+Y%'''
+| style="text-align:center" | X = 8%<br>Y = 8%
+| style="text-align:center" | X = 4%<br>Y = 4%
+| style="text-align:center" | X = 10%<br>Y = 10%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Commodore's Fortune''' [[File:HighCrit(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''
+| style="text-align:center" | X = 12%
+| style="text-align:center" | X = 6%
+| style="text-align:center" | X = 14%
+| style="text-align:center" | -
+|}
+
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|44.1.3}}
+*Ammo Efficiency is now capped at 75%. 
+**For those unfamiliar with the Ammo Efficiency mechanic, this means only 1 in 4 shots will consume ammo. 
+**This applies to Ammo Efficiency increases from multiple sources — they will only increase the stat up to this cap. 
+**The Ammo Efficiency cap applies to all equipment that uses Ammo, including Necramechs and Amps.
+*Incarnon Evolution “Crimson Overture” ( Boltor)
+**<u>Was:</u> On Kill: +20% Ammo Efficiency for 5 seconds. Stacks up to 4x.
+**<u>Now:</u> On Kill: +25% Ammo Efficiency for 5 seconds. Stacks up to 3x.
+*Note: ''the increase to Base Damage is unchanged.''
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|34}}
+*Fixed triggering Galvanized Aptitude on the Telos Boltor Incarnon granting it far more direct hit damage (at times tenfold) than intended.
+
+{{ver|33.0.7}}
+*Fixed Boltor Prime’s Status Chance Incarnon Evolution IV upgrades being lower than intended (was 10% and is now 18%).
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+
+[[Category:Incarnon Geneses]]

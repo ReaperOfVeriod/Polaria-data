@@ -33,5 +33,8 @@ with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
     print('Wiki ability scaling coverage:',scaling['coverage'])
     retrieved=datetime.now(timezone.utc).isoformat()
     (dest/'overrides').mkdir()
+    focus_metadata=ROOT/'snapshots/20261203-focus/overrides/focus-mechanics.json'
+    if not focus_metadata.exists(): raise SystemExit(f'missing curated Focus metadata: {focus_metadata}')
+    shutil.copy2(focus_metadata,dest/'overrides/focus-mechanics.json')
     write_json(dest/'snapshot.json',{'snapshotId':dest.name,'retrievedAt':retrieved,'intakeImplementation':'polaria-data/scripts/intake.py','inputsSha256':{str(f.relative_to(dest)):sha256(f) for f in sorted(dest.rglob('*')) if f.is_file()}})
 print(dest)
