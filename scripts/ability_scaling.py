@@ -84,10 +84,20 @@ def _evaluate_module(content):
     return _lua_to_python(lua.execute(content))
 
 
-def normalize_module(content, catalog, source):
+def normalize_module(content, catalog, source, public_export=None):
     wiki_data = _evaluate_module(content)
     catalog_abilities = {}
-    for frame in catalog.get('warframes', []):
+    frames = list(catalog.get('warframes', []))
+    # The normalized catalog intentionally hides DE's codexSecret variants,
+    # while the ability table in the database still indexes their abilities.
+    # Include every playable Suit from Public Export so variant-only abilities
+    # (for example Excalibur Umbra's Radial Howl) receive their own Wiki data.
+    if public_export:
+        frames.extend(
+            frame for frame in public_export.get('ExportWarframes', [])
+            if frame.get('productCategory') == 'Suits'
+        )
+    for frame in frames:
         for slot, ability in enumerate(frame.get('abilities', [])):
             name = ability.get('abilityName')
             unique_name = ability.get('abilityUniqueName')
@@ -136,7 +146,9 @@ def import_ability_scaling(raw_dir: Path, generated_dir: Path, catalog_path: Pat
     source_path = raw_dir / 'ability-wiki' / 'Module_Maximization_data.xml'
     content, source = fetch_module(source_path)
     catalog = json.loads(catalog_path.read_text(encoding='utf-8'))
-    normalized = normalize_module(content, catalog, source)
+    export_path = raw_dir / 'public-export' / 'ExportWarframes_en.json'
+    public_export = json.loads(export_path.read_text(encoding='utf-8')) if export_path.exists() else None
+    normalized = normalize_module(content, catalog, source, public_export)
     generated_dir.mkdir(parents=True, exist_ok=True)
     write_json(generated_dir / 'ability-scaling.json', normalized)
     coverage_document = {

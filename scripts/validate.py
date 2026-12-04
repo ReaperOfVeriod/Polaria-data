@@ -66,6 +66,13 @@ assert lizzie_mapping['name']=='Lizzie' and lizzie_mapping['weaponType']=='exalt
 assert lizzie_mapping['uniqueName']==lizzie_payload['uniqueName']
 assert counts['ability_scaling']>0, counts
 assert conn.execute('select count(*) from ability_scalings s left join abilities a using(ability_id) where a.ability_id is null').fetchone()[0]==0
+if manifest.get('snapshotId') == '20261204-radial-howl':
+  radial_howl=conn.execute("""
+    select a.ability_unique_name,s.wiki_name,s.wiki_revision_id
+    from abilities a join ability_scalings s using(ability_id)
+    where a.name='Radial Howl'
+  """).fetchall()
+  assert radial_howl == [('/Lotus/Powersuits/Excalibur/Abilities/UmbraRadialRoarAbility','Radial Howl','2825963')], radial_howl
 assert conn.execute("select count(*) from search_documents d left join abilities a on a.ability_id=d.entity_id where d.entity_type='ability' and a.ability_id is null").fetchone()[0]==0, 'ability search rows must reference canonical ability payloads'
 assert conn.execute("select count(*) from mod_compatibility where lower(compatibility) like '%necramech%'").fetchone()[0]==0
 assert conn.execute("select count(*) from weapons where lower(name) in ('arquebex','ironbride')").fetchone()[0]==0
