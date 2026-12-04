@@ -15,15 +15,10 @@ jobs:
     if: github.ref_name == 'main'
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-          repository: ReaperOfVeriod/Polaria
-          path: polaria
-          ref: main
-      # This repository uses Git's SHA-256 object format. actions/checkout
-      # currently initializes SHA-1 repositories, so clone it with the format
-      # explicitly instead of checking it out through that action.
+      # Both repositories use Git's SHA-256 object format. actions/checkout
+      # currently initializes SHA-1 repositories, so clone explicitly.
       - run: git clone --object-format=sha256 --branch main https://github.com/ReaperOfVeriod/Polaria-data.git polaria-data
+      - run: git clone --object-format=sha256 --branch main https://github.com/ReaperOfVeriod/Polaria.git polaria
       - uses: dtolnay/rust-toolchain@stable
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
