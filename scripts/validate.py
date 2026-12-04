@@ -34,9 +34,10 @@ counts={
   'focus_artifact':conn.execute('select count(*) from focus_artifacts').fetchone()[0],
 }
 assert all(value>0 for value in counts.values()), counts
-assert counts['warframe_stats']==counts['warframe']==117, counts
+assert counts['warframe_stats']==counts['warframe']==119, counts
 assert conn.execute('select count(*) from warframes w left join warframe_stats s using(frame_id) where s.frame_id is null').fetchone()[0]==0, 'every catalog Warframe must have base stats'
-assert conn.execute("select count(*) from warframe_stats where source_id='public_export'").fetchone()[0]==117
+assert conn.execute("select count(*) from warframe_stats where source_id='public_export'").fetchone()[0]==119
+assert conn.execute("select count(*) from warframes where name in ('Excalibur Umbra','Excalibur Prime')").fetchone()[0]==2, 'playable codex-secret Excalibur variants must remain selectable'
 assert counts['focus_school']==5 and counts['focus_artifact']==5, counts
 assert counts['focus_node']==105, counts
 assert conn.execute("select count(*) from focus_nodes where tree_status='current'").fetchone()[0]==75, counts

@@ -201,7 +201,7 @@ def add_warframe_stats_v5(database: Path, public_export_path: Path) -> dict:
     exported = json.loads(public_export_path.read_text(encoding='utf-8'))
     eligible_frames = [
         frame for frame in exported.get('ExportWarframes', [])
-        if frame.get('productCategory') == 'Suits' and not frame.get('codexSecret', False)
+        if frame.get('productCategory') == 'Suits'
     ]
     source_frames = {frame['name'].casefold(): frame for frame in eligible_frames}
     if len(source_frames) != len(eligible_frames):

@@ -4,14 +4,31 @@ import json
 from pathlib import Path
 
 RULE_ID = "polaria-content-scope-v2"
+PLAYABLE_CODEX_SECRET_FRAMES = {"Excalibur Umbra", "Excalibur Prime"}
 
 def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
-def filter_catalog(generated: Path) -> int:
+def filter_catalog(generated: Path, warframe_export_path: Path) -> int:
     catalog_path = generated / "catalog.json"
     manifest_path = generated / "manifest.json"
     catalog = json.loads(catalog_path.read_text())
+    # These are playable Warframes. DE marks them codexSecret, which caused
+    # the normalizer to omit them even though the game lets players equip them.
+    export = json.loads(warframe_export_path.read_text(encoding="utf-8"))
+    known_frames = {frame.get("uniqueName") for frame in catalog.get("warframes", [])}
+    for frame in export.get("ExportWarframes", []):
+        if (frame.get("productCategory") != "Suits"
+                or frame.get("name") not in PLAYABLE_CODEX_SECRET_FRAMES
+                or frame.get("uniqueName") in known_frames):
+            continue
+        catalog.setdefault("warframes", []).append({
+            "name": frame["name"],
+            "uniqueName": frame["uniqueName"],
+            "abilities": frame.get("abilities", []),
+            "source": "ExportWarframes_en.json",
+        })
+        known_frames.add(frame.get("uniqueName"))
     mods = catalog.get("mods", [])
     kept = [m for m in mods if "necramech" not in str(m.get("compatibility", "")).casefold()]
     removed = len(mods) - len(kept)
@@ -27,6 +44,7 @@ def filter_catalog(generated: Path) -> int:
     counts = manifest.setdefault("counts", {})
     counts["mods"] = len(kept)
     counts["weapons"] = len(kept_weapons)
+    counts["warframes"] = len(catalog.get("warframes", []))
     counts["modNamesWithDuplicates"] = len({
         m.get("lookupName", "") for m in kept
         if sum(1 for other in kept if other.get("lookupName") == m.get("lookupName")) > 1

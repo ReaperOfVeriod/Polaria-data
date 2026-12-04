@@ -18,7 +18,7 @@ with tempfile.TemporaryDirectory(prefix='polaria-data-build-') as td:
     # current Polaria CLI's normalize-cached also refreshes timestamps and
     # has no versioned curation merge contract yet.
     shutil.copytree(snapshot/'generated', temp/'normalized')
-    removed=filter_catalog(temp/'normalized')
+    removed=filter_catalog(temp/'normalized', snapshot/'raw/public-export/ExportWarframes_en.json')
     print(f"scope filter excluded {removed} Necramech-compatible mods")
     shutil.rmtree(root/'data/normalized')
     shutil.copytree(temp/'normalized', root/'data/normalized')
