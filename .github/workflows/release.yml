@@ -15,10 +15,10 @@ jobs:
     if: github.ref_name == 'main'
     runs-on: ubuntu-latest
     steps:
-      # Both repositories use Git's SHA-256 object format. actions/checkout
-      # currently initializes SHA-1 repositories, so clone explicitly.
-      - run: git clone --object-format=sha256 --branch main https://github.com/ReaperOfVeriod/Polaria-data.git polaria-data
-      - run: git clone --object-format=sha256 --branch main https://github.com/ReaperOfVeriod/Polaria.git polaria
+      # Source archives avoid Git SHA-256 object-format incompatibilities on
+      # hosted runners while keeping the release build tied to main.
+      - run: mkdir polaria-data && curl -fsSL https://github.com/ReaperOfVeriod/Polaria-data/archive/refs/heads/main.tar.gz | tar -xz --strip-components=1 -C polaria-data
+      - run: mkdir polaria && curl -fsSL https://github.com/ReaperOfVeriod/Polaria/archive/refs/heads/main.tar.gz | tar -xz --strip-components=1 -C polaria
       - uses: dtolnay/rust-toolchain@stable
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
