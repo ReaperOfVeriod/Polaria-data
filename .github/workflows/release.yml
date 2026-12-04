@@ -16,22 +16,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { ref: main }
-      - uses: actions/checkout@v4
         with:
           repository: ReaperOfVeriod/Polaria
           path: polaria
           ref: main
+      # This repository uses Git's SHA-256 object format. actions/checkout
+      # currently initializes SHA-1 repositories, so clone it with the format
+      # explicitly instead of checking it out through that action.
+      - run: git clone --object-format=sha256 --branch main https://github.com/ReaperOfVeriod/Polaria-data.git polaria-data
       - uses: dtolnay/rust-toolchain@stable
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - run: echo "POLARIA_SOURCE_ROOT=$GITHUB_WORKSPACE/polaria" >> "$GITHUB_ENV"
-      - run: python3 scripts/build.py --snapshot "snapshots/${{ inputs.snapshot }}" --output artifacts/release --artifact-version "${{ inputs.version }}"
-      - run: python3 scripts/validate.py artifacts/release
-      - run: cd artifacts/release && sha256sum polaria-data.sqlite3 manifest.json > SHA256SUMS
+      - run: cd polaria-data && python3 scripts/build.py --snapshot "snapshots/${{ inputs.snapshot }}" --output artifacts/release --artifact-version "${{ inputs.version }}"
+      - run: cd polaria-data && python3 scripts/validate.py artifacts/release
+      - run: cd polaria-data/artifacts/release && sha256sum polaria-data.sqlite3 manifest.json > SHA256SUMS
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ inputs.version }}
           name: Polaria game data ${{ inputs.version }}
           make_latest: true
-          files: artifacts/release/*
+          files: polaria-data/artifacts/release/*
