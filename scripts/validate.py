@@ -8,10 +8,10 @@ assert sha256(db)==manifest['database']['sha256'], 'database hash mismatch'
 conn=sqlite3.connect(db)
 conn.execute('PRAGMA foreign_keys=ON')
 tables={r[0] for r in conn.execute("select name from sqlite_master where type in ('table','view')")}
-required={'game_meta','source_manifests','source_files','weapons','mods','mod_compatibility','warframes','abilities','frame_abilities','ability_scalings','enemies','companions','companion_items','arcanes','incarnon_profiles','incarnon_perks','riven_stats','focus_schools','focus_nodes','focus_artifacts','search_documents','search_fts'}
+required={'game_meta','source_manifests','source_files','weapons','mods','mod_compatibility','warframes','warframe_stats','abilities','frame_abilities','ability_scalings','enemies','companions','companion_items','arcanes','incarnon_profiles','incarnon_perks','riven_stats','focus_schools','focus_nodes','focus_artifacts','search_documents','search_fts'}
 assert required <= tables, f'missing schema objects: {required-tables}'
 assert not ({'entities','entity_search','saved_builds','reference_scenarios','damage_observations'} & tables), 'legacy generic index or user tables leaked into game artifact'
-assert conn.execute('PRAGMA user_version').fetchone()[0]==4
+assert conn.execute('PRAGMA user_version').fetchone()[0]==5
 assert conn.execute('PRAGMA application_id').fetchone()[0]==1347378241
 assert conn.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
 assert conn.execute('PRAGMA foreign_key_check').fetchall()==[], 'foreign key violations'
@@ -19,6 +19,7 @@ counts={
   'weapon':conn.execute('select count(*) from weapons').fetchone()[0],
   'mod':conn.execute('select count(*) from mods').fetchone()[0],
   'warframe':conn.execute('select count(*) from warframes').fetchone()[0],
+  'warframe_stats':conn.execute('select count(*) from warframe_stats').fetchone()[0],
   'ability':conn.execute('select count(*) from frame_abilities').fetchone()[0],
   'ability_scaling':conn.execute('select count(*) from ability_scalings').fetchone()[0],
   'enemy':conn.execute('select count(*) from enemies').fetchone()[0],
@@ -33,6 +34,10 @@ counts={
   'focus_artifact':conn.execute('select count(*) from focus_artifacts').fetchone()[0],
 }
 assert all(value>0 for value in counts.values()), counts
+assert counts['warframe_stats']==counts['warframe']==119, counts
+assert conn.execute('select count(*) from warframes w left join warframe_stats s using(frame_id) where s.frame_id is null').fetchone()[0]==0, 'every catalog Warframe must have base stats'
+assert conn.execute("select count(*) from warframe_stats where source_id='public_export'").fetchone()[0]==119
+assert conn.execute("select count(*) from warframes where name in ('Excalibur Umbra','Excalibur Prime')").fetchone()[0]==2, 'playable codex-secret Excalibur variants must remain selectable'
 assert counts['focus_school']==5 and counts['focus_artifact']==5, counts
 assert counts['focus_node']==105, counts
 assert conn.execute("select count(*) from focus_nodes where tree_status='current'").fetchone()[0]==75, counts
@@ -83,4 +88,4 @@ assert overrides['necramechEnemiesInScope'] is True
 frame_names={r[0].lower() for r in conn.execute('select name from warframes')}
 assert all(name.lower() in frame_names for name in overrides['frameEquipment'])
 assert overrides['specialCompanions']['Venari']['modCompatibility']==['Claws']
-print(json.dumps({'valid':True,'schemaVersion':4,'counts':counts,'searchDocuments':conn.execute('select count(*) from search_documents').fetchone()[0],'databaseSha256':sha256(db)},indent=2))
+print(json.dumps({'valid':True,'schemaVersion':5,'counts':counts,'searchDocuments':conn.execute('select count(*) from search_documents').fetchone()[0],'databaseSha256':sha256(db)},indent=2))
