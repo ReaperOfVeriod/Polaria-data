@@ -2,7 +2,7 @@
 
 ## Game data artifact
 
-`polaria-data.sqlite3` is immutable and app-bundled. The latest published `v0.4.0` artifact uses schema v4. Development builds start from [`../schemas/game-data-v3.sql`](../schemas/game-data-v3.sql) and apply [`../schemas/migrations/004-focus-schools.sql`](../schemas/migrations/004-focus-schools.sql) and [`../schemas/migrations/005-warframe-stats.sql`](../schemas/migrations/005-warframe-stats.sql), with `application_id=1347378241` and `user_version=5`.
+`polaria-data.sqlite3` is immutable and app-bundled. The latest published `v0.5.0` artifact uses schema v5 and indexer v6. Builds start from [`../schemas/game-data-v3.sql`](../schemas/game-data-v3.sql) and apply [`../schemas/migrations/004-focus-schools.sql`](../schemas/migrations/004-focus-schools.sql) and [`../schemas/migrations/005-warframe-stats.sql`](../schemas/migrations/005-warframe-stats.sql), with `application_id=1347378241` and `user_version=5`.
 
 - Domain tables hold weapons, mods, frames, abilities and frame-to-ability links, enemies, companions, companion items, Arcanes, Incarnon profiles/perks, and Riven stats. Stable source identifiers are primary keys; display-name lookups are indexed but not assumed unique.
 - JSON payloads preserve the Polaria engine's normalized record shape during the reader migration. Typed columns support common filters, while `mod_compatibility` and `frame_abilities` represent relationships explicitly.
