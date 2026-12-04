@@ -196,6 +196,48 @@ def add_focus_v4(database: Path, public_export_path: Path, mechanics_path: Path)
     db.close()
     return counts
 
+def add_warframe_stats_v5(database: Path, public_export_path: Path) -> dict:
+    """Store rank-30 Warframe stats in the same versioned catalog as abilities."""
+    exported = json.loads(public_export_path.read_text(encoding='utf-8'))
+    eligible_frames = [
+        frame for frame in exported.get('ExportWarframes', [])
+        if frame.get('productCategory') == 'Suits' and not frame.get('codexSecret', False)
+    ]
+    source_frames = {frame['name'].casefold(): frame for frame in eligible_frames}
+    if len(source_frames) != len(eligible_frames):
+        raise ValueError('duplicate Warframe names in Public Export stat records')
+    db = sqlite3.connect(database)
+    db.execute('PRAGMA foreign_keys=ON')
+    db.executescript((Path(__file__).resolve().parents[1] / 'schemas/migrations/005-warframe-stats.sql').read_text())
+    frames = {name.casefold(): (frame_id, name) for frame_id, name in db.execute('SELECT frame_id,name FROM warframes')}
+    missing = sorted(set(frames) - set(source_frames))
+    extra = sorted(set(source_frames) - set(frames))
+    if missing or extra:
+        raise ValueError(f'Warframe stat identity mismatch: missing export records={missing}, not in catalog={extra}')
+    source_id = 'public_export'
+    inserted = 0
+    for lookup, (frame_id, name) in frames.items():
+        frame = source_frames[lookup]
+        payload = {
+            'health': frame.get('health') or 0,
+            'shield': frame.get('shield') or 0,
+            'armor': frame.get('armor') or 0,
+            'energy': frame.get('power') or 0,
+            'sprintSpeed': frame.get('sprintSpeed') or 0,
+        }
+        db.execute(
+            'INSERT INTO warframe_stats VALUES(?,?,?,?,?,?,?,?)',
+            (frame_id, source_id, payload['health'], payload['shield'], payload['armor'], payload['energy'],
+             payload['sprintSpeed'], json.dumps(payload, separators=(',', ':'), ensure_ascii=False)),
+        )
+        inserted += 1
+    db.commit()
+    fk_errors = db.execute('PRAGMA foreign_key_check').fetchall()
+    if fk_errors:
+        raise ValueError(f'Warframe stat foreign-key violations: {fk_errors[:5]}')
+    db.close()
+    return {'warframe_stats': inserted}
+
 def add_source_files(db, source_id, manifest_json):
     manifest=json.loads(manifest_json)
     retrieved=str(manifest.get('retrievedAt',manifest.get('retrievedAtUnix','')))
