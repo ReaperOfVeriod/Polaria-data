@@ -32,12 +32,15 @@ with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
     # Rust root_from_executable resolves data from CARGO_MANIFEST_DIR/../data.
     data=work/'data'; data.mkdir()
     (work/'rust-engine'/'data').symlink_to(data,target_is_directory=True)
+    # The current engine reads the reviewed weapon modules during normalization.
+    # Keep these revision-pinned inputs from the baseline before running it.
+    baseline=ROOT/'snapshots/current/raw/weapon-wiki'
+    if not baseline.exists(): raise SystemExit(f'missing reviewed weapon baseline: {baseline}')
+    shutil.copytree(baseline,data/'weapon-wiki')
     subprocess.run(['cargo','run','--quiet','--manifest-path',str(work/'rust-engine/Cargo.toml'),'--','update-data'],cwd=work,check=True)
     # Existing app intake covers DE export + enemy modules. Wiki weapon module
     # files are copied from the coherent reviewed baseline until dedicated
     # revision-pinned fetchers are added; do not silently mix remote page dates.
-    baseline=ROOT/'snapshots/current/raw/weapon-wiki'
-    if baseline.exists(): shutil.copytree(baseline,data/'weapon-wiki')
     subprocess.run(['cargo','run','--quiet','--manifest-path',str(work/'rust-engine/Cargo.toml'),'--','normalize-cached'],cwd=work,check=True)
     curation=ROOT/'curation/weapon-overrides.json'
     if curation.exists():
