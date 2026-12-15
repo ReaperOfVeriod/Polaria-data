@@ -21,6 +21,14 @@ with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
             ignored.add('data')
         return ignored
     shutil.copytree(engine_source,work/'rust-engine',ignore=ignore_engine_files)
+    # The origin endpoint can return 403 on hosted runners. The public
+    # content CDN also serves the export index and its versioned assets.
+    data_source=work/'rust-engine/src/data.rs'
+    source_text=data_source.read_text()
+    origin_index='https://origin.warframe.com/PublicExport/index_en.txt.lzma'
+    cdn_index='https://content.warframe.com/PublicExport/index_en.txt.lzma'
+    if origin_index in source_text:
+        data_source.write_text(source_text.replace(origin_index,cdn_index))
     # Rust root_from_executable resolves data from CARGO_MANIFEST_DIR/../data.
     data=work/'data'; data.mkdir()
     (work/'rust-engine'/'data').symlink_to(data,target_is_directory=True)
