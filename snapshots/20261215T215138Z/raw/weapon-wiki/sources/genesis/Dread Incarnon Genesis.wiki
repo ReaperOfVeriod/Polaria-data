@@ -1,0 +1,152 @@
+{{ResourceInfobox}}
+''' Dread Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Dread}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Dread Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Dread with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Dread Incarnon Genesis requires '''20''' {{Resource|Pathos Clamp|Pathos Clamps}}, '''60''' {{Resource|Rune Marrow}} and '''60''' {{Resource|Tasoma Extract}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''4''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Instead of drawing ammunition from its reserves, the Dread's Incarnon Form uses a separate "magazine" with each charge producing '''5''' rounds to a maximum of '''20'''. Once all ammunition is expended, the Dread reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Dread}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:IncarnonFormIncreaseDamageAndSizeOfProjectile(xWhite).png|64px|center]]
+| 
+* Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+* Sacrifice silence for increased projectile size and {{D|Heat}} Damage.
+| style="text-align:center" | -
+| 
+* Incarnon Form fires a wide projectile that deals {{D|Heat}} damage, with increased base damage, [[Critical Multiplier]], and [[Status Chance]], and infinite body [[Punch Through]]. However, it no longer deals {{D|Puncture}} damage, has a [[headshot]] multiplier of 1x, has slightly slower charge time, can no longer be fired from a partial charge, and is no longer [[Noise Level|silent]].
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Hitman's Opportunity''' [[File:DamageAndAdditionalDamageToEnemiesAtHalfHealth(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+70'''.
+* '''+100%''' Damage to enemies below half Health
+| style="text-align:center" | -
+|
+*The conditional damage bonus ignores the base damage increase from the same perk, the 2x damage from the charged shot (Primary Fire only) and {{M|Galvanized Aptitude|Galvanized Aptitude's}} damage bonus.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Stalker's Resentment''' [[File:IncreasedFireRateWithDespairAndHateEquipped(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+50'''.
+* With {{Weapon|Hate}} and {{Weapon|Despair}} Equipped: Hits increase Base Damage by '''+10''' and Fire Rate by '''+10%''', stacks up to '''5x'''. Resets on missed shot.
+| style="text-align:center" | -
+|
+* Affects both regular and Incarnon forms.
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance''' [[File:IncarnonProjectileSpeed(xWhite).png|64px|center]]
+| 
+* '''+30%''' Projectile Speed
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Marksman's Focus''' [[File:LowerFOV(xWhite).png|64px|center]]
+| 
+* '''-30%''' Zoom
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Hitman's Hoard''' [[File:IncarnonAmmoPool(xWhite).png|64px|center]]
+| 
+* Increase Base Ammo Capacity to '''144'''
+| style="text-align:center" | -
+|
+* Does not affect the Incarnon form.
+|-
+! colspan="3" | Evolution Challenge !! colspan="2" | Kill '''40''' enemies that are at least '''40m''' away
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+* Increase Base Critical Chance by '''+10%'''
+* Increase Base Status Chance by '''+10%'''
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Elemental Balance''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+* Increase Base Status Chance by '''+24%'''
+| style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Zeroed In''' [[File:CritDamage(xWhite).png|64px|center]]
+|
+* Increase Base Critical Damage Multiplier by '''+1x'''
+| style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|43.0.4}}
+*Fixed the Dread missing weapon stats in the Arsenal if installed with an Incarnon Genesis.
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|36}}
+*Fixed weapons in Incarnon Mode (notably Dread Incarnon) dealing less damage to enemies trapped in Zephyr’s Tornadoes.
+
+{{ver|35.5}}
+*Fixed multiple Primary Incarnon HUD buffs (Dread) using a generic icon instead of their own.
+*Fixed one of Dread Incarnon’s Evolution missing localized text.
+
+{{ver|34}}
+*Fixed Dread Incarnon not expending its remaining charges upon switching back from Incarnon Mode. 
+*Fixed Dread Incarnon’s Stalker’s Resentment perk (with Hate and Despair Equipped: Hits increase damage by +10, stacks up to 5x. Resets on missed shot)  resetting if ANY arrow in a volley is missed. This has been changed to be much more forgiving, and will now reset if ALL arrows miss. Each projectile still contributes to the stacks.
+
+{{ver|33.5}}
+*Changed Dread’s “Coup De Grace” Incarnon Evolution II perk name to “Stalker’s Resentment” and updated its description to better inform of its interaction with the other Stalker weapons. 
+**''Was: Increase Damage by +10. +10% Fire Rate, stacks up to 5x. Resets on missed shot.''
+**''Now: With Hate and Despair Equipped: Hits increase damage by +10, stacks up to 5x. Resets on missed shot.''
+
+{{ver|33.0.13}}
+*Fixed arrows shot from Incarnon Genesis Bows (Dread) not disappearing until they are out of their Incarnon Form. 
+*Fixed Clients Incarnon Genesis Bow quivers (Dread) not changing back to their default appearance after they are out of their Incarnon form.
+
+{{ver|33.0.5}}
+*Updated the VFX for Dread’s Incarnon Mode.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Incarnon Geneses]]
+[[Category:Incarnon]]

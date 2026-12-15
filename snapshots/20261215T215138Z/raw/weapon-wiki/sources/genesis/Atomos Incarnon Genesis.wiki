@@ -1,0 +1,150 @@
+{{ResourceInfobox}}
+'''Atomos Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Atomos}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Atomos Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Atomos with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Atomos Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Yao Shrub|Yao Shrubs}} and 80 {{Resource|Lamentus}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+====Overview====
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+**{{M|Lethal Momentum}} can be used to increase its projectile arcing range and speed.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Incarnon Form is activated by filling the Incarnon Transmutation gauge that appears under the reticule by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''21''' weakpoint hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**As a [[Continuous Weapon]], [[Multishot]] applies a damage multiplier rather than extra damage instances, and thus does not assist in charging.
+*Instead of drawing ammunition from its reserves, the Atomos's Incarnon Form uses a separate "magazine" with each charge producing '''1''' round to a maximum of '''21'''. Once all ammunition is expended, the Atomos reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[Disarm|disarmed]]. However, charges and Incarnon Form are removed upon [[death]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.{{Clr}}
+
+=== Evolutions ===
+{| class="wikitable sortable"
+! colspan="3" |Evolution
+!{{Weapon|Atomos}}
+!Notes
+|-
+!EVO1
+| style="white-space: nowrap; text-align:center;" |'''Incarnon Form'''[[File:IncarnonFormNapalmGrenadeLauncher(xWhite).png|center|width=64x64]]
+|
+* Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Fire high-powered grenades.
+| colspan="1" style="text-align:center;" | -
+|
+* Incarnon Form becomes a semi-automatic grenade launcher whose projectiles explode in a '''7.9''' meter radius dealing {{D|Impact}} damage on direct hits and {{D|Blast}} damage on the explosion, with significantly higher base damage, [[Critical Chance]], [[Critical Multiplier]], and [[Status Chance]]. However it has significantly slower [[Fire Rate]], the explosion possesses linear [[Damage Falloff]] from 100% to 20% from central impact, and the projectile has travel time with arcing affected by [[Projectile Speed]].
+|-
+! colspan="3" |Evolution Challenge
+! colspan="2" |Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" |EVO2
+| style="white-space: nowrap; text-align:center;" |'''Paladin Virtue'''[[File:IncreasedCritWithEnergy(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+24'''.
+* With Energy Max over 700: Increase Base Critical Damage Multiplier by '''+1x'''.
+| colspan="1" style="text-align:center;" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" |'''Hoplite Virtue'''[[File:DamageOnShieldLoss(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+24'''.
+* On Shield Break: Increase Base Damage by '''+30''' for '''8s'''.
+| colspan="1" style="text-align:center;" | -
+|
+* This is on '''personal''' shield break, not breaking enemy shields.
+|-
+! colspan="3" | Evolution Challenge
+! colspan="2" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" |'''Moonrise Velocity'''[[File:MoreRange(xWhite).png|center|width=64x64]]
+|
+* '''+7''' Range.
+| colspan="1" style="text-align:center;" | -
+|
+* Bonus stacks additively to {{M|Ruinous Extension}}
+* This bonus has no effect on Incarnon Form
+|-
+| style="white-space: nowrap; text-align:center;" |'''Mercenary Chamber'''[[File:IncarnonAmmoPool(xWhite).png|center|width=64x64]]
+|
+* Increase Base Ammo Capacity to '''560'''.
+| colspan="1" style="text-align:center;" | -
+|
+* This bonus not affect Incarnon form
+|-
+| style="white-space: nowrap; text-align:center;" |'''Resonant Restore'''[[File:IncarnonReloadSpeed(xWhite).png|center|width=64x64]]
+|
+* On Reload From Empty: Increase Base Magazine Capacity by '''+5'''. Stacks up to '''7x'''.
+| colspan="1" style="text-align:center;" | -
+|
+* This bonus does not affect Incarnon form
+|
+|-
+! colspan="3" | Evolution Challenge
+! colspan="2" | Kill '''30''' enemies afflicted with '''4''' or more status effects
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" |'''Elemental Balance'''[[File:HighStatus(xWhite).png|center|width=64x64]]
+|
+* Increase Base Status Chance by '''+20%'''.
+| colspan="1" style="text-align:center;" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" |'''Commodore's Fortune'''[[File:HighCrit(xWhite).png|center|width=64x64]]
+|
+* Increase Base Critical Chance by '''+19%'''.
+| colspan="1" style="text-align:center;" | -
+|
+|-
+| style="white-space: nowrap; text-align:center;" |'''Survivor's Edge'''[[File:XCritChanceYStatChance(xWhite).png|center|width=64x64]]
+|
+* Increase Base Critical Chance by '''+10%'''.
+* Increase Base Status Chance by '''+10%'''.
+| colspan="1" style="text-align:center;" |  -
+|
+|}
+
+== Notes ==
+
+====Evolution IV====
+*''Unlock Challenge:'' Kill '''30''' enemies afflicted with '''4''' or more status effects.
+**{{Arcane|Secondary Encumber}}, {{WF|Voruna}}'s {{A|Fangs of Raksh}}, and {{WF|Citrine}}'s {{A|Fractured Blast}} and {{A|Prismatic Gem}} are effective at spreading numerous status effects. Consider reducing [[Ability Strength]] so these abilities do not take away Atomos's kills.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|33.5}}
+*Fixed Atomos’ Incarnon Form missing its projectile VFX.
+
+{{ver|33.0.13}}
+*Fixed Incarnon Genesis Atomos’ Evolution II perks not working at all.
+
+{{ver|33.0.11}}
+*Fixed attachments not showing while riding a K-Drive (and secondary is equipped) on the Atomos with Incarnon Geneses.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[ru:Генезис Инкарнона: Атомос]]
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+[[Category:Incarnon Pistols]]

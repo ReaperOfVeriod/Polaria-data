@@ -1,0 +1,148 @@
+{{ResourceInfobox}}
+''' Furax Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Furax}}, {{Weapon|Furax Wraith}}, or {{Weapon|Mk1-Furax}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Furax Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Furax with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Furax Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Dracroot}}, and 300 {{Resource|Ariette Scale|Ariette Scales}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by building [[Melee Combo]] to 6x, then using a [[Heavy Attack]]. Once activated, the Incarnon form lasts for '''180''' seconds.
+**Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, Incarnon Form is removed upon [[death]].
+**On the {{Weapon|Furax Wraith}}, it is possible to start at a 6x combo multiplier by raising [[Melee_Combo#Initial_Combo|Initial Combo]] to 100 or above. 
+***Furax Wraith's passive (+20 initial combo), combined with the {{M|Corrupt Charge}} melee mod (+30), the {{M|Ready Steel}} aura mod (+24), and a [[Riven Mods|Riven Mod]] with at least +26 Initial Combo will start the weapon at 6x multiplier, thereby making an Incarnon Transformation available at all times. 
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Furax}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Mk1-Furax}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Furax Wraith}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormEfficientHeavySlamsWithDamageField(xWhite).png|64px|center]]
+| 
+*Reach '''6x''' Combo and then [[Melee#Heavy Attack|Heavy Attack]] to activate Incarnon Form.
+*Incarnon Form gains 90% Heavy Slam Efficiency and leaves behind {{D|Heat}} Damage fields after Heavy Slams.
+**'''+100%''' Melee Damage
+**'''+25%''' Sprint Speed
+**'''+25%''' to Bullet Jump
+| style="text-align:center;" colspan="3" | -
+|
+*Field does '''50''' {{D|Heat}} damage every second for '''7''' seconds.
+*Field has '''0%''' Critical Chance, '''1x''' Critical Damage, '''5m''' range and '''50%''' Status Chance. 
+**Status Chance is not affected by the '''Absolute Dominion''' evolution or mods.
+**Field damage is increased by melee damage mods and and faction mods, but not Heavy Attack damage mods. 
+**Field damage is increased by elemental damage mods.
+***Field's innate {{D|Heat}} element will [[Damage#Modding|combine]] with elemental mods. Elemental mods will influence the [[Status_Effect#Damage_Distribution|Damage Distribution]] of the field's status procs.
+**Field damage is <u>not</u> affected by [[Melee Combo#Combo Multiplier|combo multiplier]].
+**Field's radius is <u>not</u> affected by range mods such as {{M|Reach}} or the '''Moonrise Velocity''' evolution.
+**Field's duration is <u>not</u> affected by status duration mods such as {{M|Lasting Sting}}.
+**Field can trigger and benefit from {{Arcane|Melee Influence}}.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Swordsman's Flourish''' [[File:DamageAndComboGainInSwordAloneMode(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With Melee Weapon Equipped: '''+100%''' Combo Count Chance
+| style="text-align:center" | X = 110
+| style="text-align:center" | X = 100
+| style="text-align:center" | X = 65
+|
+*Combo Count Chance bonus requires manually equipping the melee, either by holding the weapon swap key (default {{Keybind|F}}) or going into a mission with only the melee weapon equipped.
+*Combo Count Chance bonus does <u>not</u> affect quickswap melee attacks. 
+|-
+| style="white-space: nowrap; text-align:center;" | '''Kill Joy''' [[File:DamageAndAttackSpeedIncreased(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*'''+10%''' Attack Speed per enemy within '''6m''', stacks up to '''5x'''.
+| style="text-align:center" | X = 90
+| style="text-align:center" | X = 80
+| style="text-align:center" | X = 55
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Activate this weapon's Incarnon form '''6''' times in a mission
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Moonrise Velocity''' [[File:MoreRange(xWhite).png|64px|center]]
+| 
+*'''+1''' Range
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Overhand''' [[File:IncarnonHeavyEfficiency(xWhite).png|64px|center]]
+| 
+*Heavy Attack Efficiency set at '''20%'''
+| colspan="3" style="text-align:center" | -
+| style="text-align:left" |
+*Does not negatively impact the 90% Heavy Slam Efficiency from Incarnon Form. 
+|-
+| style="white-space: nowrap; text-align:center;" | '''Standoff''' [[File:ComboCounterPausedWhenHolstered(xWhite).png|64px|center]]
+| 
+*Combo Timer pauses when weapon is [[holster|holstered]].
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''30''' enemies affected by {{D|Lifted}} Status
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Flashing Bleed''' [[File:ChanceForSlashOnImpact(xWhite).png|64px|center]]
+|
+*'''+40%''' chance of {{D|Slash|Bleed}} on {{D|Impact}} Status Effect.
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Kinetic Killer''' [[File:CritDamageOnSlideAttacks(xWhite).png|64px|center]]
+|
+*Increase Base Critical Damage Multiplier to '''4x''' on Slide Attacks.
+| colspan="3" style="text-align:center" | -
+| 
+*Can apply to any attack, including Heavy attacks and Heavy Slams, if user is sliding at the time of strike.
+**Sliding during a Heavy Slam requires sliding at precisely the time before the attack lands, and has a tighter window than a slam roll-cancel. 
+|-
+| style="white-space: nowrap; text-align:center;" | '''Absolute Dominion''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+*Increase Base Status Chance by '''+X%'''.
+| style="text-align:center" | X = 24%
+| style="text-align:center" | X = 22%
+| style="text-align:center" | X = 14%
+| style="text-align:center | -
+|}
+
+==Known Bugs==
+*Heavy Slams don't receive the '''90%''' Heavy Attack Efficiency in the [[Undercroft]].
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|33.5.3}} 
+*Fixed challenge descriptions appearing as a file path for the following Incarnon Geneses weapons:
+**Furax’s (all variants) Evolution IV 
+
+{{ver|33.5}}
+*Fixed Melee Incarnon weapons (original and Genesis) missing their Incarnon Form stats in the Arsenal.
+
+{{ver|33.0.5}}
+*Fixed Melee Incarnon Weapons using the incorrect HUD indicator to state that Incarnon Mode was ready. 
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon Geneses]]
+[[Category:Incarnon]]
+[[Category:Update 33]]
