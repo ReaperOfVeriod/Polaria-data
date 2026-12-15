@@ -34,16 +34,26 @@ counts={
   'focus_artifact':conn.execute('select count(*) from focus_artifacts').fetchone()[0],
 }
 assert all(value>0 for value in counts.values()), counts
-assert counts['warframe_stats']==counts['warframe']==119, counts
+assert counts['warframe_stats']==counts['warframe'], counts
+declared=manifest['databaseCounts']
+for key, declared_key in {
+    'weapon':'weapon', 'mod':'mod', 'warframe':'warframe',
+    'warframe_stats':'warframe_stats', 'ability':'frame_abilities',
+    'ability_scaling':'ability_scalings', 'enemy':'enemy',
+    'companion':'companion', 'companion_item':'companion_item',
+    'arcane':'arcane', 'incarnon':'incarnon', 'incarnon_perk':'incarnon_perk',
+    'riven_stat':'riven_stat', 'focus_school':'focus_schools',
+    'focus_node':'focus_nodes', 'focus_artifact':'focus_artifacts',
+}.items():
+  assert counts[key]==declared[declared_key], f'{key} count differs from manifest'
 assert conn.execute('select count(*) from warframes w left join warframe_stats s using(frame_id) where s.frame_id is null').fetchone()[0]==0, 'every catalog Warframe must have base stats'
-assert conn.execute("select count(*) from warframe_stats where source_id='public_export'").fetchone()[0]==119
+assert conn.execute("select count(*) from warframe_stats where source_id='public_export'").fetchone()[0]==counts['warframe']
 assert conn.execute("select count(*) from warframes where name in ('Excalibur Umbra','Excalibur Prime')").fetchone()[0]==2, 'playable codex-secret Excalibur variants must remain selectable'
 assert counts['focus_school']==5 and counts['focus_artifact']==5, counts
 assert counts['focus_node']==105, counts
 assert conn.execute("select count(*) from focus_nodes where tree_status='current'").fetchone()[0]==75, counts
 assert conn.execute("select count(*) from focus_nodes where tree_status='legacy'").fetchone()[0]==30, counts
 assert conn.execute("select count(*) from focus_nodes where mechanics_json != '{\"effectClass\":\"other_focus_upgrade\"}'").fetchone()[0]>0
-assert counts['mod']==1575, counts
 lizzie=conn.execute("select payload_json from weapons where lower(name)='lizzie'").fetchone()
 assert lizzie is not None, 'curated Temple weapon Lizzie is missing'
 lizzie_payload=json.loads(lizzie[0])
@@ -76,7 +86,6 @@ if manifest.get('snapshotId') == '20261204-radial-howl':
 assert conn.execute("select count(*) from search_documents d left join abilities a on a.ability_id=d.entity_id where d.entity_type='ability' and a.ability_id is null").fetchone()[0]==0, 'ability search rows must reference canonical ability payloads'
 assert conn.execute("select count(*) from mod_compatibility where lower(compatibility) like '%necramech%'").fetchone()[0]==0
 assert conn.execute("select count(*) from weapons where lower(name) in ('arquebex','ironbride')").fetchone()[0]==0
-assert conn.execute("select count(*) from arcanes").fetchone()[0]==168
 assert conn.execute("select count(*) from enemies where lower(name)='rogue voidrig'").fetchone()[0]>0
 assert conn.execute("select count(*) from companions where lower(name) in ('venari','venari prime')").fetchone()[0]==2
 assert conn.execute('select count(*) from source_manifests').fetchone()[0]==5
