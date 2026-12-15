@@ -13,7 +13,14 @@ if dest.exists(): raise SystemExit(f'refusing to overwrite immutable snapshot {d
 if not POLARIA.exists(): raise SystemExit(f'Polaria source not found at {POLARIA}; set POLARIA_SOURCE_ROOT')
 with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
     work=Path(td)/'engine'
-    shutil.copytree(POLARIA/'rust-engine',work/'rust-engine',ignore=shutil.ignore_patterns('target','local-index.sqlite3'))
+    engine_source=POLARIA/'rust-engine'
+    def ignore_engine_files(directory, names):
+        ignored=set(shutil.ignore_patterns('target','local-index.sqlite3')(directory,names))
+        # The temporary engine uses a separate data directory for fresh downloads.
+        if Path(directory)==engine_source:
+            ignored.add('data')
+        return ignored
+    shutil.copytree(engine_source,work/'rust-engine',ignore=ignore_engine_files)
     # Rust root_from_executable resolves data from CARGO_MANIFEST_DIR/../data.
     data=work/'data'; data.mkdir()
     (work/'rust-engine'/'data').symlink_to(data,target_is_directory=True)
