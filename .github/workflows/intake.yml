@@ -31,8 +31,16 @@ jobs:
         with: { python-version: '3.12' }
       - run: python3 -m pip install -r scripts/requirements-data-intake.txt
       - run: echo "POLARIA_SOURCE_ROOT=$RUNNER_TEMP/polaria" >> "$GITHUB_ENV"
-      - run: python3 scripts/intake.py --snapshot "snapshots/$(date -u +%Y%m%dT%H%M%SZ)"
-      - run: python3 scripts/build.py --snapshot "$(find snapshots -mindepth 1 -maxdepth 1 -type d | sort | tail -1)" --output artifacts/ci
+      - name: Create intake snapshot
+        id: intake
+        run: |
+          snapshot="snapshots/$(date -u +%Y%m%dT%H%M%SZ)"
+          python3 scripts/intake.py --snapshot "$snapshot"
+          echo "snapshot=$snapshot" >> "$GITHUB_OUTPUT"
+      - name: Build intake snapshot
+        env:
+          SNAPSHOT: ${{ steps.intake.outputs.snapshot }}
+        run: python3 scripts/build.py --snapshot "$SNAPSHOT" --output artifacts/ci
       - run: python3 scripts/validate.py artifacts/ci
       - uses: actions/upload-artifact@v4
         with: { name: polaria-data-intake-review, path: artifacts/ci }
