@@ -52,7 +52,7 @@ with tempfile.TemporaryDirectory(prefix='polaria-intake-') as td:
     shutil.copytree(data/'enemy-wiki',raw/'enemy-wiki')
     shutil.copytree(data/'weapon-wiki',raw/'weapon-wiki')
     shutil.copytree(data/'normalized',dest/'generated')
-    filter_catalog(dest/'generated')
+    filter_catalog(dest/'generated',raw/'public-export'/'ExportWarframes_en.json')
     scaling=import_ability_scaling(raw,dest/'generated',dest/'generated'/'catalog.json')
     print('Wiki ability scaling coverage:',scaling['coverage'])
     retrieved=datetime.now(timezone.utc).isoformat()
