@@ -1,0 +1,154 @@
+{{ResourceInfobox}}
+'''Soma Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Soma}} or {{Weapon|Soma Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Soma Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Soma with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Soma Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 60 {{Resource|Rune Marrow}}, and 60 {{Resource|Silphsela}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''20''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Soma's Incarnon Form uses a separate "magazine" with each charge producing '''10''' rounds to a maximum of '''200'''. Once all ammunition is expended, the Soma reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Soma}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Soma Prime|Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormMultishotSlowerFireRate(xWhite).png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Gain increased Status Chance and Multishot while slowing fire rate.
+| style="text-align:center;" colspan="2" | -
+| 
+*Incarnon Form transforms into a full-auto shotgun with tight spread weighted slightly more towards {{D|Slash}} damage, '''8''' base [[Multishot]], and increased base damage, [[Critical Multiplier]], and overall [[Status Chance]]. However, it has reduced [[Critical Chance]] and [[Fire Rate]] and a very low [[Status Chance]] per pellet (2.5% for base, 3% for prime).
+**Incarnon Form can trigger {{M|Hata-Satya}}.
+**Switching to and from Incarnon Form resets {{M|Hata-Satya}}'s bonus.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Fortress Salvo''' [[File:PunchThroughWithArmorAboveX(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+12'''.
+*With Armor Over '''450''': '''+4''' Punch Through.
+| colspan="2" style="text-align:center" | -
+|
+*Damage increase is applied per pellet, giving Incarnon Form a total base damage increase of '''+96.'''
+|-
+| style="white-space: nowrap; text-align:center;" | '''Fortifying Bloodshed''' [[File:OnKillSlashDamageAddOvershields(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+10'''.
+*On {{D|Slash}} Status Kill: '''+100''' Overshield.
+| colspan="2" style="text-align:center" | -
+|
+*Damage increase is applied per pellet, giving Incarnon Form a total base damage increase of '''+80'''.
+*{{D|Slash}} status kill grants shields, which can be overshields.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Kinetic Battle''' [[File:LessRecoil(xWhite).png|64px|center]]
+| 
+*'''-50%''' Weapon Recoil.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Practiced Grip''' [[File:LessRecoilMoreAccuracy(xWhite).png|64px|center]]
+| 
+*Increase Accuracy by '''+50%'''.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Rapid Reinforcement''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+*'''+50%''' Reload Speed.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''10''' enemies within '''8''' seconds '''10''' times in one mission
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Fresh Havoc''' [[File:ReloadFromEmpty(xWhite).png|64px|center]]
+|
+*On Reload From Empty: Increase Base Damage by '''+6'''. Stacks up to '''2x'''.
+| colspan="2" style="text-align:center" | -
+|
+*Buff lasts permanently throughout the mission but is lost on death.
+*Switching to Incarnon Form from empty will also trigger the buff.
+*Damage increase is applied per pellet, giving Incarnon Form a total maximum base damage increase of '''+96.'''
+|-
+| style="white-space: nowrap; text-align:center;" | '''Fatal Affliction''' [[File:DamagePerActiveStatus(xWhite).png|64px|center]]
+|
+*'''+40%''' Direct Damage per Status Type affecting the target.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Zeroed In''' [[File:CritDamage(xWhite).png|64px|center]]
+|
+*Increase Base Critical Damage Multiplier by '''+0.6x'''.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+==Trivia==
+*{{Weapon|Soma Prime}}'s Incarnon Form circular magazine does not form a full circle, unlike normal {{Weapon|Soma}}.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|33.5}}
+*Soma (base and Prime) Incarnon Genesis Changes: 
+**Soma Prime’s Incarnon Form fire now triggers the “Hata-Satya” Augment Mod’s Critical Chance buff. 
+***''Prior to this change, the Hata-Satya was part of the following list of Augment Mods that had no interaction with their weapon’s Incarnon Form - this is their current status:'' 
+****''Kunai’s Stockpiled Blight: It is intended for the Mod not to interact as it specifies Magazine capacity and Kunai’s Incarnon Form uses charges to fire, not ammo.'' 
+****''Latron’s Double Tap: We are investigating functionality and will share the outcome.'' 
+**Increased Status Chance and weighted total damage slightly more towards Slash Damage. 
+**“Fresh Havoc” Evolution IV perk 1: 
+***Increased the damage from +4 to +6 on reload from empty. 
+***Changed stacks from 3x to 2x. 
+**“Elemental Balance” Evolution IV perk 2 has been replaced with “Fatal Affliction”:
+***+40% damage per Status affecting target. 
+**“Zeroed In” Evolution IV perk 3: 
+***Increased Critical Damage from +0.4x to +0.6x.
+
+{{ver|33.0.3}}
+*Updated the VFX on the Soma Incarnon Geneses.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]

@@ -1,0 +1,329 @@
+{{Top|Lotus|Tenno|Tenno|Weapon|Weapons|Weapons}}
+{{WeaponInfoboxAutomatic}}
+{{Codex|During parades and victory marches, the Laetum fired pigmented airburst rounds that rained onto festive crowds. The Orokin sent Laetum with the Zariman so they could properly celebrate a successful maiden voyage to Tau. There would be no such celebration, but the Void imbued the Laetum with a much more explosive capacity.}}
+'''Laetum''' is an [[Incarnon]] ceremonial pistol evolved by the [[Void]] to shoot deadly explosive airburst rounds. Starting out as a semi-automatic pistol, achieving enough weakpoint hits will allow the player to temporarily transform it into a fully automatic rifle that deals {{D|Radiation}} damage in a small area of effect.
+
+==Characteristics==
+*This weapon deals primarily {{D|Slash}} damage in its normal form and {{D|Radiation}} in its Incarnon Form.
+*As an [[Incarnon]] weapon, Laetum has '''5''' evolution tiers with different perks that allow players to customize their Laetum's stats.
+**Once Incarnon Form is unlocked, landing [[Enemy Body Parts|weakpoint hits]] fill the Incarnon Transmutation gauge that transforms the Laetum into an automatic weapon via the [[Alternate Fire]] key.
+***Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}.
+***Additional shots from [[Multishot]] counts as separate weakpoint hits.
+***The gauge reaches full charge after '''12''' weakpoint hits, and does not require a full gauge to activate. It will also emit a small, ghost-like wail when the gauge is completely full.
+***Shots deal pure {{D|Impact}} damage on direct hits, and {{D|Radiation}} damage in a '''2''' meter radius.
+****Initial hit and explosion apply status separately.
+****Explosion does not need direct line of sight to deal damage and will penetrate walls.
+****Can benefit from {{M|Fulmination}} ({{M|Primed Fulmination|Primed}}).
+***Instead of drawing from the Laetum's ammo reserves, Incarnon Form gives the Laetum a unique "magazine" from '''18''' rounds per charge to a maximum of '''216''', indicated by the regular ammo HUD and a bar underneath the reticle.
+****If the [[Alternate Fire]] key is pressed whether or not the Incarnon magazine is fully expended, the Laetum is transformed back into its default state, however this will also fully expend any remaining Incarnon gauge.
+
+{{Advantages}}
+{{Disadvantages|
+*Incarnon Form:
+**Explosion inflicts [[Stagger|self-stagger]].
+**Explosion has a [[Enemy Body Parts|headshot]] multiplier of 1x and cannot trigger headshot conditions.
+**Explosion have linear [[Damage Falloff]] from 100% to 80% from central impact.
+**Cannot Punch-Through.}}
+
+==Acquisition==
+Laetum's main blueprint is purchased from [[Cavalero]] of [[The Holdfasts]] at '''Rank 0 - Neutral''' for {{sc|3,000}} Standing. The blueprint can be [[Trading|traded]].
+
+{{BuildAutomatic|type=Weapon}}
+
+==Incarnon Form==
+When newly acquired from the [[Foundry]], players must acquire '''100''' kills with the Laetum in order to gain access to its Incarnon transformation. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below.
+
+====Overview====
+*Incarnon Form is activated by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''12''' weakpoints will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges do '''not''' generate on the backpacks of some [[MOA]] variants.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+**Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Laetum's Incarnon Form uses a separate "magazine" with each charge producing '''18''' rounds to a maximum of '''216'''. Once all ammunition is expended, the Laetum reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as the '''Ruptured Plenitude''' or '''Agile Executor''' perks or {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as [[holster]]ing, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+
+===Evolutions===
+
+{{clr}}
+{| class="wikitable"
+|+
+|-
+! colspan="3" | Evolution
+! Notes
+|-
+! colspan="3" | Evolution I Challenge !! Kill '''100''' enemies with the Laetum.
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:EvolutionIncarnonFormGun.png|64px|center]]
+| 
+* Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge. 
+| 
+* Incarnon Form changes the weapon from a semi-auto to full-auto with increased [[fire rate]], reduced [[recoil]], direct shots have increased {{D|Impact}} damage but no longer deal {{D|Slash}} damage, and its shots explode in a 2 meter radius inflicting {{D|Radiation}} damage.
+|-
+! colspan="3" | Evolution II Challenge !! Kill '''8''' [[Eximus]] with the Laetum's Incarnon Transmutation.
+|-
+! rowspan="3" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Marksman's Hand''' [[File:EvolutionReducedRecoil.png|64px|center]]
+|
+* '''-40%''' [[Recoil]]
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Rapid Wrath''' [[File:EvolutionRapidWrath.png|64px|center]]
+|
+* '''+20%''' Fire Rate
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Raptor's Chase''' [[File:EvolutionRaptor'sChase.png|64px|center]]
+|
+* '''+50%''' [[Movement Speed]] while Aiming
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution III Challenge !! Land '''8''' headshots on [[Void Angel]]s with Primary fire without reloading.
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Lethal Rearmament''' [[File:EvolutionLethalRearmament.png|64px|center]]
+| 
+* On Headshot: '''+30%''' [[Reload Speed]] for '''12''' seconds. Stacks up to '''3''' times.
+|
+* Affects untransformed Laetum and Incarnon Form mode switching.
+* Stacks decay incrementally; when the buff times out, one stack is lost and the buff duration resets.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Awakened Readiness''' [[File:EvolutionHolsterReload.png|64px|center]]
+| 
+* '''30%''' Magazine [[Reload|Reloaded]] per second while [[Holster|Holstered]]
+|
+* Only affects untransformed Laetum.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Feather of Justice''' [[File:EvolutionFeatherOfJustice.png|64px|center]]
+| 
+* Gain '''60%''' [[Ammo Efficiency]] while [[Aim Glide|Aim Gliding]] or [[Slide|Sliding]].
+| 
+* Does not affect Incarnon Form
+|-
+! colspan="3" | Evolution IV Challenge !! Close '''12''' Ruptures in [[Void Flood]]
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Caput Mortuum''' [[File:EvolutionCaputMortuum.png|64px|center]]
+|
+* '''+50%''' Headshot damage
+|
+* Affects both modes.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Efficiency''' [[File:EvolutionFastTransmutation.png|64px|center]]
+|
+* Headshots Build '''+50%''' more Incarnon Transmutation charge.
+| 
+* Reduces the number of weakpoint hits required to fully charge Transmutation to '''8'''.
+** Each weakpoint hit generates '''27''' charge, up from '''18'''.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Elemental Excess''' [[File:EvolutionTrade-Off.png|64px|center]]
+| 
+* '''+20%''' [[Status Chance]]
+* '''-10%''' [[Critical Chance]]
+| 
+* Bonuses are added after mods as a flat value.
+|-
+! colspan="3" | Evolution V Challenge !! Complete a Solo mission with an Incarnon Weapon equipped in every slot.
+|-
+! rowspan="3" | EVO5
+| style="white-space: nowrap; text-align:center;" | '''Devouring Attrition''' [[File:EvolutionNon-Critical.png|64px|center]]
+|
+* '''50%''' chance to deal '''+2000%''' damage on non-critical hits
+|
+* Affects both forms.
+* Damage bonus is '''multiplicative''' to base damage bonuses such as {{M|Hornet Strike}}.
+* May not not trigger against [[Bosses]].
+|-
+| style="white-space: nowrap; text-align:center;" | '''Reaper's Plenty''' [[File:EvolutionReaper'sPlenty.png|64px|center]]
+|
+* On Headshot: '''+40%''' Ammo Efficiency for '''6''' seconds.
+|
+* Does not affect Incarnon Form
+|-
+| style="white-space: nowrap; text-align:center;" | '''Overwhelming Attrition''' [[File:EvolutionOverwhelmingAttrition.png|64px|center]]
+| 
+* On Hit that is neither Critical nor applies a Status Effect: '''+400%''' damage for '''10''' seconds. Stacks up to '''3''' times.
+|
+* Damage bonus is '''additive''' to base damage bonuses such as {{M|Hornet Strike}}.
+* When the buff times out, one stack is lost and the buff duration resets.
+|-
+|}
+
+==Tips==
+*Evolution II can be easily done solo in [[Elite Sanctuary Onslaught]], with the increased spawn rate of the Eximus enemies.
+*Evolution III challenge can be made easier by increasing [[Magazine Capacity]] (with {{M|Slip Magazine}} ({{M|Primed Slip Magazine|Primed}}), {{M|Ice Storm}}, {{M|Tainted Clip}}, and/or {{M|Combo Fury}}) and by increasing [[Multishot]] (with {{M|Barrel Diffusion}} ({{M|Galvanized Diffusion|Galvanized}}) and/or {{M|Lethal Torrent}}).
+*For Evolution III, with no other enemy around, turning [[Invisible]] reduces the Angel's activity, sometimes standing still. This makes it easier to land headshots.
+*The Evolution III challenge cannot be completed using Laetum's Incarnon mode.
+*The Evolution III challenge counts reloading on any weapon, not just the Laetum. This includes the [[Sirocco]] amp if equipped on the Operator.
+*Using an [[Exalted Weapon]] will negate Evolution V challenge.
+*Incarnon Genesis weapons are counted for Evolution V challenge.
+
+==Trivia==
+*''[[wiktionary:Laetum|Laetum]]'' is an inflection of the word ''[[wiktionary:laetus|laetus]]'', which means ''happy'' in Latin and reflects the Laetum's original purpose.
+
+==Media==
+;Shot
+*{{Audio|ZarimanHeavyPistolShotA.ogg}} {{Audio|ZarimanHeavyPistolShotB.ogg}} {{Audio|ZarimanHeavyPistolShotC.ogg}}
+
+;Alt-fire shot
+*{{Audio|ZarimanHeavyPistolShotAltA.ogg}} {{Audio|ZarimanHeavyPistolShotAltB.ogg}} {{Audio|ZarimanHeavyPistolShotAltC.ogg}}
+
+;Mech
+*{{Audio|ZarimanHeavyPistolMechA.ogg}} {{Audio|ZarimanHeavyPistolMechB.ogg}} {{Audio|ZarimanHeavyPistolMechC.ogg}}
+
+;Alt-fire mech
+*{{Audio|ZarimanHeavyPistolMechAltA.ogg}} {{Audio|ZarimanHeavyPistolMechAltB.ogg}} {{Audio|ZarimanHeavyPistolMechAltC.ogg}}
+
+;Reloading
+*{{Audio|ZarimanHeavyPistolReloadA.ogg}} {{Audio|ZarimanHeavyPistolReloadB.ogg}}
+<gallery>
+File:Excalibur with Leatum.jpg
+File:Excal with incarnon laetum.webp|Laetum Incarnon mode
+File:Leatum.png
+File:Incarnon leatum.png
+</gallery>
+
+{{SkinGallery}}
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|35.5.8}}
+*Fixed the damage increase from Xata’s Whisper unintentionally applying twice on the Laetum’s Devouring Attrition perk.
+
+{{ver|34.0.5}}
+*Fixed the “Kill X Eximus with the weapon’s Incarnon Form” challenge for the Laetum resetting even after completion.
+
+{{ver|33.6.7}}
+*Fixed the Laetum Incarnon’s bullets facing the wrong direction.
+
+{{ver|33.6.4}}
+*Fixed the Evolution VI Incarnon Challenge (Complete a mission with an Incarnon Weapon in every slot) not completing for the Laetum when using weapons with Incarnon Geneses installed.
+
+{{ver|33.0.8}}
+*Fixed the Laetum being equipped in the wrong hand when riding Kaithe.
+
+{{ver|33}}
+*Changed Incarnon Weapons’ “DAMAGE” stat to “Incarnon Form” when viewing the Incarnon Form damage values in the Arsenal.
+*Fixed Incarnon weapons reverting to their default form not being visible to other players in the squad until it is shot again. 
+*Fixed pickups such as Data Masses and Disruption Keys floating in the air when reloading the Laetum.
+
+{{ver|32.3}}
+*Fixed custom reticles (Incarnon weapons for example) overlapping with default reticles in the UI when swapping between weapons.
+*Fixed the Incarnon mode reticle appearing when it has not yet been unlocked for that Incarnon Weapon.
+
+{{ver|32.2.5}}
+*Fixed Incarnon Weapons losing their crosshair when flying around in Archwing in open landscape areas.
+
+{{ver|32.2.4}}
+*Fixes towards script error with Incarnon Weapons’ HUD.
+
+{{ver|32.2.1}}
+*(Hot-dropped earlier today) Fixed certain players getting a “failed to update account” error while trying to complete Incarnon Weapon challenges in mission.
+*Fixed script error when hovering over Incarnon Weapon upgrades in the Arsenal UI.
+
+{{ver|32.1}}
+*Fixed the Laetum missing sound FX for reloading and Incarnon Mode while a skin is equipped.
+
+{{ver|32.0.3}}
+*Fixed the Laetum gaining charges in their Incarnon form from headshots while Xata’s Whisper is active.
+
+{{ver|32}}
+;Headshot Damage Changes
+
+During playtesting, the ammo changes alone weren’t enough to significantly change things for AoE weapons. So instead of tightening these values to be overly restrictive, we chose to address other factors that make these weapons so strong, such as headshot damage. 
+
+Our approach here is two-fold, to reduce the impact of headshots for AOE weapons, but to also make precision headshots pack a larger punch overall.
+
+*Radial damage no longer gains extra headshot damage or triggers headshot conditions.
+**This is primarily targeted at the Ignis Wraith - as a “flamethrower” weapon, it’s hard to imagine a blanket of elements being precise enough to target weak points specifically. Explosive projectiles themselves can still land headshots, so there is still a reason to aim with most weapons for maximum damage.
+
+;FIXES&#58;
+*Fixed the default Arching Reticle overlapping the custom Incarnon Weapon Reticle when in Archwing.
+*Fixed Incarnon Weapon reticles being visible in Captura Scenes.
+
+{{ver|31.7.2}}
+*You can now search for Incarnon weapons in your Inventory by typing “Incarnon”.
+
+{{ver|31.6.4}}
+*Fixed the stat change for Incarnon weapons that have crit/status chance Evolution upgrades not appearing in the Arsenal.
+
+{{ver|31.6.1}}
+*Reduced clip flare for Laetum to help show underlying animation.
+
+{{ver|31.6}}
+*Updated the Incarnon Form charge gauge in the Incarnon weapon reticle to improve readability on when there is charge/when it is at full charge.
+*Updated Incarnon Weapon Evolution screen to include stat comparisons when selecting Evolution perks in Cavalero’s evolve screen. From the original known bugs list.
+*Changed Laetum’s ‘Overwhelming Attrition’ Evolution duration from 20 to 10 seconds.
+**''Overwhelming Attrition was simply too powerful to justify using the other two Tier 5 Evolutions for the Laetum. This change was made to encourage build diversity for the Laetum.'' 
+*Made some slight adjustments to framing of Incarnon weapons in Cavalero’s Evolution screen.
+*Fixed the Laetum’s "Overwhelming Attrition" Evolution perk triggering much less frequently for Clients than for Hosts. 
+**''If any projectile in the multishot group was a critical hit or status effect, the entire thing became invalid and would not get the buff for Clients.''
+*Fixed Clients gaining Incarnon Form charges added and then partially resetting and counting back up in high latency situations. 
+*Fixed the Laetum’s Evolution V ability “Devouring Attrition” not providing its 50% chance of receiving a 2000% damage buff on non-critical hits for Clients. 
+*Fixed Incarnon weapons using Skins in Incarnon form. From the original known bugs list.
+*Fixed Laetum Reaper’s Plenty Evolution applying to all equipped weapons.
+*Fixed cases of Evolution perks not working for Clients. 
+*Fixed Incarnon Evolutions UI persisting in the Loadouts screen.
+*Changed the reticle of several weapons with a charge mechanic to no longer use energy colors for their charge indicators.
+**''While it’s desirable to have the reticle of these weapons take on the energy color, it sacrifices too much clarity for the weapon charge indicator.''
+***This applies to: 
+***Laetum transmutation gauge
+
+{{ver|31.5.10}}
+*Fixed the Laetum’s Evolution V perk ‘Reaper's Plenty’ applying its ammo efficiency to all equipped weapons, instead of just the Laetum as intended.
+
+{{ver|31.5.9}}
+*Fixed the Incarnon Weapon Evolution UI elements persisting in the Loadout screen.
+*Fixed a crazy muzzle flash FX on the Laetum.
+
+{{ver|31.5.8}}
+*Fixed Cascadia Empowered triggering Overwhelming Attrition.
+
+{{ver|31.5.7}}
+*Fixed all Incarnon Evolutions that increase or reduce Critical/Status Chance not applying correctly. 
+**''Previously, the base stats were not additive, which meant that they weren’t being applied in full. For example, the Phenmor’s Survivor’s Edge Evolution IV +10% Critical Chance +10 Status Chance was only applying a fraction of that percentage boost. They will now apply properly as described in its descriptions!''
+*Fixed the Laetum’s ‘Overwhelming Attrition’ Evolution perk activating from status DOTs inflicted by the weapon.
+*''This was in contradiction to its description and original design: “On Hit that is neither Critical nor applies a Status Effect: +400% damage for 20 seconds.”''
+
+{{ver|31.5.6}}
+*Fixed script error related to special Incarnon weapon reticle.
+
+{{ver|31.5.5}}
+*Fixed Synth Charge’s effects applying to the Laetum’s Incarnon Transmutation by 200% for the full duration if you transmute it with only one bullet left in the magazine.
+*Fixed being unable to trigger Transmutation on Incarnon weapons with alt-fire/heavy attack after Host migration.
+
+{{ver|31.5.4}}
+*Added custom icon for the ‘Incarnon Challenges’ category in the in-mission Challenge Progress window.
+
+{{ver|31.5.3}}
+*Fixed script error related to checking challenge progress for Incarnon Weapons while in mission.
+
+{{ver|31.5.2}}
+*Improved the reload animations of the Laetum.
+**''Also fixes the Laetum clipping through Warfarme when not aiming down sight.''
+
+{{ver|31.5}}
+*Introduced.
+}}
+
+==See also==
+*[[Incarnon]]
+**{{Weapon|Praedos}}
+**{{Weapon|Phenmor}}
+**{{Weapon|Felarx}}
+**{{Weapon|Innodem}}
+
+{{WeaponNav}}
+[[uk:Лаєт]]
+[[fr:Laetum]]
+[[Category:Incarnon Pistols]]
+[[Category:Incarnon]]

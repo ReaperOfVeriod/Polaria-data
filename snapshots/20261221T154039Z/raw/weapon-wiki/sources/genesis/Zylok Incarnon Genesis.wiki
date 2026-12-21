@@ -1,0 +1,159 @@
+{{ResourceInfobox}}
+'''Zylok Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Zylok}} or {{Weapon|Zylok Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Zylok Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Zylok with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Zylok Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Yao Shrub|Yao Shrubs}}, and 100 {{Resource|Nacreous Pebble|Nacreous Pebbles}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''12''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+** Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+*** However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Zylok's Incarnon Form uses a separate "magazine" with each charge producing '''1''' rounds to a maximum of '''12'''. Once all ammunition is expended, the Zylok reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Zylok}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Zylok Prime|Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:SingleShotChargeExplosiveHit(xWhite).png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Charge a large single shot that deals Radial {{D|Heat}} Damage.
+| style="text-align:center;" colspan="2" | -
+|
+*Incarnon Form shoots charged explosive lasers with a '''0.6''' second charge time, inflicts pure {{D|Heat}} damage on the explosion, and explodes in a '''6''' meter radius, with increased base damage, [[Critical Chance]], and [[Status Chance]]. However direct hits no longer deals {{D|Slash}} damage, it has significantly slower [[Fire Rate]], and the explosion possesses linear [[Damage Falloff]] from 100% to 60% from central impact.
+**Incarnon Form trigger must be fully charged to fire.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Precision's Payoff''' [[File:OnHeadshotFromFullBurst(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*On Burst Headshots: Increase Base Damage by '''+20'''. Stacks up to '''3x'''.
+| style="text-align:center" | X = 76
+| style="text-align:center" | X = 30
+|
+*Stacks are generated if both shots from holding and releasing Zylok's trigger are headshots.
+*Stacks are shown as a buff, which are lost on reload or switching to Incarnon Form.
+*Incarnon Form cannot trigger burst headshots, as it has a Charge trigger instead of Duplex.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Mauler's Magazine''' [[File:CritDamageOnReloadFromEmpty(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*On Reload From Empty: Increase Base Critical Damage Multiplier by '''+1x'''. Stacks up to '''2x'''.
+| style="text-align:center" | X = 76
+| style="text-align:center" | X = 30
+|
+*Stacks are shown as a buff, which are lost when reloading from a partial magazine or on death.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize(xWhite).png|64px|center]]
+| 
+*Increase Base Magazine Capacity by '''+X'''.
+| style="text-align:center" | X = 12
+| style="text-align:center" | X = 18
+|
+*Increased Base Magazine Capacity does not affect Incarnon Form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Rapid Reinforcement''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+*'''+50%''' Reload Speed.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Void's Guidance''' [[File:LessRecoilMoreAccuracy(xWhite).png|64px|center]]
+| 
+*'''+60%''' Accuracy
+*'''-60%''' Recoil
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''20''' enemies with '''4''' or more active Status Effects
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+*Increase Base Status Chance by '''+Y%'''.
+| style="text-align:center" | X = 20%<br>Y = 20%
+| style="text-align:center" | X = 22%<br>Y = 16%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Commodore's Fortune''' [[File:HighCrit(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+| style="text-align:center" | X = 32%
+| style="text-align:center" | X = 30%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Fatal Affliction''' [[File:DamagePerActiveStatus(xWhite).png|64px|center]]
+|
+*'''+40%''' Direct [[Condition Overload (Mechanic)|Damage per Status Type]] affecting the target.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|}
+
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39.0.5}}
+*Fixed the Zylok Incarnon Bundle giving the incorrect resources to install the Incarnon Adapter.
+**Tenno who purchased the bundle prior to this hotfix will receive the correct resources via a script.
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|35.0.7}}
+*Fixed incorrect icons being used in the HUD for the Zylok Incarnon evolution buffs.
+
+{{ver|34.0.1}}
+*Fixed issues with Zylok Prime’s sound effects when transforming into Incarnon Form.
+
+{{ver|33.5}}
+*Fixed the Zylok's Incarnon Form explosion not hitting enemies within range of the explosion if they were obstructed by another enemy.
+
+{{ver|33.0.11}}
+*Fixed the Zylok’s Incarnon Form not displaying when dual wielding with a Glaive and while riding a K-drive.
+
+{{ver|33.0.4}}
+*Updated the Zylok’s Incarnon Mode VFX.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+[[Category:Incarnon Pistols]]

@@ -1,0 +1,51 @@
+{
+  "files": {
+    "ExportManifest.json": {
+      "bytes": 3951490,
+      "sha256": "f5094baef2765ee4a9c629d8fee53b75f199c4d7398281d0fd912e4ff57e421a",
+      "url": "https://content.warframe.com/PublicExport/Manifest/ExportManifest.json!00_ehMKQnsEgivLa9zKMNr0HQ"
+    },
+    "ExportRegions_en.json": {
+      "bytes": 51801,
+      "sha256": "b99bf88cc8a49f9d9317ac29495c830bc263e17f493a18d1b14cc92679248703",
+      "url": "https://content.warframe.com/PublicExport/Manifest/ExportRegions_en.json!00_2LMkf4rsSnFRCZ4bzuGQoA"
+    },
+    "ExportRelicArcane_en.json": {
+      "bytes": 3533356,
+      "sha256": "3b7769284901587e81c120a957d2ce04b8639a5c483e0fbbae224e1695689e95",
+      "url": "https://content.warframe.com/PublicExport/Manifest/ExportRelicArcane_en.json!00_8WWOnOtqSRrycsMBE7SVqg"
+    },
+    "ExportSentinels_en.json": {
+      "bytes": 12125,
+      "sha256": "355dfa44ab3fb4dbd87c49ddee0d9d80f23489f84030711d8e2c947de1f0b7ac",
+      "url": "https://content.warframe.com/PublicExport/Manifest/ExportSentinels_en.json!00_lX0FdkN24SxKllXH9ZY1mw"
+    },
+    "ExportUpgrades_en.json": {
+      "bytes": 3027926,
+      "sha256": "013f2bf1a4c0db5ab02c98ae68dbc4c8e47393a1396883d7639076223a6dd683",
+      "url": "https://content.warframe.com/PublicExport/Manifest/ExportUpgrades_en.json!00_pPJa23Hb0rU0A6uQ9U2jGQ"
+    },
+    "ExportWarframes_en.json": {
+      "bytes": 240641,
+      "sha256": "839464ac2e42883711431e950403ffda7f8136ae297c9cb644bf39284f6b6107",
+      "url": "https://content.warframe.com/PublicExport/Manifest/ExportWarframes_en.json!00_-o+iVPTB1PNWoj1nuo00qw"
+    },
+    "ExportWeapons_en.json": {
+      "bytes": 628888,
+      "sha256": "627251fdfeada5b20dcbbbbf70d17e2cef42a8ed6e523f65e3c9a3ad22e131a3",
+      "url": "https://content.warframe.com/PublicExport/Manifest/ExportWeapons_en.json!00_CoKzz7lQN9Nam0+DQ4MuLQ"
+    }
+  },
+  "index": {
+    "bytes": 494,
+    "sha256": "d39001bf3b35482407939be1545c752da742176705dfa928d446f0bf5803f6a7"
+  },
+  "indexUrl": "https://content.warframe.com/PublicExport/index_en.txt.lzma",
+  "notes": [
+    "The index contains versioned hashed asset names; refresh it to discover current manifest URLs.",
+    "Official export data is not a damage simulator and may omit runtime mechanics or enemy data.",
+    "Check upstream terms before redistributing game-derived data."
+  ],
+  "retrievedAtUnix": 1797867664,
+  "source": "Digital Extremes WARFRAME Public Export"
+}
