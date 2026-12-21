@@ -1,0 +1,158 @@
+{{ResourceInfobox}}
+'''Dera Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Dera}} or {{Weapon|Dera Vandal}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Dera Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Dera with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+* Installing the Dera Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 80 {{Resource|Eevani}}, and 70 {{Resource|Ueymag}}.
+** When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+* Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''25''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+** Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+** Individual [[Multishot]] bullets can build charges.
+* Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+* Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+* Instead of drawing ammunition from its reserves, the Dera's Incarnon Form uses a separate "magazine" with each charge producing '''2''' rounds to a maximum of '''50'''. Once all ammunition is expended, the Dera reverts to its normal form.
+** Incarnon Form's magazine is '''not''' affected by mods.
+** Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+** Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm|disarmed]]. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Dera}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Dera Vandal}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:ShortRangeBeams(xWhite).png|64px|center]]
+| 
+* Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+* Fire high power beams and gain {{D|Magnetic}} Damage.
+| style="text-align:center;" colspan="2" | -
+| 
+* Fires lasers that inflict {{D|Magnetic}} damage. Gains 3 [[Punch Through]] and [[Damage]], [[Critical Chance]], and [[Critical Multiplier]] are increased, but [[Status Chance]] and [[Fire Rate]] are lowered.
+* Despite the Incarnon form description saying it fires beams, it is <u>not</u> a [[Continuous Weapon|Beam Weapon]].
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Crimson Overture''' [[File:DamageAmmoEfficiencyOnKill(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+X'''.
+* On Kill: '''+25%''' [[Ammo Efficiency]] for '''5s'''. Stacks up to '''3x'''.
+| style="text-align:center" | X = 8
+| style="text-align:center" | X = 6
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Paragon Essence''' [[File:WeaponStatusProcFireRate(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+X'''.
+* On Status Effect: '''+5%''' [[Fire Rate]] for '''5s'''. Stacks up to '''6x'''.
+| style="text-align:center" | X = 6
+| style="text-align:center" | X = 4
+|
+* Fire Rate bonus stacks additively with other fire rate bonuses such as {{M|Speed Trigger}}.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance''' [[File:LessRecoilMoreAccuracy(xWhite).png|64px|center]]
+| 
+* '''+50%''' [[Projectile Speed]]
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize(xWhite).png|64px|center]]
+| 
+* Increase Base [[Magazine Capacity]] by '''+X'''
+| style="text-align:center" | X = 22
+| style="text-align:center" | X = 30
+|
+*Increased Base Magazine Capacity does not affect Incarnon Form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Evolved Autoloader''' [[File:RestoreAmmoPickUpAmountToCapacity(xWhite).png|64px|center]]
+| 
+*'''+50%''' Magazine Reloaded per second when Holstered.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''30''' enemies afflicted with '''4''' or more Status Effects
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Deathtrap Trigger''' [[File:CritChanceCritDamage(xWhite).png|64px|center]]
+|
+* Increase Base [[Critical Chance]] by '''+14%'''
+* Increase Base [[Critical Damage]] Multiplier by '''+X'''
+| style="text-align:center" | X = 0.6x
+| style="text-align:center" | X = 0.4x
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''High Ground''' [[File:CritDamageWhenCritChanceIsBelowX(xWhite).png|64px|center]]
+|
+* Increase Base [[Critical Chance]] by '''25%''' of current [[Status Chance]], up to '''35%'''.
+| colspan="2" style="text-align:center" | -
+|
+* For Non-Incarnon Dera Vandal, +366.7% Status Chance is needed to max out the Critical Chance bonus.
+* For Incarnon Dera Vandal and Non-Incarnon Dera, +536.4% Status Chance is needed to max out the Critical Chance bonus.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Elemental Balance''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+* Increase Base [[Status Chance]] by '''+X%'''
+| style="text-align:center" | X = 18%
+| style="text-align:center" | X = 14%
+| style="text-align:center" | -
+|}
+
+==Notes==
+* Incarnon transformation doesn't override equipped skins.
+
+== Tips ==
+* For the Evolution IV challenge, {{Arcane|Secondary Encumber}}, {{WF|Voruna}}'s {{A|Fangs of Raksh}}, {{WF|Citrine}}'s {{A|Fractured Blast}} and {{A|Prismatic Gem}}, and {{WF|Koumei}}'s Passive, {{A|Kumihimo}} and {{A|Bunraku}} are effective at spreading numerous status effects. Consider reducing {{Stat|Ability Strength}} so these abilities do not take away Dera's kills.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|44.1.3}}
+*Ammo Efficiency is now capped at 75%. 
+**For those unfamiliar with the Ammo Efficiency mechanic, this means only 1 in 4 shots will consume ammo. 
+**This applies to Ammo Efficiency increases from multiple sources — they will only increase the stat up to this cap. 
+**The Ammo Efficiency cap applies to all equipment that uses Ammo, including Necramechs and Amps.
+*Incarnon Evolution “Crimson Overture” (Dera)
+**<u>Was:</u> On Kill: +20% Ammo Efficiency for 5 seconds. Stacks up to 4x.
+**<u>Now:</u> On Kill: +25% Ammo Efficiency for 5 seconds. Stacks up to 3x.
+*Note: ''the increase to Base Damage is unchanged.''
+
+{{ver|39.1}}
+*Fixed the Incarnon forms for the Dera Vandal not functioning as intended.
+
+{{ver|38.0.8}}
+*Fixed Dera Incarnon's "Crimson Overture" Evolution applying to your equipped Secondary weapon as well.
+
+{{ver|37.0.7}}
+*Fixed Dera Vandal’s Incarnon Evolution III perks using the wrong names for their buff descriptions (switched “Swift Deliverance” and “Extended Volley”).
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+*Adjusted the Dera Incarnon’s end point VFX to be a bit smaller so that it doesn’t get mistaken as an AOE.
+*Fixed swapping Perks in the Incarnon Evolution UI for the Dera not updating correctly in the stats UI. 
+
+{{ver|37}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]

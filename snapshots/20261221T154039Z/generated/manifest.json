@@ -1,0 +1,35 @@
+{
+  "counts": {
+    "companions": 34,
+    "enemies": 885,
+    "modNamesWithDuplicates": 134,
+    "mods": 1604,
+    "warframes": 121,
+    "weaponNamesWithDuplicates": 10,
+    "weapons": 846
+  },
+  "enemyWikiManifestSha256": "eef041c2df1559790295fd4e5bb4a962e0fd8b08d8f6cb9137fec188077a2a8a",
+  "normalizedCatalog": {
+    "file": "catalog.json",
+    "bytes": 2989538,
+    "sha256": "5bb31a3b3a50c68600ecdc15ad165df575a4652e0c26c5e0f36954a8c3d1cf24"
+  },
+  "normalizedEnemyCatalog": {
+    "bytes": 391918,
+    "file": "enemies.json",
+    "sha256": "bcb7b8dd3b572c6203fe4686cb0ae85355e7790350770e7192d8cb7893aae402"
+  },
+  "schemaVersion": 1,
+  "upstreamManifestSha256": "98ee3067c26846fc38a6cc6926fb449d0d2f682cd47d91e95e30cd66f32f76c8",
+  "upstreamRetrievedAtUnix": 1797867664,
+  "weaponWikiModules": {
+    "Weapons_melee.lua": "633f674dc86fb9d511b5760bd9f20721ac8ed97d478aa7f9b9c9ca52326e0edf",
+    "Weapons_primary.lua": "4df3199cc9233c20f93c13944126e3ebd47e805bd196e31f05a6495df216e21c",
+    "Weapons_secondary.lua": "ae871e3a6f3279551f8cc5cb4f3c20d93e619d7c8f1d18e306b18c50bc2c0e41"
+  },
+  "scopeFilter": {
+    "id": "polaria-content-scope-v2",
+    "removedNecramechCompatibleMods": 28,
+    "removedNecramechWeapons": 2
+  }
+}

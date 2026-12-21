@@ -1,0 +1,149 @@
+{{ResourceInfobox}}
+'''Gammacor Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Gammacor}}, or {{Weapon|Synoid Gammacor}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Gammacor Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Gammacor with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+* Installing the Gammacor Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Ueymag}}, and 80 {{Resource|Lamentus}}.
+** When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+* Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''15''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+** Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+** As a [[Continuous Weapon]], [[Multishot]] applies a damage multiplier rather than extra damage instances, and thus does not assist in charging.
+* Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+* Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+* Instead of drawing ammunition from its reserves, the Gammacor's Incarnon Form uses a separate "magazine" with each charge producing '''1''' rounds to a maximum of '''15'''. Once all ammunition is expended, the Gammacor reverts to its normal form.
+** Incarnon Form's magazine is '''not''' affected by mods.
+** Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+** Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Gammacor}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Synoid Gammacor|Synoid}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:ProjectileBombFreezeProc(xWhite).png|64px|center]]
+| 
+* Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+* Fires projectiles that pull enemies into a {{D|Cold}} Damage explosion.
+| style="text-align:center;" colspan="2" | -
+| 
+* Incarnon Form shoots semi-automatic projectiles that deal guaranteed {{D|Impact}} proc on direct impacts, then pulls and staggers enemies within '''5''' meters for '''1.2''' seconds before exploding, inflicting pure '''760''' {{D|Cold}} damage with a guaranteed {{D|Cold}} proc on the explosion. However it has significantly slower [[Fire Rate]] and the explosion possesses [[Damage Falloff]] from 100% to 70% from central impact.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Sage's Resolve''' [[File:DamageAndMultishotWithActiveChanneledAbility(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+10'''.
+* With [[Channeled Abilities|Channeled Ability]] Active: '''+25%''' Multishot.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Infused Shots''' [[File:DamageWithEnergySpent(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+6'''.
+* On 50 Energy Spent: Increase Base Damage by '''+5''' for '''10s'''. Stacks up to '''4x'''.
+| colspan="2" style="text-align:center" | -
+|
+* All stacks are removed after the most recent one expires. Gaining a stack will refresh the duration of all stacks.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Evolved Autoloader''' [[File:ReloadWhileHolstered(xWhite).png|64px|center]]
+| 
+* '''+50%''' Magazine Reloaded/s when Holstered
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Moonrise Velocity''' [[File:MoreRange(xWhite).png|64px|center]]
+| 
+*'''+8''' Range 
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize(xWhite).png|64px|center]]
+| 
+*Increase Base Magazine Capacity by '''+40'''.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''30''' enemies while airborne
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Critical Parallel''' [[File:CritChanceCritDamage(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+*Increase Base Critical Damage Multiplier by '''+0.2x'''.
+| style="text-align:center" | X = 20%
+| style="text-align:center" | X = 10%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+*Increase Base Status Chance by '''+Y%'''.
+| style="text-align:center" | X = 12%<br>Y = 10%
+| style="text-align:center" | X = 6%<br>Y = 6%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Elemental Balance''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+*Increase Base Status Chance by '''+X%'''.
+| style="text-align:center" | X = 20%
+| style="text-align:center" | X = 10%
+| style="text-align:center" | -
+|}
+
+==Notes==
+
+==Known Bugs==
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|38.5}}
+*Fixed Gammacor Incarnon not using the “Fire Manual Trigger Weapons Continuously” toggle.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|34}}
+*Fixed the Evolution IV challenge (Kill 40 enemies while airborne) for the Gammacor Incarnon (base and Synoid) tracking kills while not in the air as required.
+
+{{ver|33.6.5}}
+*Fixed the Gammacor Incarnon not clearing its charges when reverting back to its non-Incarnon form.
+
+{{ver|33.6.4}}
+*Charging the Incarnon Transmutation gauge is now twice as fast!
+*Increased the explosion damage of its Incarnon projectile from 620 to 660 (Synoid from 760 to 800). 
+*Increased the Critical Chance bonus from Evolution IV Perk 1 (Critical Parallel) from 18% to 20% (Synoid from 6% to 10%). 
+*Increased the Critical Chance from Evolution IV Perk 2 (Survivor's Edge) from 10% to 12% (Synoid from 4% to 6%) and the Status Chance from 6% to 10% (Synoid from 4% to 6%). 
+*Increased the Status Chance from Evolution IV Perk 3 (Elemental Balance) from 12% to 20% (Synoid from 6% to 10%). 
+*Fixed the “Incarnon Form” text missing from the bottom right UI elements for the Gammacor and Synoid Gammacor while in Incarnon Form.
+
+{{ver|33.6}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[fr:Gammacor Genesis Incarnon]]
+[[Category:Incarnon Pistols]]

@@ -1,0 +1,160 @@
+{{ResourceInfobox}}
+'''Vectis Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Vectis}} or {{Weapon|Vectis Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Vectis Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Vectis with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the {{PAGENAME}} requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 80 {{Resource|Eevani|Eevani}}, and 150 {{Resource|Saggen Pearl|Saggen Pearls}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants '''5,000''' [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+====Overview====
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Incarnon Form is activated by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''5''' weakpoint hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form, but total Incarnon charges will be reduced if activating with a partial gauge.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+**Note that one must unzoom to activate Incarnon form, since pressing Alternate Fire while zoomed will instead toggle the zoom level. 
+*Instead of drawing ammunition from its reserves, the Vectis's Incarnon Form uses a separate "magazine" with each charge producing '''10''' rounds to a maximum of '''45'''. Once all ammunition is expended, the Vectis reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+{{Clr}}
+
+=== Evolutions ===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Vectis}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Vectis Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:HeadshotsExplodeRadialSpheres(xWhite).png|64px|center]]
+|
+* Weakpoint hits charge Incarnon Transmutation; alt fire transmutes. Switching back will expend any remaining charge.
+* Fire slowing projectiles that explode on headshot
+| style="text-align:center" | -
+| style="text-align:center" | -
+|
+* Incarnon Form has higher [[Critical Chance]], but with reduced [[Fire Rate]] and can no longer [[Punch Through]].
+* Fires projectiles which deal '''150''' {{D|Cold}} direct hit damage, then embed an orb which instantly deals an additional '''25''' {{D|Cold}} AoE damage in a '''~0.5m''' radius with a guaranteed {{D|Cold}} proc. On body shots, the orb remains embedded for '''2.5s''', dealing another '''2''' ticks of '''25''' AoE damage before disappearing. On headshots, the orb instead explodes after a '''0.4s''' delay, dealing '''2''' simultaneous hits of '''150''' {{D|Cold}} damage in a '''6.7m''' AoE, each with a guaranteed {{D|Cold}} proc.
+** Direct hit, orb embed, and orb AoE explosion damage are all affected by EVO2's base damage increase.
+*** Also affected as expected by all modded bonuses, such as multishot, base damage, elemental damage, critical / status stats, etc.
+** Forced {{D|Cold}} procs cannot be changed with elemental mods.
+** Orb embed and explosion damage do not increase sniper combo, but are affected by the sniper combo damage multiplier.
+** Projectiles have a flight speed of '''300m/s'''.
+*** As the weapon is normally hitscan, it is unable to equip {{M|Terminal Velocity}}.
+** Headshot AoE has '''70%''' damage falloff, dealing '''30%''' damage at the edge of its range.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped.
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Inciting Incident''' [[File:IncreasedFireRateWithActiveChanneledAbility(xWhite).png|64px|center]]
+| 
+* Increase Base Damage by '''+X'''.
+* With Channeled Ability Active: '''+2''' Punch Through
+| style="text-align:center" | X = 100
+| style="text-align:center" | X = 200
+| 
+* Punch Through is locked to 0 in Incarnon Form, meaning the Channeled Ability bonus from this evolution applies only in the base form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Lone Enforcer''' [[File:XMultishotNoEnemiesWithinYm(xWhite).png|64px|center]]
+| 
+* Increase Base Damage by '''+X'''.
+* '''+25%''' Multishot if no enemies are within 5m.
+| style="text-align:center" | X = 75
+| style="text-align:center" | X = 150
+|
+* Multishot bonus is additive with {{M|Split Chamber}} and similar bonuses.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''100''' enemies with this weapon's Incarnon Form.
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Rapid Reinforcement''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+* '''+60%''' Reload Speed.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Marksman's Hand''' [[File:LessRecoil(xWhite).png|64px|center]]
+| 
+* '''-60%''' Recoil.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Silent Running''' [[File:ShotsAreSilent(xWhite).png|64px|center]]
+| 
+* Reduce the chance an enemy will hear gunfire by '''100%'''.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''30''' enemies that are at least 40m away.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Deadhead''' [[File:HeadshotDamage(xWhite).png|64px|center]]
+| 
+* '''+25%''' Headshot Damage.
+| colspan="2" style="text-align:center" | -
+|
+* Bonus is additive with Vectis's Scope bonus, {{M|Target Acquired}}, {{Arcane|Primary Deadhead}}, and similar bonuses.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Critical Parallel''' [[File:CritChanceCritDamage(xWhite).png|64px|center]]
+| 
+*Increase Base Critical Chance by '''+X'''.
+*Increase Base Critical Damage Multiplier by '''+0.5x'''.
+| style="text-align:center" | X = 10%
+| style="text-align:center" | X = 8%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:GainStatusChanceOfCritChance(xWhite).png|64px|center]]
+| 
+* Increase Base [[Status Chance]] by '''30%''' of current [[Critical Chance]], up to '''40%'''
+| colspan="2" style="text-align:center" | -
+|
+* Maximum Base Status Chance increase is gained at '''134%''' total Critical Chance, requiring '''+345%''' Critical Chance to reach.
+** Critical chance from {{M|Primary Acuity}} does not work, however {{M|Galvanized Scope}} does.
+|}
+
+==Notes==
+
+* The headshot explosion does not trigger an [[Extra Hit]] from sources like {{WF|Saryn}}'s {{A|Toxic Lash}} (which may be a bug) or {{WF|Oraxia}}'s {{A|Silken Stride}} (because it doesn't work on any Incarnon form).
+
+==Tips==
+
+==Known Bugs==
+*EVO2's base damage increase is applied a second time for the Total Damage stat in the arsenal UI (in-mission damage is not affected). The damage value for each individual damage type will be correctly calculated based on the damage bonus applying once.
+*EVO4 Survivor's Edge does not appear to apply its bonus for the Incarnon form's radial attack portion when modding for {{D|Blast}} specifically. However, this is just a UI bug in the Arsenal: the bonus applies correctly during gameplay.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|43.5.3}}
+*Fixed the Vectis (Prime) not having a fully reloaded magazine after exiting Incarnon Form.
+
+{{ver|43.5}}
+*Fixed the Vectis Incarnon Form benefitting from Primed Chamber on every shot.
+
+{{ver|43.0.5}}
+*Fixed explosion kills from the Vectis' Incarnon Forms not counting towards the "Kill 100 Enemies" challenge.
+
+{{ver|43.0.4}}
+*Increased the Vectis Incarnon "Lone Enforcer" Evolution's stats as follows:
+**Increased Base Damage from +50 to +75 (+100 to +150 for Vectis Prime).
+**Increased Multishot from 20% to 25%.
+*Increased the Vectis Incarnon form's projectile speed from 200 to 300.
+
+{{ver|43}}
+*Introduced.
+}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]

@@ -1,0 +1,185 @@
+{{ResourceInfobox}}
+'''Destreza Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Destreza}} or {{Weapon|Destreza Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Destreza Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Destreza with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the {{PAGENAME}} requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Dracroot}}, and 60 {{Resource|Rune Marrow}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants '''5,000''' [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by building [[Melee Combo]] to 6x, then using a [[Heavy Attack]], a [[Slam Attack]] or a [[Heavy slam|Heavy Slam Attack.]] Once activated, the Incarnon form lasts for '''180''' seconds.
+** Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[Disarm|disarmed]]. However, Incarnon Form is removed upon [[death]].
+** Despite the in-game description only listing Heavy Attacks (and consequently Heavy Slams) as able to activate Incarnon Form, non-Heavy Slams may be used as well and may be preferred as they do not reduce your Melee Combo. This behavior is shared by all melee Incarnon weapons released since [[Thalys]], which also includes [[Obex Incarnon Genesis|Obex]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable colspan="1" style="white-space: nowrap;" | {{Weapon|Destreza}}
+! class=unsortable colspan="1" style="white-space: nowrap;" | {{Weapon|Destreza Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:VoidScytheTier0(xWhite).png|64px|center]]
+|
+*Reach '''6x''' Combo and then [[Melee#Heavy Attack|Heavy Attack]] to activate Incarnon Form.
+*Heavy Attacks summon 5 spectral rapiers with that fly forward for 2 seconds.
+** '''+100%''' Melee Damage
+** '''+20%''' [[Sprint Speed]]
+** '''+20%''' [[Maneuvers#Parkour Velocity|Parkour Velocity]]
+** '''+10%''' {{D|Puncture}} Damage per Heavy Attack kill, up to '''300%''' while transformed
+| style="text-align:left"  style="white-space: nowrap;" | 
+<u>5x Spectral Rapiers</u><br>
+Base Damage: 711<br>
+Crit Chance: 28%<br>
+Crit Mult: 2.0x 
+| style="text-align:left"  style="white-space: nowrap;" | 
+<u>5x Spectral Rapiers</u><br>
+Base Damage: 765<br>
+Crit Chance: 32%<br>
+Crit Mult: 3.0x 
+|
+* Rapiers seems to use Heavy Attack damage calculation, dealing damage equal to weapon damage times the standard <u>4.5x [[heavy attack multiplier]]</u> for [[Rapier]]-type weapons.
+** Like standard [[Rapier]] Heavy Attacks, the spectral rapier projectiles will apply forced {{D|Slash}} and {{D|Impact}} procs on hit. 
+** Mods to melee damage, elemental damage, status damage, faction damage, critical damage, critical chance, and status chance <u>will all</u> affect spectral rapiers, including the damage and {{D|Puncture}} bonuses from Incarnon Form. 
+*** Damage calculations that only activate on Heavy Attacks, like the [[Combo Multiplier]], applying {{M|True Steel}} at 2x, and Melee Damage on Heavy Attack stat from mods like {{M|Killing Blow}}, will not activate, except when Destreza's user is in a [[Melee#Wind_Up|Heavy Attack Wind Up]] animation.
+* Spectral rapiers last for 2 seconds before disappearing, but their flight speed can be increased by increasing weapon [[Attack Speed]]. 
+** Each spectral rapier has [[Punch Through|Infinite Punch Through]] and no falloff. 
+* Spectral rapier kills count for the conditions of the {{D|Puncture}} bonus and Weighted Impetus. 
+** However, kills made by status effects are not counted, even if inflicted by a Heavy Attack. 
+** Due to how [[Damage#Physical_Damage|physical damage]] is calculated, the base {{Weapon|Destreza}} receives more damage from {{D|Puncture}} bonuses than the {{Weapon|Destreza Prime|Prime}} does, due to having higher base {{D|Puncture}} damage.
+** Bonus {{D|Puncture}} damage is reset when Incarnon Form expires. 
+|
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Weighted Impetus''' [[File:HeavyAttackKillsGrantWindupSpeed(xWhite).png|64px|center]]
+| 
+* Increase Base Damage by '''+X'''
+* On Heavy Attack Kill: '''+100%''' Heavy Attack Wind Up Speed for '''8s'''
+| style="text-align:center" | X = 50
+| style="text-align:center" | X = 40
+|
+* Heavy Attack Wind Up Speed bonus is additive to other sources of Heavy Attack Wind Up Speed such as {{M|Killing Blow}}.
+* Bonus base damage is not applied to the melee or the spectral rapiers.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Piercing Stature''' [[File:StatusChanceBasedOnModdedPunctureDamage(xWhite).png|64px|center]]
+| 
+* Increase Base Damage by '''+X'''
+* On {{D|Puncture}} Status Effect: Gain '''+20%''' Status Chance for '''6''' seconds. Stacks '''5x'''
+| style="text-align:center" | X = 50
+| style="text-align:center" | X = 40
+|
+* Status Chance bonus is additive to other sources of Status Chance such as {{M|Melee Prowess}} and {{M|Weeping Wounds}}.
+* Stacks have independent timers, and the oldest one is replaced when a {{D|Puncture}} proc occurs while at 5 stacks. 
+* Bonus base damage is not applied to the melee or the spectral rapiers.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Activate this weapon's Incarnon form '''6''' times in a mission
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Orokin Reach''' [[File:MoreRange(xWhite).png|64px|center]]
+| 
+* '''+1''' Range
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Overhand''' [[File:IncarnonHeavyEfficiency(xWhite).png|64px|center]]
+| 
+* Base Heavy Attack Efficiency set at '''30%'''
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Adept Reflexes''' [[File:InitialComboCount(xWhite).png|64px|center]]
+| 
+* '''+20''' Initial Combo
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Reach 10x [[Combo Multiplier]] 10 times.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Absolute Dominion''' [[File:HighStatus(xWhite).png|64px|center]]
+| 
+* Increase Base Status Chance by '''+X'''
+| style="text-align:center" | X = 20%
+| style="text-align:center" | X = 16%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Critical Forte''' [[File:IncarnonBonusCritDamage(xWhite).png|64px|center]]
+| 
+* Increase Base Critical Multiplier by '''+X'''
+| style="text-align:center" | X = 1.2x
+| style="text-align:center" | X = 0.6x
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Decisive Stature''' [[File:ConvertStatusChanceToCritChance(xWhite).png|64px|center]]
+| 
+* Increase Base Critical Chance by '''25%''' of current Status Chance, up to '''35%'''
+| colspan="2" style="text-align:center" | -
+| style="text-align:left" | 
+* The maximum effect is reached when weapon status chance is at 140%.
+** {{Weapon|Destreza}} requires +900% status chance to hit max, for a base crit chance of 63%.
+** {{Weapon|Destreza Prime}} requires +600% status chance to hit max, for a base crit chance of 67%.
+|}
+
+==Notes==
+*Heavy attack projectiles always move parallel to the X axis and therefore cannot be aimed down or up.
+*Heavy attack projectiles have a set duration of ~2 seconds.
+**Projectile Speed scales with attack speed. Investing into high attack speed increases how far projectiles can reach before disappearing.
+*Currently, normal slams can trigger the Incarnon mode activation.
+*Reaching a 10x combo multiplier is tracked regardless of whether you start from 0x or drop down to 10x from a higher multiplier.
+*The "Heavy Attack kills" trigger of Weighted Impetus and Incarnon Form's bonus {{D|Puncture}} damage is activated when the direct damage of a Heavy attack or spectral daggers gets a kill. However, a kill resulting from status damage from the forced procs of either will not count. 
+*Heavy attack projectiles trigger "On Heavy Attack" effects only during the Heavy Attack Wind Up animation.
+**This includes effects like applying the [[Combo Multiplier]] and doubling the effect of {{M|True Steel}} and its variants.
+**The above bonuses ''will apply'' to projectiles that have been already launched if the Destreza user is in the Wind Up animation while the projectiles connect. For this reason, increasing the speed of the Wind Up animation may be less desirable than usual. 
+*Spectral rapiers are affected by [[Damage Vulnerability]], including melee-specific vulnerability from {{A|Paralysis}}.
+*Base damage of spectral rapiers is the same with or without damage bonuses from EVO2.
+*Heavy attack projectiles do not trigger {{Arcane|Melee Influence}} buff nor a spread when the buff is active.
+*Heavy attack projectiles are not affected by {{Arcane|Melee Duplicate}}.
+
+==Tips==
+*[[Melee Combo|Combo Multiplier]] applies while the user is still in the Heavy Attack Wind Up animation, which lasts for only a few moments after the spectral rapiers spawn. This means that while heavy attacking with combo, the user should position themselves such that travel time for the rapiers is minimized in order to maximize damage output by the rapiers. 
+*{{M|Condition Overload}} can be a good choice for builds that make use of the spectral rapiers, as each projectile inflicts a forced {{D|Impact}} and {{D|Slash}} proc, priming that target for any other projectiles in the wave with at least two statuses, and with a high chance of inflicting {{D|Puncture}} for a third type. 
+*When using {{Arcane|Melee Doughty}}, the bonus puncture damage is enough to enable using elemental damage while still receiving +10x CD when increasing base status chance via the Evolution IV bonus and using mods like {{M|Weeping Wounds}} and {{M|Galvanized Elementalist}}.
+**Abilities that are coded as an [[Extra Hit]] like {{A|Toxic Lash}} and {{A|Xata's Whisper}} can increase the weapon's direct damage and inflict additional statuses without negatively affecting the weapon's damage distribution for the purposes of {{Arcane|Melee Doughty}}.
+*Forced {{D|Slash}} status procs from the spectral rapiers proc {{M|Relentless Combination}} and can help keep a heavy attack build at 12x when paired with heavy attack efficiency.
+*All of the effects of {{WF|Voruna}}'s {{A|Shroud of Dynar}} apply to each of the spectral rapiers, including causing the rapiers to inflict a second forced {{D|Slash}} proc.
+**Counting the hits from the spectral rapiers alongside the weapon itself, this allows for up to 12 forced {{D|Slash}} procs per heavy attack while {{A|Shroud of Dynar}}'s buff is active.
+**The held effect of {{A|Lycath's Hunt}} can further enable Destreza Incarnon by increasing heavy attack efficiency. 
+*It is possible to start at a 6x combo multiplier by raising [[Melee_Combo#Initial_Combo|Initial Combo]] to 100 or above. 
+**EVO3 Adept Reflexes (+20 initial combo), combined with the {{M|Corrupt Charge}} melee mod (+30), the {{M|Ready Steel}} aura mod (+24), and a [[Riven Mods|Riven Mod]] with at least +26 Initial Combo will start the weapon at 6x multiplier, thereby making an Incarnon Transformation available at all times. 
+*EVO4 Decisive Stature is more suited to the {{Weapon|Destreza Prime}} due to its higher base status chance. When maxed out, Destreza Prime would have 64% ''base'' critical chance, while the same buffs on the base Destreza yield only a 50.4% base crit chance.
+** Decisive Stature is maxed out when the weapon's final status chance is 140%. On the Destreza Prime, this requires 600% added status chance.
+*** Piercing Stature maxes out at 100% Status Chance, {{M|Galvanized Elementalist}} with 120% Status Chance, {{M|Jugulus Barbs}} has 60%, and {{M|Weeping Wounds}} offers 40% per combo tier. With all of these factors combined, Decisive Stature's bonus can be maxed out at 8x combo or above.
+
+
+==Known Bugs==
+*Destreza Incarnon's projectiles from heavy attack intermittently don't spawn.
+**This appears to be primarily a bug within Simulacrum.
+*Incarnon transformation sometimes do not occur if the heavy attack meant to transform the weapon is part of a chain of attacks. Ending the current combo and then heavy attacking seems to work. 
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|43.0.7}}
+*Fixed the Base Damage added from the Destreza Incarnon's Evolution I and II not being reflected in the Arsenal stats. (This was a UI-only issue).
+*Fixed the Destreza's Incarnon dioramas being too zoomed in.
+
+{{ver|43.0.4}}
+*Fixed the Destreza Incarnon Evolution III challenge tracking progress off of any Incarnon (instead of just the Destreza).
+
+{{ver|43}}
+*Introduced.
+}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
