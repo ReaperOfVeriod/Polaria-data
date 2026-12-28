@@ -1,0 +1,152 @@
+{{ResourceInfobox}}
+''' Furis Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Furis}} or {{Weapon|1=Mk1-Furis}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|1=Furis Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Furis with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+* Installing the Furis Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Yao Shrub|Yao Shrubs}}, and 80 {{Resource|Lamentus}}.
+** When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+* Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''20''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+** Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+** Individual [[Multishot]] bullets can build charges.
+* Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+* Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+* Instead of drawing ammunition from its reserves, the Furis's Incarnon Form uses a separate "magazine" with each charge producing '''14''' rounds to a maximum of '''280'''. Once all ammunition is expended, the Furis reverts to its normal form.
+** Incarnon Form's magazine is '''not''' affected by mods.
+** Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+** Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Furis}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Mk1-Furis}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | '''Incarnon Form''' [[File:IncarnonFormFatBeamOfFire(xWhite).png|64px|center]]
+| 
+* Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+* Fire a wide {{D|Heat}} Damage beam.
+| style="text-align:center;" colspan="2" | -
+| 
+* Incarnon Form fires a short-ranged, wide {{Weapon|Klamora Prism}}-like beam that deals pure {{D|Heat}} damage and has significantly increased base damage, [[Critical Chance]], [[Critical Multiplier]], [[Status Chance]], and [[Fire Rate]], but has linear [[Damage Falloff]] from 100% to 80% from 10m to 16m target distance and has a maximum range of '''16''' meters.
+** Due to not being able to be equipped with {{M|Ruinous Extension}}, its damage falloff is affected by [[Projectile Speed]], but the beam length isn't. Thus, it is possible to completely negate falloff with sufficient Projectile Speed.
+** The beam has no innate punch-through effect.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped.
+|-
+! rowspan="2 | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Haven Foray''' [[File:DamageAndIncreasedDamageWithOvershields(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+X'''.
+* With Overshields: Increase Base Damage by '''+30'''.
+| style="text-align:center" | X = 28
+| style="text-align:center" | X = 34
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Stormburst''' [[File:DamageAndOnHittingEnemyAffectedByElectricity(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+X'''.
+* On hitting enemies affected by {{D|Electricity}} Status: '''+0.4''' Multishot for '''2s'''. Stacks up to '''3x'''.
+| style="text-align:center" | X = 28
+| style="text-align:center" | X = 34
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''100''' enemies with this weapon's Incarnon Form.
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Practiced Grip''' [[File:MoreAccuracy(xWhite).png|64px|center]]
+| 
+* Increase Accuracy by '''+50%'''
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize(xWhite).png|64px|center]]
+| 
+* Increase Base Magazine Capacity by '''+25'''.
+| colspan="2" style="text-align:center" | -
+| 
+* The bonus does not apply to the Incarnon form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Executioner's Fortune''' [[File:ChanceToReplenishMagOnHeadshot(xWhite).png|64px|center]]
+| 
+* On Headshot: '''10%''' chance for Instant Reload
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Kill '''30''' enemies afflicted with '''4''' or more status effects
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Headcracker''' [[File:OnHeadshotFireRateForXSecs(xWhite).png|64px|center]]
+|
+* On Headshot: +'''5%''' Fire Rate for '''2s'''. Stacks up to '''10x'''.
+| colspan="2" style="text-align:center" | -
+| 
+* This effect has a 50% chance of activating.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Prelude of Might''' [[File:CritDamageWhenCritChanceIsBelowX(xWhite).png|64px|center]]
+|
+* With Critical Chance below '''40%''': Increase Base Critical Damage Multiplier by '''+3x'''.
+| colspan="2" style="text-align:center" | -
+|
+* Condition is affected by the critical chance increase effect of {{D|Puncture}} status.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Elemental Balance''' [[File:HighStatus(xWhite).png|64px|center]]
+| 
+* Increase Base Status Chance by '''+X%'''.
+| style="text-align:center" | X = 28%
+| style="text-align:center" | X = 39%
+| style="text-align:center" | -
+|}
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|34.0.7}}
+*Fixed Clients receiving self-damage while shooting the Furis in Incarnon Form inside of a bullet attractor field (notably Xaku’s Whisper).
+
+{{ver|33.6}}
+*Fixed Furis’ Haven Foray Incarnon perk not applying its bonus damage from Overshields.
+
+{{ver|33.5.4}}
+*Fixed blinding VFX occurring when dual wielding the Furis Incarnon with a Glaive weapon.
+
+{{ver|33.5}}
+*Updated the description for Furis’ “Stormburst” Evolution I perk to better explain how it is triggered: 
+**''Was: Increase Damage by +28 (Furis) / +34 (Mk1). On Hit with Electricity: +40% multishot for 2s. Stacks up to 3x.''
+**''Now: Increase Damage by +28 (Furis) / +34 (Mk1). '''On hitting enemies affected by Electricity Status:''' +40% multishot for 2s. Stacks up to 3x.''
+*Fixed Furis’ Incarnon Form causing self-damage when shooting an enemy that is affected by Scourge’s Alt-Fire.
+
+{{ver|33.0.11}}
+*Fixed attachments not showing while riding a K-Drive (and secondary is equipped) on the Furis with Incarnon Geneses.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon Geneses]]
+[[Category:Incarnon]]
+[[Category:Update 33]]
+[[Category:Incarnon Pistols]]

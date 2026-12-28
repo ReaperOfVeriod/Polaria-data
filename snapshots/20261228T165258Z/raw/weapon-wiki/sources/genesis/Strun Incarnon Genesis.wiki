@@ -1,0 +1,179 @@
+{{ResourceInfobox}}
+''' Strun Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Strun}}, {{Weapon|Strun Wraith}}, {{Weapon|Strun Prime}}, or {{Weapon|Mk1-Strun}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Strun Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Strun with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Strun Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 60 {{Resource|Rune Marrow}}, and 60 {{Resource|Tasoma Extract}}. 
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''40''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Strun's Incarnon Form uses a separate "magazine" with each charge producing '''1''' rounds to a maximum of '''40'''. Once all ammunition is expended, the Strun reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Strun}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Mk1-Strun|Mk-1}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Strun Wraith|Wraith}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Strun Prime|Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormExplosiveSlugs.png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Fire staggering explosive projectiles.
+| style="text-align:center;" colspan="4" | -
+| 
+*Incarnon Form fires explosive shots with a '''4''' meter area of effect that deals primarily {{D|Blast}} damage, with much higher [[Critical Chance]], [[Critical Multiplier]], and [[Status Chance]]. However, it loses shotgun [[multishot]] mechanics and has a base multishot of 1, the [[Fire Rate]] is reduced, has much lower base damage, and the explosion possesses [[Damage Falloff]] from 100% to 80% from central impact.
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Complete a solo mission with this weapon equipped.
+|-
+! rowspan="2 | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Tenno Targeting''' [[File:PunchThroughWithOvershields_.png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With [[Channeled Abilities|Channeled Ability]] Active: '''+4''' Punch Through
+| style="text-align:center" | X = 54
+| style="text-align:center" | X = 68
+| style="text-align:center" | X = 24
+| style="text-align:center" | X = 2
+|
+*Damage increase is per pellet.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Blazing Barrel''' [[File:MultishotIncreasesOnEachShotResetsOnReload.png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*On Firing: '''+0.05''' Base Multishot. Stacks up to '''5x'''.
+| style="text-align:center" | X = 54
+| style="text-align:center" | X = 68
+| style="text-align:center" | X = 24
+| style="text-align:center" | X = 2
+|
+*Damage increase is per pellet.
+*The in-game description of +5 Multishot is incorrect.
+*The Multishot bonus adds 0.25 pellets to the base Multishot of both forms when fully stacked.
+*The Multishot bonus is lost upon reloading.
+**This can be bypassed by using {{M|Blood Forge}}, but not effects that reload the weapon while holstered such as {{M|Lock and Load}}.
+**Entering Incarnon Form counts as reloading but exiting does not.
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Kill '''100''' enemies with this weapon's Incarnon Form.
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Rapid Reinforcement''' [[File:IncarnonReloadSpeed.png|64px|center]]
+| 
+*'''+60%''' Reload Speed.
+| colspan="4" style="text-align:center" | -
+|
+*The bonus stacks additively with mods such as {{M|Tactical Pump}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Galvanic Reload''' [[File:IncarnonFallOff.png|64px|center]]
+| 
+*On hitting a target affected by an {{D|Electricity}} status, '''40%''' chance to restore 1 round in the magazine from ammo pool.
+| colspan="4" style="text-align:center" | -
+| 
+*The status effect may originate from any source.
+*The bonus can only apply once per enemy hit.
+*The bonus does not affect the Incarnon form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance''' [[File:HittingEnemyWElectricityStatusRestoresRound.png|64px|center]]
+| 
+*'''+30%''' Projectile Speed.
+| colspan="4" style="text-align:center" | -
+|
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Kill '''30''' enemies within '''10m'''
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Elemental Balance''' [[File:HighStatus.png|64px|center]]
+|
+*Increase Base Status Chance by '''+X%'''.
+*Increase Base Status Chance by '''+Y%''' for Incarnon Form.
+| style="text-align:center" | X = 11%<br>Y = 132%
+| style="text-align:center" | X = 11%<br>Y = 110%
+| style="text-align:center" | X = 10%<br>Y = 100%
+| style="text-align:center" | X = 11.3%<br>Y = 136%
+|
+|-
+| style="white-space: nowrap; text-align:center;" | '''Commodore's Fortune''' [[File:HighCrit.png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+| style="text-align:center" | X = 16%
+| style="text-align:center" | X = 10%
+| style="text-align:center" | X = 12%
+| style="text-align:center" | X = 12%
+|
+|-
+| style="white-space: nowrap; text-align:center;" | '''Brutal Edge''' [[File:XCritChanceYStatChance.png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+*Increase Base Status Chance by '''+Y%'''.
+*Increase Base Status Chance by '''+Z%''' for Incarnon Form.
+| style="text-align:center" | X = 4%<br>Y = 4%<br>Z = 48%
+| style="text-align:center" | X = 2%<br>Y = 2%<br>Z = 20%
+| style="text-align:center" | X = 4%<br>Y = 4.8%<br>Z = 48%
+| style="text-align:center" | X = 4%<br>Y = 4%<br>Z = 48%
+| 
+|}
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|38.5.10}}
+*Fixed the Strun Wraith missing its recoil stat for its Incarnon Form (when it has an Incarnon Adapter installed).
+**Also fixed it using the default Strun Wraith icon if it had an Incarnon Adapter installed.
+
+{{ver|38}}
+*Fixed the Incarnon Strun "Blazing Barrel" Evolution causing reloading to be less effective.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|37}}
+*Fixed the Strun Incarnon Transformations getting cancelled when shooting directly after triggering the Transformation. They will now match other Incarnon guns where a shot cannot be fired until the Transformation animation is complete.
+
+{{ver|33.5.3}}
+*More fixes towards the Strun Prime Incarnon not refilling its magazine when transforming from their Incarnon Form to base.
+
+{{ver|33.5.2}}
+*Fixed the Strun Incarnon (base and variants) not refilling their magazine when transforming from their Incarnon Form to base.
+
+{{ver|33.5}}
+*Fixed switching to Incarnon Mode with the Strun Wraith causing ammo to stick to the player and follow them around.
+
+{{ver|33.0.7}}
+*Updated Strun’s Incarnon Genesis Evolution II “Blazing Barrel” description to say “On Firing” instead of “On fire”. 
+**''Now reads: “Increases Damage by +2. On Firing: +5% Multishot. Stacks up to 5x.”''
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]

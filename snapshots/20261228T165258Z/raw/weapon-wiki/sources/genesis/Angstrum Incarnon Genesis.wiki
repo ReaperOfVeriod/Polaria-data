@@ -1,0 +1,143 @@
+{{ResourceInfobox}}
+'''Angstrum Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Angstrum}}, or {{Weapon|Prisma Angstrum}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Angstrum Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Angstrum with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Angstrum Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Ueymag}}, and 80 {{Resource|Lamentus}}.
+*When installed, the first Evolution tier is unlocked. The following Evolution tiers, their requirements for unlocking them, and their related perks, are shown below;
+**Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+====Overview====
+*Direct hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Incarnon Form is activated by filling the Incarnon Transmutation gauge that appears under the reticule by achieving direct shots and then pressing the [[Alternate Fire]] button. '''3''' direct hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Angstrum's Incarnon Form uses a separate "magazine" with each charge producing '''40''' rounds to a maximum of '''120'''. Once all ammunition is expended, the Angstrum reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{Clr}}
+
+=== Evolutions ===
+{| class="wikitable sortable stickyHeader"
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Angstrum}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Prisma Angstrum}}
+! class=unsortable style="white-space: nowrap;" | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:SeekingFireballs(xWhite).png|center|width=64x64]]
+|
+* Direct hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+* Launches target-seeking fireballs that ricochet towards enemies. 
+| colspan="2" style="text-align:center;" | -
+|
+* Incarnon Form becomes fully automatic and shoots small fireballs that deal pure {{D|Heat}} damage. Upon hitting an enemy, the projectile will ricochet toward '''1''' enemy within '''20''' meters of the initial target. This ricochet has no homing capability and can miss. Projectiles that hit a surface can bounce up to '''2''' times before dissipating on the third impact, but these ricochets do not automatically aim towards enemies.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Haven Foray'''[[File:DamageAndIncreasedDamageWithOvershields(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+50'''.
+* With Overshields: Increase Base Damage by '''+50'''.
+| colspan="2" style="text-align:center;" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Paladin Virtue'''[[File:IncreasedCritWithEnergy(xWhite).png|center|width=64x64]]
+|
+* Increase Base Damage by '''+75'''.
+* With Energy Max Over '''700''': Increase Base Critical Damage Multiplier by '''+0.5x.'''
+| colspan="2" style="text-align:center;" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance'''[[File:IncarnonProjectileSpeed(xWhite).png|center|width=64x64]]
+|
+* '''+30%''' Projectile Speed.
+| colspan="2" style="text-align:center;" | -
+|
+* Bonus stacks additively with {{M|Terminal Velocity}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Rapid Reinforcement'''[[File:IncarnonReloadSpeed(xWhite).png|center|width=64x64]]
+|
+* '''+50%''' Reload Speed.
+| colspan="2" style="text-align:center;" | -
+|
+* Bonus stacks additively with reload speed mods such as {{M|Fast Hands}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Hitman's Hoard'''[[File:IncarnonAmmoPool(xWhite).png|center|width=64x64]]
+|
+* Increase Base Ammo Capacity by '''+9'''.
+| colspan="2" style="text-align:center;" | -
+|
+* This bonus does not apply to the Incarnon form.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''30''' enemies afflicted with '''4''' or more status effects
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Critical Parallel'''[[File:IncarnonCritChanceCritDamage(xWhite).png|center|width=64x64]]
+|
+* Increase Base Critical Chance by '''+X%.'''
+* Increase Base Critical Damage Multiplier by '''+0.2x'''.
+| style="text-align:center;" | X = 14%
+| style="text-align:center;" | X = 10%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge'''[[File:XCritChanceYStatChance(xWhite).png|center|width=64x64]]
+|
+* Increase Base Critical Chance by '''+X%.'''
+* Increase Base Status Chance by '''+Y%.'''
+| style="text-align:center;" |X = 9%<br>Y = 9%
+| style="text-align:center;" |X = 6%<br>Y = 6%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Fatal Affliction'''[[File:DamagePerActiveStatus(xWhite).png|center|width=64x64]]
+|
+* '''+40%''' [[Condition Overload (Mechanic)|Direct Damage per Status Type]] affecting the target.
+| colspan="2" style="text-align:center;" | -
+| style="text-align:center" | -
+|}
+
+== Notes ==
+
+====Evolution IV====
+*''Unlock Challenge:'' Kill '''30''' enemies afflicted with '''4''' or more status effects.
+**{{Arcane|Secondary Encumber}}, {{WF|Voruna}}'s {{A|Fangs of Raksh}}, {{WF|Koumei}}'s {{A|Bunraku}}, and {{WF|Citrine}}'s {{A|Fractured Blast}} and {{A|Prismatic Gem}} are effective at spreading numerous status effects. Consider reducing [[Ability Strength]] so these abilities do not take away Angstrum's kills.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|35.0.7}}
+*Fixed the Ammo Pool for Primary Weapons increasing beyond its max intended amount after transforming the Angstrum to its Incarnon Form and picking up ammo while Primary is out.
+
+{{ver|33.6.5}}
+*Updated Angstrum’s Incarnon Form description to specify that “direct hits” charge Transmutation, as per the change that went out in last week’s Hotfix.
+
+{{ver|33.6.4}}
+*Now uses direct projectile hits instead of headshots to charge its Incarnon Transmutation gauge. 
+**The projectile must physically hit an enemy in order for it to count towards the charge, not the AOE damage dealt to them within proximity of the projectile. 
+*Improved tracking, speed and targeting of the Incarnon projectiles and added more ricochets off the walls to make it easier for them to land. 
+*Increased the Critical Chance bonus from Evolution IV Perk 1 (Critical Parallel) from 10% to 14% (Prisma from 6% to 10%). 
+*Increased the Critical and Status Chance bonus from Evolution IV Perk 2 (Survivor's Edge) from 6% to 9% (Prisma from 4% to 6%). 
+*Fixed being unable to reload the Prisma Angstrum after switching to Incarnon Form. 
+*Fixed Angstrum’s Incarnon Form altering the ammo pool of the equipped Primary weapon. 
+
+{{ver|33.6}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[fr:Angstrum Genesis Incarnon]]
+[[Category:Incarnon Pistols]]

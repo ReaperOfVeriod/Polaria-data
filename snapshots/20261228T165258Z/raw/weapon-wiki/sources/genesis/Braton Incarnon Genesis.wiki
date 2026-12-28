@@ -1,0 +1,179 @@
+{{ResourceInfobox}}
+'''Braton Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Braton}}, {{Weapon|Braton Vandal}}, {{Weapon|Braton Prime}}, or {{Weapon|Mk1-Braton}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Braton Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Braton with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Braton Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 60 {{Resource|Rune Marrow}}, and 60 {{Resource|Tasoma Extract}}. 
+**When installed, the first Evolution tier is unlocked. Each evolution challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''20''' weakpoints will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+**Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+**Swapping to normal mode while there are charges remaining will waste those charges.
+*Instead of drawing ammunition from its reserves, the Braton's Incarnon Form uses a separate "magazine" with each charge producing '''10''' rounds to a maximum of '''200'''. Once all ammunition is expended, the Braton reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+
+===Evolutions===
+{{clr}}
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Braton}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Mk1-Braton|Mk1}} 
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Braton Vandal|Vandal}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Braton Prime|Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormAOEonHit.png|64px|center]] 
+| 
+* Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+* Gain Radial {{D|Heat}} damage.
+| style="text-align:center;" colspan="4" | -
+| 
+* Incarnon Form has a '''3''' meter area of effect that deals pure {{D|Heat}} damage, with much higher [[Critical Chance]], [[Critical Multiplier]], and [[Status Chance]]. However, the [[Fire Rate]] is reduced, and the explosion possesses [[Damage Falloff]] from 100% to 90% from central impact.
+* When modded for [[Punch Through]], the Incarnon Form's radial effect occurs at the first object struck, and only the main bullet punches through.
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Complete a solo mission with this weapon equipped.
+|-
+! rowspan="2 | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Daring Reverie''' [[File:DamageAmmoEfficiencyDuringActiveChannelledAbility.png|64px|center]]
+|
+* Increase Base Damage by '''+X'''.
+* With [[Channeled Abilities|Channeled Ability]] active: Increase Base Damage by '''+Y'''. '''+50%''' Ammo Efficiency
+| style="text-align:center" | X = 24<br>Y = 30
+| style="text-align:center" | X = 28<br>Y = 22
+| style="text-align:center" | X = 12<br>Y = 34
+| style="text-align:center" | X = 4<br>Y = 38
+|
+* Channeled Abilities must be draining energy to be considered active. Abilities that do not drain energy over time such as {{WF|Nekros|Nekros's}} {{A|Desecrate}}, {{WF|Hildryn|Hildryn's}} {{A|Haven}}, or {{WF|Sevagoth|Sevagoth's}} {{A|Gloom}} (with no enemies nearby) do not count.
+* There is a noticeable drop in the damage buff when using {{WF|Itzal|Itzal's}} {{A|Penumbra}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Munitions Grit''' [[File:MultishotCostsAmmoTakenFromPoolNotClip.png|64px|center]]
+|
+* Increase Base Damage by '''+X'''.
+* Multishot consumes ammo directly from Capacity and does '''+Y''' Damage. '''+20%''' Multishot.
+| style="text-align:center" | X = 14<br>Y = 60%
+| style="text-align:center" | X = 20<br>Y = 48%
+| style="text-align:center" | X = 8<br>Y = 58%
+| style="text-align:center" | X = 2<br>Y = 54%
+|
+* Affects both modes. In the case of Incarnon Form, it pulls directly from its magazine.
+* Damage bonus is a unique modifier that is multiplicative to other damage buffs.
+* Damage bonus only applies to shots generated by multishot.
+* The multishot bonus stacks additively with multishot mods such as {{M|Split Chamber}}.
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Kill '''100''' enemies with this weapon's Incarnon Form.
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Mercenary Chamber''' [[File:IncarnonAmmoPool.png|64px|center]]
+| 
+* Increase Base Ammo Capacity to '''X'''.
+| style="text-align:center" | X = 675
+| style="text-align:center" | X = 600
+| style="text-align:center" | X = 750
+| style="text-align:center" | X = 1125
+|
+* The bonus does not apply to the Incarnon form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Void's Guidance''' [[File:EvolutionVoid'sGuidance.png|64px|center]]
+| 
+* '''+60%''' Accuracy
+* '''-60%''' Recoil
+| colspan="4" style="text-align:center" | -
+| 
+|-
+| style="white-space: nowrap; text-align:center;" | '''Gunsmoke Pick Up''' [[File:RestoreAmmoPickUpAmountToCapacity.png|64px|center]]
+| 
+* On Punch Through Hit: '''20%''' chance for '''10%''' Ammo restored.
+| colspan="4" style="text-align:center" | -
+|
+* The bonus does not apply to the Incarnon form.
+|-
+! colspan="3" | Evolution Challenge !! colspan="5" | Kill '''30''' enemies without reloading. (For the purposes of this challenge, the Incarnon transformation itself is counted as a reload.)
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Critical Parallel''' [[File:IncarnonCritChanceCritDamage.png|64px|center]]
+|
+* Increase Base Critical Chance by '''+X'''.
+* Increase Base Critical Damage Multiplier by '''+Y'''.
+| style="text-align:center" | X = 16%<br>Y = 0.4x
+| style="text-align:center" | X = 18%<br>Y = 0.5x
+| style="text-align:center" | X = 16%<br>Y = 0.4x
+| style="text-align:center" | X = 18%<br>Y = 0.2x
+| 
+|-
+| style="white-space: nowrap; text-align:center;" | '''Prelude of Might''' [[File:CritDamageWhenCritChanceIsBelowX.png|64px|center]]
+|
+* With Critical Chance Below '''50%''': Increase Base Critical Damage Multiplier by '''+X'''.
+| style="text-align:center" | X = 3.4x
+| style="text-align:center" | X = 3.3x
+| style="text-align:center" | X = 3.0x
+| style="text-align:center" | X = 3.0x
+| 
+* The critical damage increase is added as base critical damage and will be affected by mods.
+* Condition is affected by the critical chance increase effects such as {{WF|Harrow|Harrow's}} {{A|Covenant}}, {{D|Puncture}} status, {{M|Galvanized Scope}} and {{M|Primary Acuity}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance.png|64px|center]]
+| 
+* Increase Base Critical Chance by '''+X'''.
+* Increase Base Status Chance by '''+Y'''. 
+| style="text-align:center" | X = 10%<br>Y = 12%
+| style="text-align:center" | X = 12%<br>Y = 12%
+| style="text-align:center" | X = 10%<br>Y = 12%
+| style="text-align:center" | X = 10%<br>Y = 14%
+| 
+|}
+
+==Known Bugs==
+*{{Weapon|Braton Prime}} Incarnon Form
+**{{M|Galvanized Aptitude}}'s GunCO effect doesn't apply to the base damage bonuses from either Evolution II perk. Only the weapon's original base damage is multiplied, significantly reducing the value of this mod.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|36}}
+*Fixed the Critical Multiplier from Braton Incarnon’s “Prelude of Might” perk not being indicated in the Arsenal stats (this was strictly a UI issue, the stats increase was applying).
+*Changed the Braton Incarnon Genesis’s Evolution III Perk (On Punch Through Hit: 20% chance for 10% Ammo restored) to give 10% of the Braton’s Maximum Ammo instead of 10% of an Ammo pickup.
+**On an unmodded Braton Prime, this means the Perk will now give 60 Ammo instead of the previous 8 Ammo when it triggers.
+
+{{ver|35.5}}
+*Fixed multiple Primary Incarnon HUD buffs (Braton) using a generic icon instead of their own.
+
+{{ver|34}}
+*Fixed Braton Incarnon’s Prelude of Might perk always applying instead of on its intended trigger condition (with Critical Chance Below 50%).
+
+{{ver|33.5.3}} 
+*Fixed challenge descriptions appearing as a file path for the following Incarnon Geneses weapons:
+**Braton (all variants) Evolution IV
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+[[fr:Braton Genesis Incarnon]]

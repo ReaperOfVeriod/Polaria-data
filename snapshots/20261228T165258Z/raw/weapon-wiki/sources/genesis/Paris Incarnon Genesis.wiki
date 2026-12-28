@@ -1,0 +1,170 @@
+{{ResourceInfobox}}
+'''Paris Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Paris}}, {{Weapon|Paris Prime}}, or {{Weapon|Mk1-Paris}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Paris Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Paris with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Paris Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 60 {{Resource|Rune Marrow}}, and 60 {{Resource|Silphsela}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''4''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+**Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+***However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Paris's Incarnon Form uses a separate "magazine" with each charge producing '''5''' rounds to a maximum of '''20'''. Once all ammunition is expended, the Paris reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Paris}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Mk1-Paris}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Paris Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormIncreaseDamageAndSizeOfProjectile.png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Sacrifice silence for increased projectile size and {{D|Heat}} Damage.
+| style="text-align:center;" colspan="3" | -
+| 
+*Incarnon Form fires a wide projectile that deals {{D|Heat}} damage, with significantly increased base damage, [[Critical Chance]], and [[Critical Multiplier]], and infinite body [[Punch Through]]. However, it no longer deals {{D|Puncture}} or {{D|Slash}} damage, has a [[headshot]] multiplier of 1x, and has slightly slower charge time.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Deadly Pace''' [[File:DamageAndIncreasedFireRateWithSprint.png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With Sprint Speed 1.2 or Higher: '''+80%''' Fire Rate.
+| style="text-align:center" | X = 40
+| style="text-align:center" | X = 50
+| style="text-align:center" | X = 20
+|
+*The fire rate bonus stacks additively with fire rate mods such as {{M|Speed Trigger}} but does not apply twice.
+*Despite the description, the effect only requires '''1.1''' or higher sprint speed.
+*Equipping {{M|Amalgam Serration}} will allow any Warframe to reach the threshold without needing to mod for sprint speed on the Warframe itself.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Guardian's Might''' [[File:DamageAndIncreasedDamageWithOvershields.png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With Overshields: Increase Base Damage by '''+Y'''.
+| style="text-align:center" | X = 40<br>Y = 52
+| style="text-align:center" | X = 50<br>Y = 40
+| style="text-align:center" | X = 20<br>Y = 74
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Ardent Trigger''' [[File:HittingEnemyAfterPunchThroughEnvironment.png|64px|center]]
+| 
+*On Punch Through Hit: '''+40%''' Fire Rate for '''6s'''.
+| colspan="3" style="text-align:center" | -
+|
+*The fire rate bonus stacks additively with fire rate mods such as {{M|Speed Trigger}} but does not apply twice.
+*The bonus applies when hitting multiple enemies with either the normal or the Incarnon form as well as when hitting enemies through obstacles by adding punch through with mods such as  {{M|Metal Auger}}.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Markman's Focus''' [[File:LowerFOV.png|64px|center]]
+| 
+*'''-30%''' Zoom.
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swift Deliverance''' [[File:IncarnonProjectileSpeed.png|64px|center]]
+| 
+*'''+60%''' Projectile Speed.
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''60''' enemies while being at least '''4m''' above them
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Vicious Promise''' [[File:CritChanceDamageToEnemiesAtFullHealth.png|64px|center]]
+|
+*Increase Base Critical Chance by '''+40%''' on undamaged enemies.
+*Increase Base Critical Damage Multiplier by '''+2x''' on undamaged enemies.
+| colspan="3" style="text-align:center" | -
+|
+*Enemies are undamaged as long as their health and shield have not been damaged.
+**Damaging {{D|Overguard}} is not taken into account.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Elemental Balance''' [[File:HighStatus.png|64px|center]]
+|
+*Increase Base Status Chance by '''+60%.'''
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Striking Succession''' [[File:DamageIncreasesOnEachConsecutiveHit.png|64px|center]]
+|
+*On Hit: Increase Base Damage by '''+15''' for '''3s'''. Stacks up to '''4x'''.
+| colspan="3" style="text-align:center" | -
+|
+*When the buff times out, one stack is lost and the buff duration resets.
+|}
+
+==Known Bugs==
+*{{M|Galvanized Aptitude}} is multiplicative to base damage sources on Incarnon Form direct hits.
+
+==Trivia==
+*Despite Paris originally being a silent weapon, shots from its Incarnon form are not silent, causing foes to enter an alerted state and turn towards the player.
+**{{WF|Ivara}} 's {{A|Prowl}} will be broken.
+**{{M|Hush}} can be used to make the Incarnon mode silent.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|43.0.4}}
+*Fixed the Paris Prime missing weapon stats in the Arsenal if installed with an Incarnon Genesis.
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|38.5}}
+*Fixed Paris Incarnon’s Ardent Trigger Evolution (on punch through hit: + 40% Fire Rate for 6s) not applying while in Incarnon Form.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|36}}
+*Fixed weapons in Incarnon Mode (notably Paris Prime Incarnon) dealing less damage to enemies trapped in Zephyr’s Tornadoes.
+
+{{ver|35.5}}
+*Fixed multiple Primary Incarnon HUD buffs (Paris) using a generic icon instead of their own.
+
+{{ver|33.5}}
+*Fixed a redundant hit effect from the Paris’ Incarnon mode by removing it.
+**''The projectile on the Paris’ Incarnon mode had an unnecessary passthrough effect that would still trigger every time it hit a target, which was not needed!''
+
+{{ver|33.0.13}}
+*Fixed arrows shot from Incarnon Genesis Bows (Paris) not disappearing until they are out of their Incarnon Form. 
+*Fixed Clients Incarnon Genesis Bow quivers (Paris) not changing back to their default appearance after they are out of their Incarnon form.
+
+{{ver|33.0.5}}
+*Fixed arrow facing the wrong way when using any skin on the Paris’ Incarnon Mode. 
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon Geneses]]
+[[Category:Incarnon]]
+[[Category:Update 33]]

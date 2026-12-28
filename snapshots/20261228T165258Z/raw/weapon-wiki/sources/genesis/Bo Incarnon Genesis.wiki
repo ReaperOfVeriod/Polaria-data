@@ -1,0 +1,148 @@
+{{ResourceInfobox}}
+''' Bo Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Bo}}, {{Weapon|Bo Prime}}, or {{Weapon|Mk1-Bo}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Bo Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Bo with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+*Installing the Bo Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Dracroot}}, and 80 {{Resource|Kovnik}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by building [[Melee Combo]] to 6x, then using a [[Heavy Attack]]. Once activated, the Incarnon form lasts for '''180''' seconds.
+**Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, Incarnon Form is removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Bo}}&nbsp;&nbsp;&nbsp;
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Mk1-Bo}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Bo Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncreaseRangeAndHeavyAttackEfficiency(xWhite).png|64px|center]]
+| 
+*Reach '''6x''' Combo and then [[Melee#Heavy Attack|Heavy Attack]] to activate Incarnon Form.
+*Incarnon form increases Range and Heavy Attack Efficiency.
+**'''+100%''' Melee Damage
+**'''+4''' Range
+**'''+50%''' Heavy Attack Efficiency
+**'''+20%''' Sprint Speed
+**'''+20%''' to Bullet Jump
+| style="text-align:center;" colspan="3" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Stalwart Oak''' [[File:DmgAndIncreasedBlockAngleComboFromBlockedShotsWArmor(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With Armor over '''450''': 
+**'''+30''' Parry Angle
+**'''+300%''' Combo Count Chance while Blocking.
+| style="text-align:center" | X = 110
+| style="text-align:center" | X = 90
+| style="text-align:center" | X = 34
+|
+* Parry Angle bonus is not affected by the percentage increase from Riven Mods.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swordsman's Flourish''' [[File:DamageAndComboGainInSwordAloneMode(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With Melee Weapon Equipped: '''+100%''' Combo Count Chance.
+| style="text-align:center" | X = 100
+| style="text-align:center" | X = 85
+| style="text-align:center" | X = 30
+|
+*Combo Count Chance bonus requires manually equipping the melee, either by holding the weapon swap key (default {{Keybind|F}}) or going into a mission with only the melee weapon equipped.
+*Combo Count Chance bonus does <u>not</u> affect quickswap melee attacks. 
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Activate this weapon's Incarnon form '''6''' times in a mission
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Orokin Reach''' [[File:MoreRange(xWhite).png|64px|center]]
+| 
+*'''+0.5''' Range
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Overhand''' [[File:IncarnonHeavyEfficiency(xWhite).png|64px|center]]
+| 
+*Base Heavy Attack Efficiency set at '''20%'''
+| colspan="3" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swordsman's Celerity''' [[File:MovementSpeedWhileEquipped(xWhite).png|64px|center]]
+| 
+*'''+20%''' Movement Speed
+| colspan="3" style="text-align:center" | -
+|
+*Movement Speed bonus applies at all times.
+|-
+! colspan="3" | Evolution Challenge !! colspan="4" | Kill '''40''' enemies with slide attacks.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Flashing Bleed''' [[File:ChanceForSlashOnImpact(xWhite).png|64px|center]]
+|
+*'''+40%''' chance of {{D|Slash}} Status on {{D|Impact}} Status Effect.
+| colspan="3" style="text-align:center" | -
+|
+*On enemies that are knocked down, Impact effects will not apply but the bleed still will.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Subtle Force''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+*Increase Base Status Chance by '''+Y%'''.
+| style="text-align:center" | X = 12%<br>Y = 12%
+| style="text-align:center" | X = 15%<br>Y = 15%
+| style="text-align:center" | X = 6%<br>Y = 6%
+| style="text-align:center | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Absolute Dominion''' [[File:HighStatus(xWhite).png|64px|center]]
+|
+*Increase Base Status Chance by '''+X%'''.
+| style="text-align:center" | X = 34%
+| style="text-align:center" | X = 38%
+| style="text-align:center" | X = 30%
+| style="text-align:center | -
+|}
+
+== Known Bugs ==
+*Evolution II - Swordsman's Flourish: Combo count is unaffected by the evolution's +100% Combo Count Chance. 
+
+== Patch History ==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|37}}
+*Changed the description of the Swordsman’s Celerity Incarnon Perk for the Bo. 
+**Removed the “With Melee Equipped:” portion as this condition did not work and was always applying the Movement Speed bonus regardless of whether or not Melee was equipped. So now it reads “+30% Movement Speed”. 
+
+{{ver|33.5.4}}
+*Fixed the Bo (base and variants) Incarnon’s Evolution IV challenge description not stating that it requires “slide attacks” to complete. 
+**''Was: Kill X enemies with this weapon.''
+**''Now: Kill X enemies with slide attacks.''
+
+{{ver|33.5}}
+*Fixed Melee Incarnon weapons (original and Genesis) missing their Incarnon Form stats in the Arsenal.
+
+{{ver|33.0.5}}
+*Fixed Melee Incarnon Weapons using the incorrect HUD indicator to state that Incarnon Mode was ready. 
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+[[Category:Duviri]]
+[[Category:Incarnon Geneses]]
+[[Category:Incarnon]]
+[[Category:Update 33]]
+[[fr:Bo Genesis Incarnon]]

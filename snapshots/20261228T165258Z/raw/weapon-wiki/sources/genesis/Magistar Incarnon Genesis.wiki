@@ -1,0 +1,157 @@
+{{ResourceInfobox}}
+'''Magistar Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Magistar}} or {{Weapon|Sancti Magistar}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn '''Magistar Incarnon Genesis''' from [[The Circuit]]'s Steel Path to place on their Magistar with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Magistar Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Dracroot}}, and 150 {{Resource|Aggristone}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by building [[Melee Combo]] to 6x, then using a [[Heavy Attack]]. Once activated, the Incarnon form lasts for '''180''' seconds.
+**Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, Incarnon Form is removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Magistar}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Sancti Magistar}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:IncarnonFormEfficientSlidingHeavyAttacksFasterWindUp(xWhite).png|64px|center]]
+| 
+*Reach '''6x''' Combo and then [[Melee#Heavy Attack|Heavy Attack]] to activate Incarnon Form.
+*Incarnon Form increases Initial Combo and Wind Up Speed
+**'''+100%''' Melee Damage
+**'''+30''' Initial Combo
+**'''+50%''' Heavy Attack Wind Up Speed
+**'''+10%''' Sprint Speed
+**'''+10%''' to Bullet Jump.
+| style="text-align:center;" colspan="2" | -
+| style="text-align:center | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Crushing Verdict''' [[File:IncarnonFallOff(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With [[Channeled Abilities|Channeled Ability]] active: Increase Follow Through by '''+40%'''.
+| style="text-align:center" | X = 100
+| style="text-align:center" | X = 20
+| style="text-align:center | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Edge Of Justice''' [[File:AttackSpeedInSwordAloneMode(xWhite).png|64px|center]]
+|
+*Increase Base Damage by '''+X'''.
+*With Melee Weapon Equipped: '''+40%''' Attack Speed.
+| style="text-align:center" | X = 100
+| style="text-align:center" | X = 20
+| style="text-align:center | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Activate this weapon's Incarnon form '''6''' times in a mission
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Seismic Slam''' [[File:IncarnonSlamRadius(xWhite).png|64px|center]]
+| 
+*'''+100%''' Slam Radius.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Orokin Reach''' [[File:MoreRange(xWhite).png|64px|center]]
+| 
+*'''+1.4''' Range
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Swift Break''' [[File:IncarnonWindUpSpeed(xWhite).png|64px|center]]
+| 
+*'''+30%''' Heavy Attack Wind Up Speed.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Perform '''20''' downed Finisher attacks.
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Flashing Bleed''' [[File:ChanceForSlashOnImpact(xWhite).png|64px|center]]
+|
+*'''+50%''' Chance of {{D|Slash|Bleed}} on {{D|Impact}} Status Effect.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Subtle Force''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+8%'''.
+*Increase Base Status Chance by '''+8%'''.
+| style="text-align:center;" colspan="2" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Critical Parallel''' [[File:CritChanceCritDamage(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+*Increase Base Critical Damage Multiplier by '''+Y'''.
+| style="text-align:center" | X = 16%<br>Y = 1x
+| style="text-align:center" | X = 12%<br>Y = 0.2x
+| style="text-align:center | -
+|}
+
+
+==Tips==
+*Crushing Verdict's channeling requirement can only be met by a handful of channeled abilities that still permit melee actions:
+**{{WF|Baruuk}}'s {{A|Elude}}.
+**{{WF|Chroma}}'s {{A|Spectral Scream}} or {{A|Effigy}}.
+**{{WF|Cyte-09}}'s {{A|Neutralize}}.
+**{{WF|Ember}}'s {{A|Immolation}} when fully heated.
+**{{WF|Equinox}}'s {{A|Mend & Maim|Mend}} or {{A|Mend & Maim|Maim}}.
+**{{WF|Ivara}}'s {{A|Prowl}}.
+**{{WF|Nyx}}'s {{A|Absorb}} with {{M|Assimilate}}.
+**{{WF|Oberon}}'s {{A|Renewal}}.
+**{{WF|Sevagoth}}'s {{A|Gloom}} when draining within enemy range. This is also the only ability on this list that can be transferred via the [[Helminth]]. 
+*The Incarnon-form's lifesteal exclusive to {{Weapon|Sancti Magistar}} counts direct melee hits and slam radial damage (improved by Evolution III: Seismic Slam), but not status damage. High attack speed is advised to have regular healing. 
+**All lifesteal on the weapon heals allies.
+**Lifesteal is counted on the final damage inflicted upon a target, and is therefore reduced by enemy damage reduction, armor and resistances.
+**Lifesteal does not work on object health, but will work when transferred through {{A|Tornado}}.
+
+==Known Bugs==
+*Evolution IV: Flashing Bleed can proc once for every hit, and only if there is no other {{D|Slash}} proc on the hit. This makes it only 30% to 20% effective instead of the perceived 50%. 
+**More than one {{D|Impact}} proc will only roll the chance once.
+**A multi-proc hit with both a natural (or provided by {{A|Seeking Talons}}) {{D|Slash}} proc and an {{D|Impact}} proc will '''not''' roll Flashing Bleed at all.
+* {{M|Condition Overload}} ignores damage bonuses of Crushing Verdict and Edge Of Justice as well as [[Stance]] multipliers.
+
+==Trivia==
+*The Magistar's Seismic Slam evolution is only the third  bonus in the game that increases melee slam radius, the first being {{Weapon|Arca Titron|Arca Titron's}} Slam Capacitor and the second being the {{Weapon|Praedos}}'s Seismic Slam evolution. It is tied for the largest slam radius in the game with {{Weapon|Arca Titron|Arca Titron's}} heavy slam attack with 5 Slam Capacitor stacks.
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|36}}
+*The Magistar Incarnon’s Evolution II Perk ‘Crushing Verdict’ has been changed from multiplicative follow-through to base follow-through. **This means that the value also changed from +100% to +40% to maintain the same effect. Players should not notice a functional change.
+
+{{ver|34.0.5}}
+*Fixed the Magistar Incarnon’s Crushing Verdict buff HUD icon appearing as a black square.
+
+{{ver|33.5}}
+*Fixed Melee Incarnon weapons (original and Genesis) missing their Incarnon Form stats in the Arsenal.
+
+{{ver|33.0.5}}
+*Fixed Melee Incarnon Weapons using the incorrect HUD indicator to state that Incarnon Mode was ready. 
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
