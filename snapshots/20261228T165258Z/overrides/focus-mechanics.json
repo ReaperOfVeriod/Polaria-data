@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "source": "https://wiki.warframe.com/w/Focus",
+  "expectedExportNodeCount": 105,
+  "expectedSchoolNodeCounts": {"Attack": 21, "Tactic": 22, "Ward": 24, "Defense": 19, "Power": 19},
+  "schools": {
+    "madurai": {
+      "name": "Madurai",
+      "displayOrder": 1,
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Madurai",
+      "artifact": {"name": "Thara", "strikeNode": "/Lotus/Upgrades/Focus/Attack/Ultimate/AttackUltimateUpgrade"},
+      "legacyNodes": ["/Lotus/Upgrades/Focus/Attack/Active/BlastChargeFocusUpgrade", "/Lotus/Upgrades/Focus/Attack/Active/BlastFireballFocusUpgrade", "/Lotus/Upgrades/Focus/Attack/Active/CloakBlindFocusUpgrade", "/Lotus/Upgrades/Focus/Attack/Active/DashDamageFocusUpgrade", "/Lotus/Upgrades/Focus/Attack/Active/DashFireFocusUpgrade", "/Lotus/Upgrades/Focus/Attack/Residual/ElementalDamageFocusUpgrade"]
+    },
+    "naramon": {
+      "name": "Naramon",
+      "displayOrder": 2,
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Naramon",
+      "artifact": {"name": "Vexoric", "strikeNode": "/Lotus/Upgrades/Focus/Tactic/Active/TacticUltimateUpgrade"},
+      "legacyNodes": ["/Lotus/Upgrades/Focus/Tactic/Active/BlastConfuseFocusUpgrade", "/Lotus/Upgrades/Focus/Tactic/Active/BlastDisarmFocusUpgrade", "/Lotus/Upgrades/Focus/Tactic/Active/CloakMeleeCritFocusUpgrade", "/Lotus/Upgrades/Focus/Tactic/Active/CloakRevealFocusUpgrade", "/Lotus/Upgrades/Focus/Tactic/Active/DashFinisherFocusUpgrade", "/Lotus/Upgrades/Focus/Tactic/Active/DashWaveFocusUpgrade", "/Lotus/Upgrades/Focus/Tactic/Stats/DashSpeedFocusUpgrade"]
+    },
+    "unairu": {
+      "name": "Unairu",
+      "displayOrder": 3,
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Unairu",
+      "artifact": {"name": "Cogron", "strikeNode": "/Lotus/Upgrades/Focus/Ward/Ultimate/WardUltimateUpgrade"},
+      "legacyNodes": ["/Lotus/Upgrades/Focus/Ward/Active/BlastBulletAttractorFocusUpgrade", "/Lotus/Upgrades/Focus/Ward/Active/CloakAllyCloakFocusUpgrade", "/Lotus/Upgrades/Focus/Ward/Active/CloakReduceDamageFocusUpgrade", "/Lotus/Upgrades/Focus/Ward/Active/DashReduceArmourFocusUpgrade", "/Lotus/Upgrades/Focus/Ward/Active/DashReduceDamageFocusUpgrade", "/Lotus/Upgrades/Focus/Ward/Active/UnairuWispFocusUpgrade", "/Lotus/Upgrades/Focus/Ward/Residual/ReflectDamageFocusUpgrade", "/Lotus/Upgrades/Focus/Ward/Stats/ArmourIncreaseFocusUpgrade", "/Lotus/Upgrades/Focus/Ward/Stats/BlastRadiusFocusUpgrade"]
+    },
+    "vazarin": {
+      "name": "Vazarin",
+      "displayOrder": 4,
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Vazarin",
+      "artifact": {"name": "Nidri", "strikeNode": "/Lotus/Upgrades/Focus/Defense/Ultimate/DefenseUltimateUpgrade"},
+      "legacyNodes": ["/Lotus/Upgrades/Focus/Defense/Active/BlastAllyShieldFocusUpgrade", "/Lotus/Upgrades/Focus/Defense/Active/BlastSelfShieldFocusUpgrade", "/Lotus/Upgrades/Focus/Defense/Active/CloakShieldFocusUpgrade", "/Lotus/Upgrades/Focus/Defense/Active/DashShockwaveFocusUpgrade"]
+    },
+    "zenurik": {
+      "name": "Zenurik",
+      "displayOrder": 5,
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Zenurik",
+      "artifact": {"name": "Lorak", "strikeNode": "/Lotus/Upgrades/Focus/Power/Ultimate/PowerUltimateUpgrade"},
+      "legacyNodes": ["/Lotus/Upgrades/Focus/Power/Active/BlastBurstFocusUpgrade", "/Lotus/Upgrades/Focus/Power/Active/CloakPullFocusUpgrade", "/Lotus/Upgrades/Focus/Power/Active/CloakStaticFocusUpgrade", "/Lotus/Upgrades/Focus/Power/Active/DashElectricityFocusUpgrade"]
+    }
+  },
+  "nodes": {
+    "/Lotus/Upgrades/Focus/Attack/Active/CloakAttackChargeFocusUpgrade": {
+      "effectClass": "timed_damage_bonus",
+      "actor": ["warframe_weapons", "operator", "amp"],
+      "trigger": "operator_activates_void_strike",
+      "durationSource": "public_export_rank_stats",
+      "stacking": "additive_base_damage_for_warframe_weapons; operator_amp_damage_bonus_group",
+      "excludes": ["warframe_damaging_abilities", "archguns"],
+      "calculationLayer": "base_damage_bonus",
+      "scenarioInputs": ["operator_energy_fraction_consumed", "buff_remaining_seconds"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Madurai"
+    },
+    "/Lotus/Upgrades/Focus/Attack/Active/ConsecutivePowerUpgrade": {
+      "effectClass": "ability_strength_buff",
+      "actor": ["warframe_abilities"],
+      "trigger": "return_to_warframe_after_chained_sling",
+      "durationSource": "public_export_rank_stats",
+      "snapshot": "capture_strength_when_ability_is_cast",
+      "calculationLayer": "ability_strength_bonus",
+      "scenarioInputs": ["buff_active_at_cast"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Madurai"
+    },
+    "/Lotus/Upgrades/Focus/Attack/Residual/PhysicalDamageFocusUpgrade": {
+      "effectClass": "physical_damage_conversion_bonus",
+      "actor": ["warframe_weapons", "exalted_weapons", "operator"],
+      "trigger": "passive",
+      "stacking": "ranked_passive",
+      "calculationLayer": "flat_after_physical_mods",
+      "formula": "bonus_total_base_damage_times_rank_percent_distributed_by_base_physical_type_weights; exclude_base_elemental_damage_from_weights",
+      "excludes": ["warframe_damaging_abilities"],
+      "scenarioInputs": [],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus_Represent"
+    },
+    "/Lotus/Upgrades/Focus/Attack/Residual/PowerSnapFocusUpgrade": {
+      "effectClass": "casting_speed_buff",
+      "actor": ["warframe_abilities"],
+      "trigger": "transference_to_warframe",
+      "durationSource": "wiki_rank_stats",
+      "calculationLayer": "ability_cast_time",
+      "wikiUrl": "https://wiki.warframe.com/w/Focus_Represent"
+    },
+    "/Lotus/Upgrades/Focus/Attack/Active/GhostWaveUpgrade": {
+      "effectClass": "operator_damage_vulnerability",
+      "targetState": "void_contamination",
+      "trigger": "operator_casts_contamination_wave",
+      "durationSource": "public_export_rank_stats",
+      "stacking": "target_debuff_stacks_from_distilled_contamination",
+      "calculationLayer": "target_damage_vulnerability_operator_only",
+      "scenarioInputs": ["target_contamination_stacks", "debuff_remaining_seconds"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Madurai"
+    },
+    "/Lotus/Upgrades/Focus/Attack/Active/GhostlyTouchUpgrade": {
+      "effectClass": "operator_damage_vulnerability_stack",
+      "targetState": "void_contamination",
+      "trigger": "kill_enemy_affected_by_contamination_wave",
+      "durationSource": "wiki_rank_stats",
+      "scenarioInputs": ["target_contamination_stacks", "debuff_remaining_seconds"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Madurai"
+    },
+    "/Lotus/Upgrades/Focus/Attack/Ultimate/AttackUltimateStrengthUpgrade": {
+      "effectClass": "ability_strength_buff",
+      "actor": ["warframe_abilities"],
+      "trigger": "enemy_hit_by_thara_tauron_strike",
+      "durationSource": "public_export_rank_stats",
+      "stacking": "per_enemy_hit_with_rank_cap",
+      "snapshot": "capture_strength_when_ability_is_cast",
+      "scenarioInputs": ["enemies_hit", "buff_active_at_cast"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Madurai"
+    },
+    "/Lotus/Upgrades/Focus/Tactic/Active/LiftHitDamageUpgrade": {
+      "effectClass": "additive_weapon_damage_bonus",
+      "actor": ["primary", "secondary", "melee", "amp", "archgun", "exalted_weapon"],
+      "trigger": "operator_attacks_lifted_enemy",
+      "durationSource": "public_export_rank_stats",
+      "stacking": "additive_base_damage_per_stack_with_rank_cap",
+      "scenarioInputs": ["lethal_levitation_stacks", "buff_remaining_seconds"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Naramon"
+    },
+    "/Lotus/Upgrades/Focus/Tactic/Active/FinisherTransferenceUpgrade": {
+      "effectClass": "melee_critical_chance_buff",
+      "actor": ["melee", "exalted_melee"],
+      "trigger": "operator_initiated_finisher_then_return_to_warframe",
+      "durationSource": "public_export_rank_stats",
+      "stacking": "additive_to_base_critical_chance_mods",
+      "calculationLayer": "melee_critical_chance",
+      "scenarioInputs": ["buff_remaining_seconds"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Naramon"
+    },
+    "/Lotus/Upgrades/Focus/Tactic/Active/ProjectionExecutionUpgrade": {
+      "effectClass": "finisher_damage_vulnerability",
+      "targetState": "open_to_finisher_after_sling_stun",
+      "trigger": "operator_casts_sling_stun_then_slings_through_target",
+      "calculationLayer": "finisher_damage_only",
+      "scenarioInputs": ["target_open_to_finisher"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Naramon"
+    },
+    "/Lotus/Upgrades/Focus/Tactic/Active/ComboAmpDamageFocusUpgrade": {
+      "effectClass": "amp_damage_bonus",
+      "actor": ["amp"],
+      "trigger": "transfer_to_operator_at_required_melee_combo",
+      "durationSource": "public_export_rank_stats",
+      "stacking": "additive_amp_damage_bonus_group",
+      "scenarioInputs": ["melee_combo_multiplier", "buff_remaining_seconds"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Naramon"
+    },
+    "/Lotus/Upgrades/Focus/Power/Active/PowerFieldFocusUpgrade": {
+      "effectClass": "ability_strength_buff",
+      "actor": ["warframe_abilities"],
+      "trigger": "cast_first_ability_inside_wellspring",
+      "durationSource": "while_inside_wellspring",
+      "snapshot": "capture_strength_when_ability_is_cast",
+      "scenarioInputs": ["inside_hardened_wellspring_at_cast"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Zenurik"
+    },
+    "/Lotus/Upgrades/Focus/Power/Residual/SlowHeadshotDamageFocusUpgrade": {
+      "effectClass": "precision_headshot_damage_bonus",
+      "actor": ["warframe_weapons", "operator"],
+      "targetState": "affected_by_temporal_drag",
+      "trigger": "precision_headshot_against_temporally_dragged_target",
+      "calculationLayer": "headshot_damage_only",
+      "scenarioInputs": ["target_temporal_drag_active", "is_precision_headshot"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Zenurik"
+    },
+    "/Lotus/Upgrades/Focus/Power/Ultimate/PowerUltimateNumberUpgrade": {
+      "effectClass": "temporary_cast_stats_and_energy_pool",
+      "actor": ["warframe_abilities"],
+      "trigger": "ability_cast_after_lorak_tauron_strike",
+      "stacking": "one_spectral_page_consumed_per_eligible_cast",
+      "snapshot": "capture_strength_and_duration_when_ability_is_cast",
+      "scenarioInputs": ["spectral_pages_remaining", "ability_cast_costs_energy"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Zenurik"
+    },
+    "/Lotus/Upgrades/Focus/Defense/Ultimate/DefenseUltimateUpgrade": {
+      "effectClass": "damage_sharing_and_grouping_field",
+      "actor": ["warframe_weapons", "warframe_abilities", "companions", "operator"],
+      "trigger": "target_inside_nidri_vortex",
+      "calculationLayer": "secondary_damage_instance_to_other_targets",
+      "scenarioInputs": ["targets_in_vortex", "primary_target_damage"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Vazarin"
+    },
+    "/Lotus/Upgrades/Focus/Defense/Ultimate/DefenseUltimateElementalUpgrade": {
+      "effectClass": "overguard_strip",
+      "targetState": "inside_nidri_vortex",
+      "trigger": "while_target_inside_vortex",
+      "calculationLayer": "target_overguard_removal_over_time",
+      "scenarioInputs": ["target_overguard", "time_in_vortex"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Vazarin"
+    },
+    "/Lotus/Upgrades/Focus/Defense/Ultimate/DefenseUltimateProcVulnUpgrade": {
+      "effectClass": "status_damage_vulnerability",
+      "targetState": "inside_nidri_vortex",
+      "trigger": "while_target_inside_vortex",
+      "calculationLayer": "status_damage_vulnerability",
+      "scenarioInputs": ["target_inside_vortex"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Vazarin"
+    },
+    "/Lotus/Upgrades/Focus/Ward/Residual/ArmourBuffFocusUpgrade": {
+      "effectClass": "flat_armor_bonus",
+      "actor": ["warframe", "operator"],
+      "trigger": "passive",
+      "calculationLayer": "flat_armor_after_mods_and_abilities",
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Unairu"
+    },
+    "/Lotus/Upgrades/Focus/Ward/Active/SunderingDissipationUpgrade": {
+      "effectClass": "enemy_armor_strip",
+      "targetState": "caustic_strike_hit",
+      "trigger": "operator_casts_caustic_strike",
+      "calculationLayer": "target_armor_reduction",
+      "scenarioInputs": ["target_current_armor", "caustic_strike_rank"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Unairu"
+    },
+    "/Lotus/Upgrades/Focus/Ward/Active/MagneticFieldFocusUpgrade": {
+      "effectClass": "enemy_shield_disable",
+      "targetState": "inside_magnetic_flare",
+      "trigger": "operator_casts_magnetic_flare",
+      "calculationLayer": "target_shields_set_to_zero",
+      "scenarioInputs": ["target_inside_magnetic_flare"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Unairu"
+    },
+    "/Lotus/Upgrades/Focus/Ward/Active/BlastDamagePickupFocusUpgrade": {
+      "effectClass": "operator_damage_bonus",
+      "actor": ["operator", "amp"],
+      "trigger": "collect_unairu_wisp_created_by_caustic_strike",
+      "durationSource": "public_export_rank_stats",
+      "stacking": "operator_damage_bonus_group",
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Unairu"
+    },
+    "/Lotus/Upgrades/Focus/Ward/Ultimate/WardUltimateUpgrade": {
+      "effectClass": "level_scaled_operator_attack_and_temporary_effect",
+      "actor": ["operator", "warframe"],
+      "trigger": "activate_cogron_tauron_strike",
+      "scenarioInputs": ["target_level", "shockwave_hits", "target_armor", "target_shields"],
+      "wikiUrl": "https://wiki.warframe.com/w/Focus/Unairu"
+    }
+  },
+  "artifactModel": {
+    "modSlots": 6,
+    "arcaneSlots": 1,
+    "temporarilyGrantedInPeritaRebellion": true,
+    "requiresOldPeaceOutsidePeritaRebellion": true,
+    "requiresOwnedArtifactOutsidePeritaRebellion": true,
+    "wikiUrl": "https://wiki.warframe.com/w/Focus"
+  }
+}

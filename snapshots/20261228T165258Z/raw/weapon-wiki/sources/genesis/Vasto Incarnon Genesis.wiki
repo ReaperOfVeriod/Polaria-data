@@ -1,0 +1,156 @@
+{{ResourceInfobox}}
+'''Vasto Incarnon Genesis''' is an item that is used to add [[Incarnon]] upgrades to the {{Weapon|Vasto}} or {{Weapon|Vasto Prime}}.
+
+==Acquisition==
+*Upon completion of [[The Duviri Paradox]] and [[Angels of the Zariman]], and unlocking [[The Steel Path]], players can earn {{Resource|Vasto Incarnon Genesis}} from [[The Circuit]]'s Steel Path to place on their Vasto with the help of [[Cavalero]] in the [[Chrysalith]]. This [[Incarnon Genesis]] form grants it evolutions to a transformation and newfound strength.
+*Purchased from Cavalero for {{pc|120}}, complete with the resources used in its installation. This purchase can only be made '''once'''.
+
+==Incarnon Genesis==
+
+*Installing the Vasto Incarnon Genesis requires 20 {{Resource|Pathos Clamp|Pathos Clamps}}, 70 {{Resource|Yao Shrub}}, and 150 {{Resource|Saggen Pearl}}.
+**When installed, the first Evolution tier is unlocked. Each challenge additionally grants 5,000 [[affinity]] to the weapon, affected by [[Affinity Booster]]s.
+
+===Overview===
+*Incarnon Form is charged by filling the Incarnon Transmutation gauge that appears under the reticle by achieving [[Enemy Body Parts|weakpoint hits]] and then pressing the [[Alternate Fire]] button. '''8''' weakpoints hits will completely fill the gauge. A full gauge is not required to activate Incarnon Form.
+** Charges '''do''' generate when hitting weak points highlighted by {{A|Sonar}} or {{M|Detect Vulnerability}}. 
+*** However, they do not generate from hits on {{A|Crystallize}}'s crystalline growths.
+**Weakpoints on corpses or [[Invulnerable]] targets do '''not''' build charges.
+**Individual [[Multishot]] bullets can build charges.
+*Mode switching is '''not''' instantaneous and has an animation equal to the weapon's [[reload speed]].
+*Swapping to and from Incarnon Form will fully reload the normal form's magazine.
+*Instead of drawing ammunition from its reserves, the Vasto's Incarnon Form uses a separate "magazine" with each charge producing '''3''' rounds to a maximum of '''24'''. Once all ammunition is expended, the Vasto reverts to its normal form.
+**Incarnon Form's magazine is '''not''' affected by mods.
+**Incarnon Form is '''not''' affected by [[Ammo Efficiency]] (such as {{A|Energized Munitions}}).
+**Charges and Incarnon Form persists through all activities, such as holstering, [[bleedout]], or being [[disarm]]ed. However, charges and Incarnon Form are removed upon [[death]].
+{{clr}}
+
+===Evolutions===
+{| class="wikitable sortable stickyHeader"
+|+
+|-
+! class=unsortable colspan="3" | Evolution
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Vasto}}
+! class=unsortable style="white-space: nowrap;" | {{Weapon|Vasto Prime|Prime}}
+! class=unsortable | Notes
+|-
+! EVO1
+| style="white-space: nowrap; text-align:center;" | Incarnon Form [[File:HammerFanBurstShotgun(xWhite).png|64px|center]]
+| 
+*Weakpoint hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.
+*Rapidly empty a full magazine.
+| style="text-align:center;" colspan="2" | -
+| 
+*Incarnon Form transforms into a 6-round burst with '''6''' base [[multishot]] along with increased [[Critical Chance]] and [[Critical Multiplier]]. However, it has reduced base damage and [[Status Chance]] per bullet, has significantly higher [[Recoil]], and cannot [[Zoom]].
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Complete a solo mission with this weapon equipped
+|-
+! rowspan="2" | EVO2
+| style="white-space: nowrap; text-align:center;" | '''Lone Gun''' [[File:DamageWithNoPrimaryOrMeleeEquipped(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+X'''.
+* With No Primary Equipped:
+** Increase Base Damage by '''+40'''
+** Increase Base Magazine Capacity by '''+14'''.
+| style="text-align:center" | X = 66
+| style="text-align:center" | X = 24
+|
+* Increased Base Magazine Capacity does not affect Incarnon Form.
+* Base Damage increase is applied per pellet in Incarnon Form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Deathtrap Trigger''' [[File:CritChanceAndDmgOnFirstShot(xWhite).png|64px|center]]
+|
+* Increase Base Damage by '''+X'''.
+* On Equip From Primary:
+** Increase Base Critical Chance by '''+30%''' for '''3s'''.
+** Increase Base Critical Damage Multiplier by '''+Y''' for '''3s'''.
+| style="text-align:center" | X = 66<br>Y = 2.2x
+| style="text-align:center" | X = 24<br>Y = 0.8x
+|
+* Base Damage increase is applied per pellet in Incarnon Form.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''100''' enemies with this weapon's Incarnon Form
+|-
+! rowspan="3" | EVO3
+| style="white-space: nowrap; text-align:center;" | '''Extended Volley''' [[File:IncarnonClipSize(xWhite).png|64px|center]]
+| 
+*Increase Base Magazine Capacity by '''+6'''.
+| colspan="2" style="text-align:center" | -
+|
+*Increased Base Magazine Capacity does not affect Incarnon Form.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Marksman's Hand''' [[File:LessRecoil(xWhite).png|64px|center]]
+| 
+*'''-50%''' Weapon Recoil.
+| colspan="2" style="text-align:center" | -
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Awakened Readiness''' [[File:IncarnonReloadSpeed(xWhite).png|64px|center]]
+| 
+*'''+20%''' Magazine Reloaded per second when Holstered.
+| colspan="2" style="text-align:center" | -
+|
+*Does not apply to Incarnon Form's Magazine.
+|-
+! colspan="3" | Evolution Challenge !! colspan="3" | Kill '''30''' enemies while airborne
+|-
+! rowspan="3" | EVO4
+| style="white-space: nowrap; text-align:center;" | '''Commodore's Fortune''' [[File:HighCrit(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+X%'''.
+| style="text-align:center" | X = 16%
+| style="text-align:center" | X = 18%
+| style="text-align:center" | -
+|-
+| style="white-space: nowrap; text-align:center;" | '''Survivor's Edge''' [[File:XCritChanceYStatChance(xWhite).png|64px|center]]
+|
+*Increase Base Critical Chance by '''+10%'''.
+*Increase Base Status Chance by '''+10%'''.
+| colspan="2" style="text-align:center" | -
+|
+*Status Chance increase for Incarnon Form is divided by the innate multishot.
+|-
+| style="white-space: nowrap; text-align:center;" | '''Reaper's Plenty''' [[File:OnHeadshotAmmoEfficiency(xWhite).png|64px|center]]
+|
+*On Headshot: [[Infinite Ammo]] for '''2s'''.
+| colspan="2" style="text-align:center" | -
+|
+*Does not apply to Incarnon Form.
+|}
+
+==Patch History==
+{{Scrollbox/Article|
+{{ver|44.1.4}}
+*Fixed the Vasto Incarnon's "Reaper's Plenty" evolution missing its hud buff icon when triggered.
+
+{{ver|44.1.3}}
+*Sources that intentionally gave 100% Ammo Efficiency (ex: Void Relic cracking buffs) have now been rephrased to indicate they give Infinite Ammo.
+
+{{ver|39}}
+*Incarnon Adapters available in the current Steel Path Circuit rotation are now available for Platinum Purchase in Cavalero’s store in the Chrysalith.
+**Purchasing these Incarnons for Platinum will reward players with both the Adapter and the required resources to install it.
+
+{{ver|38.0.8}}
+*Fixed the Lone Gun Incarnon Perk not applying to the Vasto if you do not have a Primary weapon equipped.
+
+{{ver|37.0.4}}
+*Updated the following Incarnon Evolution descriptions to specify “Weakpoint Hits” instead of “Headshots”:
+**“X% Critical Chance on Weakpoint Hits”
+**“Weakpoint Hits charge Incarnon Transmutation; Alt Fire transmutes. Switching back will expend any remaining charge.”
+**“On Consecutive Weakpoint Hits.”
+
+{{ver|33.0.11}}
+*Fixed attachments not showing while riding a K-Drive (and secondary is equipped) on the Vasto with Incarnon Geneses.
+
+{{ver|33.0.3}}
+*Updated the VFX on the Vasto Incarnon Geneses.
+
+{{ver|33}}
+*Introduced.}}
+
+{{IncarnonNav}}
+
+[[Category:Duviri]]
+[[Category:Incarnon]]
+[[Category:Incarnon Geneses]]
+[[Category:Update 33]]
+[[Category:Incarnon Pistols]]
